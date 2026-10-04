@@ -36,7 +36,7 @@ docs/    NEXT_STEPS.md(인계)  NAVER_OVERRIDES.md  SOURCE_POLICY.md  WORKFLOW.m
          SEO_GUIDELINE_ORIGINAL.md(수정 금지)  guideline_revision_log.md  course_summary.md
 index/   articles.csv  ARTICLES.md(자동 생성)  published.csv  category_map.csv  BACKLOG.md  LINT_BASELINE.md
          keyword_volume.csv  keyword_research.csv  rank_history.csv
-scripts/ lint_post.py  build_index.py  find_articles.py  fetch_page.py  keyword_volume.py  keyword_research.py  rank_check.py
+scripts/ lint_post.py  build_index.py  find_articles.py  fetch_page.py  keyword_volume.py  keyword_research.py  questions.py(지식iN·카페 독자 질문)  rank_check.py
          naver_api.py(검색광고 API 공통·호출 제한·로그)  related_links.py  sync_published.py  common.py  source_domains.json
 posts/   *_naver.txt (글은 여기에만 저장)
 reference/ README.md  course_scripts/(강의 녹취 4개, 참고용)
