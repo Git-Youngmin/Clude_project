@@ -10,7 +10,7 @@
 ## 1. 주제 확정
 - 중복 확인: `python scripts/find_articles.py 키워드1 키워드2 --recent 5` (띄어쓰기 무시, 표현 변형도 함께 넣는다). 후보는 `index/BACKLOG.md`
 - 검색 의도를 한 줄로 정리: 이 키워드를 친 사람은 무엇을 해결하려는가 (원문 §3)
-- 검색량·단가: `python scripts/keyword_volume.py 키워드1 키워드2 ... --bid --related 15 --save` (개수 제한 없음, 자동으로 5개씩 나눠 호출). 해석과 축 배분은 `NAVER_OVERRIDES.md` §6. 환경변수가 없으면 사용자가 준 수치만 쓴다
+- 검색량·단가: `python scripts/keyword_volume.py 키워드1 키워드2 ... --bid --related 15 --save`. 최근 7일 안에 조회한 키워드는 저장된 값을 써서 API를 부르지 않는다(`--refresh`로 새로 조회). 호출 간격·429 대기·로그는 `scripts/naver_api.py`가 자동 처리(`--status`로 확인). 해석과 축 배분은 `NAVER_OVERRIDES.md` §6. 환경변수가 없으면 사용자가 준 수치만 쓴다
 - 날짜가 걸린 주제면 검수 때 `--time-sensitive`를 붙인다
 
 ## 2. 조사 (쓰기 전에)
@@ -38,7 +38,7 @@ python scripts/lint_post.py posts/파일명_naver.txt --check-variety [--time-se
 python scripts/build_index.py
 ```
 - 새 글의 분류는 `index/category_map.csv`에 `파일명,분류,시리즈,` 한 줄을 추가하고 다시 실행한다
-- 함께 보면 좋은 글: `python scripts/related_links.py posts/파일명_naver.txt --write` (관련 발행 글 2~4편을 [태그] 앞에 넣는다) → 다시 검수
+- 함께 보면 좋은 글은 사용자가 발행 때 직접 넣는다. 보고에 추천 목록을 줄 때만 `python scripts/related_links.py posts/파일명_naver.txt`
 - 사용자가 발행 주소를 알려주면: `python scripts/sync_published.py --add URL "발행 제목"` → `python scripts/build_index.py` (여러 편이면 목록을 파일로 받아 `--import`). 네이버에는 접속하지 않는다
 - 쓴 주제는 `index/BACKLOG.md`에서 지운다
 
