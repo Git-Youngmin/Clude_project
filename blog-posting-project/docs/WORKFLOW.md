@@ -6,7 +6,6 @@
 - 웹 검색과 웹 페이지 열기가 되는지 확인한다. WebFetch가 막혀도 `python scripts/fetch_page.py URL`(curl 기반)로 열리면 그것으로 원문을 확인한다
 - 둘 다 막히면 정책·가격·제도·의학 글을 쓰지 말고, 클라우드 환경의 Network access 설정(Full 권장)을 사용자에게 요청한다
 - 네이버 블로그 페이지는 외부에서 열리지 않을 수 있다. 발행된 글의 확인은 사용자가 붙여주는 내용으로 한다
-
 - API 키 확인: `python scripts/naver_api.py --status` (검색광고 키 3개 `NAVER_AD_*`, API HUB 키 2개 `NAVER_CLIENT_ID`·`NAVER_CLIENT_SECRET`. 없으면 해당 기능만 빼고 진행)
 
 ## 주간 루틴 (성장 루프, 주 1회)
@@ -51,5 +50,6 @@ python scripts/build_index.py
 - 쓴 주제는 `index/BACKLOG.md`에서 지운다
 
 ## 6. 보고와 커밋
+- 세션을 마치기 전 `docs/NEXT_STEPS.md`를 갱신한다(지금 상태, 다음 할 일, 사용자에게 받을 것)
 - 보고: `NAVER_OVERRIDES.md` §5 형식. 근거가 약한 부분을 숨기지 않는다
 - 커밋: 한 글당 한 커밋 `post: {주제} ({파일명})`. 규칙 문서 변경은 별도 커밋 `docs: ...`. `SEO_GUIDELINE_ORIGINAL.md`는 사용자가 지시할 때만 수정
