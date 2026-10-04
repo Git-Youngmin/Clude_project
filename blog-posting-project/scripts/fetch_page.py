@@ -6,8 +6,12 @@
 - 토큰 절약: 필요한 부분만 보려면 --grep(키워드 주변 줄) 또는 --after(그 문구부터)를 쓴다
 - 출처 확인용이다. 출력된 문장을 글에 복사하지 않고 자기 문장으로 다시 쓴다(SOURCE_POLICY §4)
 - 자바스크립트로 그리는 페이지는 본문이 비어 나올 수 있다. 그때는 다른 출처를 찾는다
+- 열기 전에 그 사이트의 robots.txt를 확인한다. 자동 접근이 막힌 페이지(또는 AI 봇을 막은 사이트)는 열지 않는다.
+  예: 국민건강보험공단 /nhis/ 경로, 네이버 블로그. 그때는 같은 내용의 다른 공식 출처(보도자료·고시·정책브리핑)를
+  찾거나, 사용자에게 화면 내용을 붙여 달라고 요청한다
 """
 import argparse, html, re, subprocess, sys, time
+import urllib.parse, urllib.robotparser
 from html.parser import HTMLParser
 
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'
@@ -68,6 +72,22 @@ class Text(HTMLParser):
             self.out.append(data)
 
 
+def robots_allowed(url):
+    """사용자 요청으로 여는 AI 도구(Claude-User) 기준. AI 크롤러(ClaudeBot)를 막은 경로도 열지 않는다(보수적)."""
+    u = urllib.parse.urlsplit(url)
+    r = subprocess.run(['curl', '-sSL', '-m', '15', '-A', UA, '-w', '\n%{http_code}', f'{u.scheme}://{u.netloc}/robots.txt'],
+                       capture_output=True)
+    body, _, code = r.stdout.decode('utf-8', errors='replace').rpartition('\n')
+    if r.returncode or code != '200':
+        return True, ''          # robots.txt가 없으면 제한 없음으로 본다
+    rp = urllib.robotparser.RobotFileParser()
+    rp.parse(body.splitlines())
+    for ua in ('Claude-User', 'ClaudeBot'):
+        if not rp.can_fetch(ua, url):
+            return False, ua
+    return True, ''
+
+
 def fetch(url):
     # curl을 쓰는 이유: 프록시·CA 설정이 이미 되어 있고, 일부 국내 사이트가 기본 파이썬 클라이언트를 끊는다
     for attempt in range(2):   # 공공기관 사이트에서 연결이 간헐적으로 끊겨 한 번만 재시도
@@ -108,6 +128,11 @@ def main():
     ap.add_argument('--max', type=int, default=4000, help='출력 최대 글자 수(기본 4000)')
     ap.add_argument('--full', action='store_true', help='메뉴 걸러내기를 끄고 페이지 전체 텍스트 출력')
     a = ap.parse_args()
+    ok, ua = robots_allowed(a.url)
+    if not ok:
+        sys.exit(f'열지 않음: 이 사이트의 robots.txt가 이 경로의 자동 접근({ua})을 막고 있습니다.\n'
+                 f'→ 같은 내용의 다른 공식 출처(보도자료·고시 PDF·정책브리핑)를 찾거나, 사용자에게 화면 내용을 붙여 달라고 요청하세요.\n'
+                 f'  (참고 자료 링크로 주소를 거는 것은 문제없습니다)')
     code, doc = fetch(a.url)
     title, lines = to_lines(doc, a.full)
     if not a.full and sum(len(x) for x in lines) < 200:   # 걸러내기가 본문까지 지운 경우 대비
