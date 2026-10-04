@@ -1,6 +1,6 @@
 # 글 목록 (자동 생성: python scripts/build_index.py)
 
-- 전체 파일 77개, 대체된 파일 제외 75편
+- 전체 파일 78개, 대체된 파일 제외 76편
 - status 값: written=작성완료(발행여부 미확인) / published=발행됨 / needs-fix=수정필요 / superseded=다른 글로 대체됨
 - 글을 쓰기 전에 반드시 이 목록에서 중복·유사 주제와 내부 링크 대상(실제 존재하는 글)을 확인한다
 
@@ -26,7 +26,7 @@
 | 65 | 차량용 목쿠션 사기 전 체크리스트, 두께부터 확인하세요 | `car_neck_cushion_naver.txt` |  | 3 | Y | published |
 | 76 | 라식 라섹 차이, 스마일라식까지 회복 기간과 부작용 비교 | `lasik_lasek_smile_difference_naver.txt` | 시력교정 시리즈 | 5 | Y | written |
 
-## 통증 (14편)
+## 통증 (15편)
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
@@ -44,6 +44,7 @@
 | 62 | 왼쪽 등 통증, 근육통이라고 넘기기 전에 심장부터 확인해야 하는 경우 | `left_back_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
 | 68 | 오른쪽 아랫배 통증, 맹장염은 처음엔 명치나 배꼽 주위에서 시작합니다 | `right_lower_abdomen_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
 | 69 | 오른쪽 갈비뼈 아래 통증, 둔한지 쥐어짜는지 숨 쉴 때 아픈지로 원인이 갈립니다 | `right_rib_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
+| 78 | 엘보우 통증, 팔꿈치 바깥쪽이면 테니스엘보 안쪽이면 골프엘보입니다 | `elbow_pain_naver.txt` | 통증 시리즈 | 3 | N | written |
 
 ## 이슈·시즌·물가 (9편)
 
