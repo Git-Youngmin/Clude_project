@@ -22,8 +22,10 @@
 
 ## 프로젝트 현황 (2026-10-04 기준)
 - 블로그: 네이버 `blog.naver.com/hym980610`, 건강·의료·보험 정보 중심. 티스토리는 운영 중단
-- 애드포스트 2026-10-02 승인. 일 방문자 약 200명, 평균 체류 약 3분(사용자 제공)
-- 방향: 트래픽 기반이 잡혀 고단가(의료·보험 계열) 주제로 점진 이동. 이미 쓴 주제는 제외
+- 애드포스트 2026-10-02 승인. 일 방문자 약 250명(2026-10-04), 평균 체류 약 3분(사용자 제공)
+- 목표: 광고 수익 극대화. 노출·CTR이 나오는 주제를 네이버 제재 없이(수익화가 막히면 끝이므로 제재 회피 우선). 전략은 `NAVER_OVERRIDES.md` §6
+- 최근 탈모·통증 키워드로 상위노출·트래픽 경험(지속 여부는 미확인, 사용자 제공). 고단가(의료비·보험)로 단계적으로 이동
+- 발행 글 70편은 `index/published.csv`(2026-10-04 기준). 이후 발행분은 사용자가 주소를 알려주면 추가한다(네이버 블로그는 robots.txt로 AI 봇 접근 금지)
 - 글 현황: `python scripts/find_articles.py --categories`, 기존 글 검수 기준선: `index/LINT_BASELINE.md`
 - 별도 사이트 `k-taxcal.co.kr`(계산기)에 계산기를 올리고 네이버에서 소개글로 연결하는 구조가 있음(소개글 2편 작성). 이 저장소의 직접 범위는 아님
 
@@ -31,8 +33,9 @@
 ```
 docs/    NAVER_OVERRIDES.md  SOURCE_POLICY.md  WORKFLOW.md  POST_TEMPLATE_naver.txt  DECISIONS_NEEDED.md
          SEO_GUIDELINE_ORIGINAL.md(수정 금지)  guideline_revision_log.md  course_summary.md
-index/   articles.csv  ARTICLES.md(자동 생성)  category_map.csv  BACKLOG.md  LINT_BASELINE.md  keyword_volume.csv
-scripts/ lint_post.py  build_index.py  find_articles.py  fetch_page.py  keyword_volume.py  common.py  source_domains.json
+index/   articles.csv  ARTICLES.md(자동 생성)  published.csv  category_map.csv  BACKLOG.md  LINT_BASELINE.md  keyword_volume.csv
+scripts/ lint_post.py  build_index.py  find_articles.py  fetch_page.py  keyword_volume.py
+         related_links.py  sync_published.py  common.py  source_domains.json
 posts/   *_naver.txt (글은 여기에만 저장)
 reference/ README.md  course_scripts/(강의 녹취 4개, 참고용)
 ```

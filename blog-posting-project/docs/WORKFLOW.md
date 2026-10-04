@@ -10,13 +10,14 @@
 ## 1. 주제 확정
 - 중복 확인: `python scripts/find_articles.py 키워드1 키워드2 --recent 5` (띄어쓰기 무시, 표현 변형도 함께 넣는다). 후보는 `index/BACKLOG.md`
 - 검색 의도를 한 줄로 정리: 이 키워드를 친 사람은 무엇을 해결하려는가 (원문 §3)
-- 검색량: `python scripts/keyword_volume.py 키워드1 키워드2 ... --related 20 --save` (최대 5개씩). 해석은 `NAVER_OVERRIDES.md` §6. 환경변수가 없으면 사용자가 준 수치만 쓴다
+- 검색량·단가: `python scripts/keyword_volume.py 키워드1 키워드2 ... --bid --related 15 --save` (개수 제한 없음, 자동으로 5개씩 나눠 호출). 해석과 축 배분은 `NAVER_OVERRIDES.md` §6. 환경변수가 없으면 사용자가 준 수치만 쓴다
 - 날짜가 걸린 주제면 검수 때 `--time-sensitive`를 붙인다
 
 ## 2. 조사 (쓰기 전에)
 - 검색 쿼리는 짧고 구체적으로, 서로 다른 각도로 여러 번. 핵심 사실은 원문 페이지를 연다
 - 페이지 열기: `python scripts/fetch_page.py URL [--grep 키워드] [--after 문구]`. 범위를 좁혀 필요한 부분만 본다(기본 4000자, 메뉴 자동 제거, `--full`은 전체)
-- 첨부 PDF(고시·보도자료)는 내려받아 `pdftotext -layout`으로 텍스트를 뽑은 뒤 `grep`으로 필요한 줄만 본다
+- 도구는 사이트의 robots.txt를 먼저 확인하고, 자동 접근이 막힌 곳(예: 건보공단 `/nhis/` 경로, 네이버 블로그)은 열지 않는다. 그때는 같은 내용의 다른 공식 출처(복지부 보도자료·고시 PDF·정책브리핑)를 쓰거나 사용자에게 화면 내용을 요청한다. 링크로 주소를 거는 것은 문제없다
+- 첨부 PDF(고시·보도자료)는 robots.txt가 허용하는 사이트에서만 내려받아 `pdftotext -layout`으로 텍스트를 뽑은 뒤 `grep`으로 필요한 줄만 본다
 - 출처 등급과 충돌 처리는 `SOURCE_POLICY.md`. 의료·금융은 "틀리면 독자가 손해 보는 정보"부터 가장 강한 출처로 확인한다
 - 조사 후 "근거 상태 메모"를 대화에 남긴다 (보고에 쓴다)
 
@@ -37,7 +38,8 @@ python scripts/lint_post.py posts/파일명_naver.txt --check-variety [--time-se
 python scripts/build_index.py
 ```
 - 새 글의 분류는 `index/category_map.csv`에 `파일명,분류,시리즈,` 한 줄을 추가하고 다시 실행한다
-- 사용자가 발행했다고 알려주면 `articles.csv`에 `status=published`, `published_url`을 기록한다
+- 함께 보면 좋은 글: `python scripts/related_links.py posts/파일명_naver.txt --write` (관련 발행 글 2~4편을 [태그] 앞에 넣는다) → 다시 검수
+- 사용자가 발행 주소를 알려주면: `python scripts/sync_published.py --add URL "발행 제목"` → `python scripts/build_index.py` (여러 편이면 목록을 파일로 받아 `--import`). 네이버에는 접속하지 않는다
 - 쓴 주제는 `index/BACKLOG.md`에서 지운다
 
 ## 6. 보고와 커밋
