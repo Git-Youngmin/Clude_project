@@ -1,0 +1,30 @@
+{
+  "_설명": "참고 링크 도메인 분류. block=사용 금지, caution=단독 근거 금지(쓰면 출처를 본문에 밝히고 단정 금지), ab=공식/언론/학술/대형기관. 모르는 도메인은 UNKNOWN으로 나오므로 먼저 신뢰도를 점검하고 이 파일에 추가한다.",
+  "block": {
+    "aggsi.com": "AI/SEO 생성 콘텐츠로 판단(사용자 지적, 2026-09)",
+    "tilnote.io": "AI 노트 플랫폼, 2차 가공 콘텐츠"
+  },
+  "caution": {
+    "namu.wiki": "위키형, 단독 근거 금지",
+    "tistory.com": "개인 블로그",
+    "blog.naver.com": "개인 블로그",
+    "brunch.co.kr": "개인 글",
+    "clien.net": "커뮤니티 경험담",
+    "doctornow.co.kr": "원격진료 플랫폼 매거진·Q&A. 의사 답변이 있어도 단독 근거 금지",
+    "hyunmyoung.co.kr": "의원 블로그",
+    "mobellejr.co.kr": "의원 블로그",
+    "vitaful.kr": "건강 콘텐츠 사이트",
+    "donghengin.com": "업체 자체 가격표. 자사 가격·조건 사실에 한해서만",
+    "korealms.co.kr": "교육 업체 자료. 자사 과정 사실에 한해서만",
+    "theserveon.com": "수행기관 자체 안내. 자사 채용 조건 사실에 한해서만",
+    "kbthink.com": "보험사 콘텐츠. 자사 상품 안내 사실에 한해서만, 공식 출처와 교차확인",
+    "banksalad.com": "핀테크 콘텐츠(2차 정리). 공식 출처와 교차확인"
+  },
+  "ab": [
+    "go.kr", "mohw.go.kr", "korea.kr", "fsc.go.kr", "fss.or.kr", "nhis.or.kr", "hira.or.kr", "kdca.go.kr", "mfds.go.kr",
+    "silson24.or.kr", "health.kr", "snuh.org", "amc.seoul.kr", "msdmanuals.com", "nih.gov", "who.int",
+    "newspim.com", "sbs.co.kr", "khan.co.kr", "mt.co.kr", "hidoc.co.kr", "v.daum.net", "news.nate.com",
+    "insjournal.co.kr", "khanews.com", "healtip.co.kr", "medicaldaily.co.kr", "monews.co.kr", "biotimes.co.kr",
+    "sciencetimes.co.kr", "k-health.com", "dailyt.co.kr", "foodicon.co.kr", "cbci.co.kr", "chamc.co.kr"
+  ]
+}
