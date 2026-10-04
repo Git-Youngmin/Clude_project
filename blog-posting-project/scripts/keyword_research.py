@@ -7,7 +7,7 @@
   python scripts/keyword_research.py --from-ranked [--expand 20]    상위노출된 내 키워드의 연관어로 다음 후보 찾기
   - --expand N   : 입력 키워드의 연관 키워드 중 가치지수 상위 N개를 함께 분석(아직 안 쓴 것만)
   - --ages 40    : 검색어 트렌드를 40세 이상 검색자로 한정(30, 50도 가능). 기본은 전체
-  - --from-ranked: index/rank_history.csv에서 내 글이 상위 20위 안에 든 키워드를 씨앗으로 쓴다(rank_check.py 먼저)
+  - --from-ranked: index/serp_observations.csv(블덱스·직접 확인한 실제 순위)에서 내 글이 20위 안에 든 키워드를 씨앗으로 쓴다
   - --level 저|중|고: 내 블로그 수준(기본 MY_LEVEL). 이 수준으로 공략하기 어려운 키워드에 표시(✕)
   - 같은 날 이미 분석한 키워드는 저장된 결과를 다시 쓴다(--refresh로 새로 조회)
 
@@ -46,7 +46,7 @@ from common import file_key
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'index' / 'keyword_research.csv'
-RANK = ROOT / 'index' / 'rank_history.csv'
+RANK = ROOT / 'index' / 'serp_observations.csv'
 BLOG_ID = 'hym980610'
 # 내 블로그 수준(저·중·고) 추정. 근거는 NAVER_OVERRIDES.md §6-1 '내 블로그 수준'. 성과가 쌓이면 갱신한다
 MY_LEVEL = '중'
@@ -171,12 +171,12 @@ def written_titles():
 
 def ranked_seeds(limit=20):
     if not RANK.exists():
-        sys.exit('index/rank_history.csv가 없습니다. 먼저 python scripts/rank_check.py --published 를 실행하세요.')
+        sys.exit('index/serp_observations.csv가 없습니다. 블덱스나 직접 검색으로 확인한 내 글 순위를 먼저 기록하세요.')
     latest = {}
     with RANK.open(encoding='utf-8-sig') as f:
         for r in csv.DictReader(f):
             latest[r['keyword']] = r
-    return [k for k, r in latest.items() if str(r['rank']).isdigit() and int(r['rank']) <= limit]
+    return [k for k, r in latest.items() if str(r.get('my_rank', '')).isdigit() and int(r['my_rank']) <= limit]
 
 
 def load_today():
@@ -218,7 +218,7 @@ def main():
     if a.from_ranked:
         seeds += ranked_seeds()
         a.expand = a.expand or 20
-        print(f'씨앗(내 글이 상위 20위 안인 키워드) {len(seeds)}개: {", ".join(seeds[:15])}{" …" if len(seeds) > 15 else ""}')
+        print(f'씨앗(실제 순위 기록에서 내 글이 20위 안인 키워드) {len(seeds)}개: {", ".join(seeds[:15])}{" …" if len(seeds) > 15 else ""}')
     if not seeds:
         ap.print_help()
         return

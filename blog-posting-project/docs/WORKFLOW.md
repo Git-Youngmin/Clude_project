@@ -9,8 +9,8 @@
 - API 키 확인: `python scripts/naver_api.py --status` (검색광고 키 3개 `NAVER_AD_*`, API HUB 키 2개 `NAVER_CLIENT_ID`·`NAVER_CLIENT_SECRET`. 없으면 해당 기능만 빼고 진행)
 
 ## 주간 루틴 (성장 루프, 주 1회)
-1. `python scripts/rank_check.py --published` → `--report`: 발행 글이 키워드별 블로그 검색 상위 몇 위인지 기록·변화 확인
-2. `python scripts/keyword_research.py --from-ranked`: 상위 20위 안에 든 키워드의 연관어 중 아직 안 쓴 고가치 후보를 분석
+1. 사용자가 준 실제 순위(블덱스 블로그 메뉴·직접 검색)를 `index/serp_observations.csv`에 기록. 새 글은 `python scripts/index_check.py --recent 3`으로 API 색인 여부만 참고(미발견이어도 누락으로 단정하지 않음)
+2. `python scripts/keyword_research.py --from-ranked`: 실제 순위 20위 안에 든 키워드의 연관어 중 아직 안 쓴 고가치 후보를 분석
 3. 결과를 `index/BACKLOG.md`에 반영하고, `NAVER_OVERRIDES.md` §6-2 축 비중을 성과에 맞게 조정 제안
 4. 사용자에게 받은 블로그 통계(조회수·유입 검색어)가 있으면 함께 보고에 반영
 
