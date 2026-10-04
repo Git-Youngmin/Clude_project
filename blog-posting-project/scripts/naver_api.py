@@ -29,6 +29,7 @@ LIMITS = {'keywordstool': (2.0, 15), 'estimate': (1.0, 30), 'other': (1.0, 30),
           'hub_search': (0.25, 120), 'hub_trend': (0.5, 60)}   # HUB 공식 한도(초당 50회)보다 훨씬 낮게
 COOLDOWN = 300      # 마지막 429 이후 모든 호출 중단 시간(초). 공식 가이드 "최소 5분"
 RETRY_WAIT = 60     # 429 직후 한 번만 재시도하기 전 대기(초)
+NET_WAITS = (2, 4, 8, 16)   # 연결 끊김(응답 전 reset 등) 재시도 대기(초). 세션 프록시 터널이 간헐적으로 끊긴다(2026-10-04 확인)
 
 
 def group(uri):
@@ -99,6 +100,21 @@ def _headers(method, uri, key, secret, customer):
             'Content-Type': 'application/json; charset=UTF-8'}
 
 
+def _open_json(req):
+    """urlopen + JSON. HTTP 오류는 그대로 올리고, 응답 전 연결 끊김만 NET_WAITS 간격으로 다시 시도한다."""
+    for wait in NET_WAITS + (None,):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.status, json.load(r)
+        except urllib.error.HTTPError:
+            raise
+        except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+            if wait is None:
+                raise urllib.error.URLError(getattr(e, 'reason', e))
+            print(f'  연결 끊김({getattr(e, "reason", e)}): {wait}초 뒤 다시 시도', file=sys.stderr)
+            time.sleep(wait)
+
+
 def request(method, uri, query=None, body=None, n=1):
     """n: 이번 호출에 담긴 키워드 수(로그용)."""
     cred = creds()
@@ -108,9 +124,9 @@ def request(method, uri, query=None, body=None, n=1):
         _throttle(uri) if attempt == 0 else None
         req = urllib.request.Request(url, data=data, method=method, headers=_headers(method, uri, *cred))
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                _log_write(uri, r.status, n)
-                return json.load(r)
+            code, res = _open_json(req)
+            _log_write(uri, code, n)
+            return res
         except urllib.error.HTTPError as e:
             _log_write(uri, e.code, n)
             # 오류 응답에 API 키가 그대로 들어오므로 출력 전에 가린다
@@ -156,9 +172,9 @@ def hub_request(method, uri, query=None, body=None, n=1):
         _throttle(uri) if attempt == 0 else None
         req = urllib.request.Request(url, data=data, method=method, headers=h)
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                _log_write(uri, r.status, n)
-                return json.load(r)
+            code, res = _open_json(req)
+            _log_write(uri, code, n)
+            return res
         except urllib.error.HTTPError as e:
             _log_write(uri, e.code, n)
             text = e.read().decode(errors='replace')[:300].replace(cid, '***').replace(secret, '***')

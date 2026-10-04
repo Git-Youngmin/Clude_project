@@ -14,7 +14,8 @@
   검색량·입찰가·가치지수 : keyword_volume.py와 같음 (가치지수 = 검색량×모바일 중간 입찰가/100만)
   문서수   : 블로그 검색 결과 총 개수(블로그 검색 API total)
   포화도   : 문서수 ÷ 월 검색량. 낮을수록 검색량 대비 글이 적다
-  최근7일  : 최신순 상위 100개 중 최근 7일 안에 쓰인 글 수. 100이면 매주 100개 넘게 새 글이 쏟아지는 키워드
+  최근7일  : 최신순 상위 100개 중 최근 7일 안에 쓰인 글 수. 100개가 모두 7일 안이면 100개가 쌓인 일수로
+             7일치를 추정(예: 3일에 100개 → 233). 날짜가 일 단위라 대략값
   내순위   : 정확도순 상위 100개 안에서 내 블로그 글의 위치(없으면 -). 실제 검색 화면(스마트블록·AI 브리핑) 순위와
              다를 수 있다(추정). "노출 가능성 확인"용
   추세     : 최근 3개월 평균 ÷ 그 전 3개월 평균 - 1 (검색어 트렌드, 월 단위 13개월)
@@ -55,7 +56,13 @@ def competition(q):
             break
     new = blog_search(q, 'date')
     since = (datetime.date.today() - datetime.timedelta(days=7)).strftime('%Y%m%d')
-    recent = sum(1 for it in new.get('items', []) if it.get('postdate', '') >= since)
+    items = new.get('items', [])
+    recent = sum(1 for it in items if it.get('postdate', '') >= since)
+    dates = [it['postdate'] for it in items if len(it.get('postdate', '')) == 8]
+    if len(items) >= 100 and recent == len(items) and dates:
+        # 100개가 7일 안에 다 차면 100에서 막히므로, 100개가 쌓인 기간(일, 오늘 포함)으로 7일치를 추정
+        span = (datetime.date.today() - datetime.datetime.strptime(min(dates), '%Y%m%d').date()).days + 1
+        recent = round(len(items) * 7 / max(span, 1))
     return sim.get('total', 0), recent, rank, url
 
 

@@ -1,15 +1,22 @@
-# 다음 세션 인계 메모 (마지막 갱신 2026-10-04)
+# 다음 세션 인계 메모 (마지막 갱신 2026-10-04, 2차)
 
 새 세션은 이전 대화를 기억하지 못한다. 진행 상황과 남은 일만 여기에 적는다. 규칙은 다른 문서에 있다.
 
 ## 지금 상태
 - 2026-10-04 세션에서 저장소 정리·도구·전략을 갖춤 (브랜치 `claude/sharp-franklin-vyrwbi`)
 - 검색광고 API(`NAVER_AD_*`): 실호출 정상 확인
-- NAVER API HUB(`NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`): 사용자가 환경변수 저장함. **실호출 미확인**
-  (코드는 공식 명세 기준으로 작성, 가짜 응답으로 로직 시험, 실제 주소는 401 응답으로 확인)
+- NAVER API HUB(`NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`): 실호출 정상 확인(2026-10-04). 세션 프록시가 간헐적으로
+  연결을 끊어(Connection reset) `naver_api.py`에 재시도(2·4·8·16초)를 넣음
+- **API 블로그 검색 순위 ≠ 실제 검색 화면 순위**(2026-10-04 확인): 발행 글 제목을 그대로 검색해도 5편 중 1편만 100위 안,
+  상위노출 경험이 있는 탈모·통증 글도 안 나옴. `rank_check.py`의 순위와 `keyword_research.py`의 내순위는 판단에 쓰지 않는다.
+  `index/rank_history.csv` 첫 기록(132개 전부 100위 밖)도 같은 이유로 참고만
+- API 블로그 검색 결과에는 tistory 등 외부 블로그가 섞인다. 사용자는 **네이버 블로그만 운영**(tistory 폐기).
+  문서수(total)는 외부 블로그 포함 값
+- `keyword_research.py` 최근7일: 100에서 막히던 것을 100개가 쌓인 일수로 추정하도록 수정(재분석은 아직 안 함)
 - 예시 글 1편 작성(`national_health_checkup_2026_naver.txt`, 미발행)
 
 ## 다음 세션에서 할 일 (순서대로)
+0. (사용자 결정 대기) 경쟁 지표를 네이버 블로그(`blog.naver.com`) 글 기준으로 바꿀지 확인 → 바꾸면 최근7일을 네이버 글만 세고 4번 재실행
 1. `python scripts/naver_api.py --status`로 API HUB 키가 들어왔는지 확인. 없으면 변수 이름·환경을 사용자에게 확인 요청
 2. API HUB 실호출 시험 (호출 수 최소로)
    - `python scripts/rank_check.py 비문증` → 블로그 검색 동작 확인
