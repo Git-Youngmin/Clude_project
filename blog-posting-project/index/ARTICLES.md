@@ -1,6 +1,6 @@
 # 글 목록 (자동 생성: python scripts/build_index.py)
 
-- 전체 파일 74개, 대체된 파일 제외 72편
+- 전체 파일 75개, 대체된 파일 제외 73편
 - status 값: written=작성완료(발행여부 미확인) / published=발행됨 / needs-fix=수정필요 / superseded=다른 글로 대체됨
 - 글을 쓰기 전에 반드시 이 목록에서 중복·유사 주제와 내부 링크 대상(실제 존재하는 글)을 확인한다
 
@@ -58,6 +58,18 @@
 | 39 | 쌀 10kg 가격 부담될 때, 잡곡 섞으면 건강에도 좋은 이유 | `rice_price_grain_naver.txt` |  | 없음 | N | written |
 | 57 | 추석 연휴 문 여는 병원·약국, 이 앱 하나면 끝입니다 | `chuseok_open_hospital_naver.txt` |  | 2 | Y | written |
 
+## 제도·정책·서류 (7편)
+
+| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
+|---|---|---|---|---|---|---|
+| 4 | 정신건강 심리상담 바우처, 나도 신청될까? (2026년 대상·신청방법) | `심리상담바우처_네이버.txt` |  | 없음 | Y | written |
+| 6 | 상급종합병원 원격진료, 사실은 원칙적으로 안 됩니다 | `상급종합병원_원격진료_네이버.txt` |  | 없음 | Y | written |
+| 16 | 민생회복 소비쿠폰 최대 60만원, 나는 얼마 받을까 | `consumer_coupon_naver.txt` |  | 2 | Y | written |
+| 21 | 건강보험료 오를까 동결될까, 9월 8일 결정됩니다 | `health_insurance_rate_naver.txt` |  | 2 | Y | written |
+| 42 | 건강보험 자격득실확인서, 납부확인서랑 헷갈리지 마세요 | `health_insurance_certificate_naver.txt` |  | 2 | N | written |
+| 72 | 병원동행매니저 이용 요금 총정리, 서울시는 시간당 5천 원 민간은 얼마나 다를까 | `hospital_companion_manager_naver.txt` |  | 4 | Y | written |
+| 75 | 2026년 건강검진 대상자, 짝수년생이면 12월 31일 전에 받으세요 | `national_health_checkup_2026_naver.txt` |  | 6 | Y | written |
+
 ## 영양제·성분 (6편)
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
@@ -68,17 +80,6 @@
 | 53 | NMN 영양제, 한국에서는 아직 건강기능식품도 아닙니다 | `nmn_supplement_naver.txt` | 영양제 시리즈 | 1 | Y | written |
 | 54 | 식이섬유 영양제, 이 영양소들이랑 같이 못 먹습니다 | `dietary_fiber_supplement_naver.txt` | 영양제 시리즈 | 2 | Y | written |
 | 56 | 혈액순환 영양제 먹기 전 확인할 것, 항응고제 복용자 주의사항 | `blood_circulation_supplement_naver.txt` | 영양제 시리즈 | 2 | Y | written |
-
-## 제도·정책·서류 (6편)
-
-| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
-|---|---|---|---|---|---|---|
-| 4 | 정신건강 심리상담 바우처, 나도 신청될까? (2026년 대상·신청방법) | `심리상담바우처_네이버.txt` |  | 없음 | Y | written |
-| 6 | 상급종합병원 원격진료, 사실은 원칙적으로 안 됩니다 | `상급종합병원_원격진료_네이버.txt` |  | 없음 | Y | written |
-| 16 | 민생회복 소비쿠폰 최대 60만원, 나는 얼마 받을까 | `consumer_coupon_naver.txt` |  | 2 | Y | written |
-| 21 | 건강보험료 오를까 동결될까, 9월 8일 결정됩니다 | `health_insurance_rate_naver.txt` |  | 2 | Y | written |
-| 42 | 건강보험 자격득실확인서, 납부확인서랑 헷갈리지 마세요 | `health_insurance_certificate_naver.txt` |  | 2 | N | written |
-| 72 | 병원동행매니저 이용 요금 총정리, 서울시는 시간당 5천 원 민간은 얼마나 다를까 | `hospital_companion_manager_naver.txt` |  | 4 | Y | written |
 
 ## 탈모 (6편)
 
