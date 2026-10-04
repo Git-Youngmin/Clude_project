@@ -157,12 +157,13 @@ def lint(path, a, index_rows):
 
     # 변주 검사 (새 글 작성 시 --check-variety)
     if a.check_variety and index_rows:
-        recent = [r for r in index_rows if r.get('file') != p.name][-5:]
+        me = file_key(p.name)
+        recent = [r for r in index_rows if file_key(r.get('file', '')) != me][-5:]
         op = first_line(d)
         same = sum(1 for r in recent if r.get('opener') == op)
         if same >= 2:
             W(f"도입 문구가 최근 5편 중 {same}편과 동일: '{op}' (원문 §10 기계적 구조 회피)")
-        last3 = [int(r.get('faq') or 0) for r in index_rows if r.get('file') != p.name][-3:]
+        last3 = [int(r.get('faq') or 0) for r in index_rows if file_key(r.get('file', '')) != me][-3:]
         q, _ = faq_counts(d)
         if len(last3) == 3 and all(x == q for x in last3):
             W(f'FAQ 개수가 최근 3편과 모두 {q}개로 동일 (주제 복잡도에 맞게 2~4개로 변주)')

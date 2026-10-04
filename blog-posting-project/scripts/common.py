@@ -1,8 +1,14 @@
 """공통 파서: 네이버 블로그 글(.txt) 구조를 분해한다. (lint_post.py, build_index.py 공용)"""
 import re
+import unicodedata
 
 URL_RE = re.compile(r'https?://[^\s)\]]+')
 TAG_RE = re.compile(r'#[^\s#]+')
+
+
+def file_key(name):
+    """파일명을 NFC로 통일. 맥에서 올린 한글 파일명은 NFD(자모 분리)라 CSV의 NFC 이름과 문자열이 달라진다."""
+    return unicodedata.normalize('NFC', name)
 
 
 def is_heading(line):

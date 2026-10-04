@@ -26,8 +26,8 @@ def read_csv(p):
 
 
 def main():
-    old = {r['file']: r for r in read_csv(CSV)}
-    cmap = {r['file']: r for r in read_csv(MAP)}
+    old = {file_key(r['file']): r for r in read_csv(CSV)}
+    cmap = {file_key(r['file']): r for r in read_csv(MAP)}
     files = sorted([p for p in POSTS.glob('*.txt') if not p.name.startswith('_')], key=lambda p: (p.stat().st_mtime, p.name))
     next_seq = max([int(r.get('seq') or 0) for r in old.values()] + [0]) + 1
     rows = []
@@ -35,13 +35,14 @@ def main():
         d = parse(p.read_text(encoding='utf-8'))
         q, _ = faq_counts(d)
         cs = content_sections(d)
-        o = old.get(p.name, {})
-        m = cmap.get(p.name, {})
+        name = file_key(p.name)
+        o = old.get(name, {})
+        m = cmap.get(name, {})
         seq = o.get('seq') or str(next_seq)
         if not o.get('seq'):
             next_seq += 1
         row = {
-            'seq': seq, 'file': p.name, 'title': d['title'],
+            'seq': seq, 'file': name, 'title': d['title'],
             'chars': char_count(d), 'faq': q, 'h2': len(cs),
             'h3': sum(h3_in(s) for s in cs), 'refs': len(ref_urls(d)),
             'has_date': 'Y' if re.search(r'20\d\d년\s*\d{1,2}월\s*기준', d['body']) else 'N',
