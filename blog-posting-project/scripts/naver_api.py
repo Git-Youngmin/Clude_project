@@ -29,7 +29,6 @@ LIMITS = {'keywordstool': (2.0, 15), 'estimate': (1.0, 30), 'other': (1.0, 30),
           'hub_search': (0.25, 120), 'hub_trend': (0.5, 60)}   # HUB 공식 한도(초당 50회)보다 훨씬 낮게
 COOLDOWN = 300      # 마지막 429 이후 모든 호출 중단 시간(초). 공식 가이드 "최소 5분"
 RETRY_WAIT = 60     # 429 직후 한 번만 재시도하기 전 대기(초)
-NET_WAITS = (2, 4, 8, 16)   # 연결 끊김(응답 전 reset 등) 재시도 대기(초). 세션 프록시 터널이 간헐적으로 끊긴다(2026-10-04 확인)
 
 
 def group(uri):
@@ -93,26 +92,37 @@ def _throttle(uri):
         time.sleep(wait)
 
 
+NET_WAITS = (3, 8)   # 연결 끊김·타임아웃 재시도 대기(초). 공공·국내 사이트 경유 연결이 간헐적으로 끊기는 일이 있었다
+
+
+def _fetch_json(make_req, uri, n):
+    """요청을 보내고 JSON을 돌려준다. 연결 끊김·타임아웃(응답을 읽는 중 포함)은 최대 3번까지 시도한다.
+    HTTP 오류(4xx·5xx)는 재시도하지 않고 그대로 올려 보낸다(호출한 쪽이 429·401 등을 처리).
+    make_req: 시도마다 새 요청을 만드는 함수(검색광고 서명의 타임스탬프를 새로 만들기 위해)"""
+    last = None
+    for i, wait in enumerate((0,) + NET_WAITS):
+        if wait:
+            print(f'  연결 끊김({last}): {wait}초 후 다시 시도 ({i + 1}/{len(NET_WAITS) + 1})', file=sys.stderr)
+            time.sleep(wait)
+        try:
+            with urllib.request.urlopen(make_req(), timeout=30) as r:
+                data = json.load(r)
+                _log_write(uri, r.status, n)
+                return data
+        except urllib.error.HTTPError:
+            raise
+        except (urllib.error.URLError, OSError, ValueError) as e:
+            _log_write(uri, 'neterr', n)
+            last = getattr(e, 'reason', e)
+    sys.exit(f'연결 실패({uri}): {last} — {len(NET_WAITS) + 1}번 시도했지만 실패. 잠시 뒤 다시 실행하고, '
+             f'계속되면 네트워크 설정(허용 도메인)을 확인한다')
+
+
 def _headers(method, uri, key, secret, customer):
     ts = str(round(time.time() * 1000))
     sig = base64.b64encode(hmac.new(secret.encode(), f'{ts}.{method}.{uri}'.encode(), hashlib.sha256).digest()).decode()
     return {'X-Timestamp': ts, 'X-API-KEY': key, 'X-Customer': customer, 'X-Signature': sig,
             'Content-Type': 'application/json; charset=UTF-8'}
-
-
-def _open_json(req):
-    """urlopen + JSON. HTTP 오류는 그대로 올리고, 응답 전 연결 끊김만 NET_WAITS 간격으로 다시 시도한다."""
-    for wait in NET_WAITS + (None,):
-        try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return r.status, json.load(r)
-        except urllib.error.HTTPError:
-            raise
-        except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
-            if wait is None:
-                raise urllib.error.URLError(getattr(e, 'reason', e))
-            print(f'  연결 끊김({getattr(e, "reason", e)}): {wait}초 뒤 다시 시도', file=sys.stderr)
-            time.sleep(wait)
 
 
 def request(method, uri, query=None, body=None, n=1):
@@ -122,11 +132,9 @@ def request(method, uri, query=None, body=None, n=1):
     data = json.dumps(body).encode() if body is not None else None
     for attempt in range(2):
         _throttle(uri) if attempt == 0 else None
-        req = urllib.request.Request(url, data=data, method=method, headers=_headers(method, uri, *cred))
+        make = lambda: urllib.request.Request(url, data=data, method=method, headers=_headers(method, uri, *cred))
         try:
-            code, res = _open_json(req)
-            _log_write(uri, code, n)
-            return res
+            return _fetch_json(make, uri, n)
         except urllib.error.HTTPError as e:
             _log_write(uri, e.code, n)
             # 오류 응답에 API 키가 그대로 들어오므로 출력 전에 가린다
@@ -143,9 +151,6 @@ def request(method, uri, query=None, body=None, n=1):
                 sys.exit(f'인증 실패({e.code}): 키·비밀키·고객 ID를 확인하세요. '
                          f'비밀키가 바뀐 경우 광고주센터에서 재확인·재발급(2026-07-02 공지). 응답: {text}')
             sys.exit(f'API 오류 {e.code} ({uri}): {text}')
-        except urllib.error.URLError as e:
-            _log_write(uri, 'neterr', n)
-            sys.exit(f'연결 실패({uri}): {e.reason}')
     return {}
 
 
@@ -170,11 +175,9 @@ def hub_request(method, uri, query=None, body=None, n=1):
         h['Content-Type'] = 'application/json'
     for attempt in range(2):
         _throttle(uri) if attempt == 0 else None
-        req = urllib.request.Request(url, data=data, method=method, headers=h)
+        make = lambda: urllib.request.Request(url, data=data, method=method, headers=h)
         try:
-            code, res = _open_json(req)
-            _log_write(uri, code, n)
-            return res
+            return _fetch_json(make, uri, n)
         except urllib.error.HTTPError as e:
             _log_write(uri, e.code, n)
             text = e.read().decode(errors='replace')[:300].replace(cid, '***').replace(secret, '***')
@@ -187,9 +190,6 @@ def hub_request(method, uri, query=None, body=None, n=1):
             if e.code == 401:
                 sys.exit(f'인증 실패(401): Client ID·Secret 또는 애플리케이션의 API 권한을 확인하세요. 응답: {text}')
             sys.exit(f'API HUB 오류 {e.code} ({uri}): {text}')
-        except urllib.error.URLError as e:
-            _log_write(uri, 'neterr', n)
-            sys.exit(f'연결 실패({uri}): {e.reason}')
     return {}
 
 
