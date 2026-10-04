@@ -153,7 +153,7 @@ def lint(path, a, index_rows):
     # 내부 참조(수동 확인용)
     refs = sorted({m.group(0) for m in XREF.finditer(body)})
     for r in refs:
-        I(f"내부 참조 확인 필요(index/articles.csv에 실제 있는 글인지): '{r}'")
+        I(f"내부 참조 확인 필요(scripts/find_articles.py로 실제 있는 글인지): '{r}'")
 
     # 변주 검사 (새 글 작성 시 --check-variety)
     if a.check_variety and index_rows:
