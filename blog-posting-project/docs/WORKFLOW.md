@@ -7,10 +7,18 @@
 - 둘 다 막히면 정책·가격·제도·의학 글을 쓰지 말고, 클라우드 환경의 Network access 설정(Full 권장)을 사용자에게 요청한다
 - 네이버 블로그 페이지는 외부에서 열리지 않을 수 있다. 발행된 글의 확인은 사용자가 붙여주는 내용으로 한다
 
+- API 키 확인: `python scripts/naver_api.py --status` (검색광고 키 3개 `NAVER_AD_*`, API HUB 키 2개 `NAVER_CLIENT_ID`·`NAVER_CLIENT_SECRET`. 없으면 해당 기능만 빼고 진행)
+
+## 주간 루틴 (성장 루프, 주 1회)
+1. `python scripts/rank_check.py --published` → `--report`: 발행 글이 키워드별 블로그 검색 상위 몇 위인지 기록·변화 확인
+2. `python scripts/keyword_research.py --from-ranked`: 상위 20위 안에 든 키워드의 연관어 중 아직 안 쓴 고가치 후보를 분석
+3. 결과를 `index/BACKLOG.md`에 반영하고, `NAVER_OVERRIDES.md` §6-2 축 비중을 성과에 맞게 조정 제안
+4. 사용자에게 받은 블로그 통계(조회수·유입 검색어)가 있으면 함께 보고에 반영
+
 ## 1. 주제 확정
 - 중복 확인: `python scripts/find_articles.py 키워드1 키워드2 --recent 5` (띄어쓰기 무시, 표현 변형도 함께 넣는다). 후보는 `index/BACKLOG.md`
 - 검색 의도를 한 줄로 정리: 이 키워드를 친 사람은 무엇을 해결하려는가 (원문 §3)
-- 검색량·단가: `python scripts/keyword_volume.py 키워드1 키워드2 ... --bid --related 15 --save`. 최근 7일 안에 조회한 키워드는 저장된 값을 써서 API를 부르지 않는다(`--refresh`로 새로 조회). 호출 간격·429 대기·로그는 `scripts/naver_api.py`가 자동 처리(`--status`로 확인). 해석과 축 배분은 `NAVER_OVERRIDES.md` §6. 환경변수가 없으면 사용자가 준 수치만 쓴다
+- 후보 분석: `python scripts/keyword_research.py 후보1 후보2 ... [--expand 15] [--ages 40]` → 검색량·입찰가·가치·문서수·포화도·최근 7일 발행·내 순위·추세·성수기·기회지수를 한 표로 본다. 검색량·단가만 필요하면 `keyword_volume.py --bid`. 캐시(검색량 7일, 종합 분석 당일)와 호출 간격·429 대기·로그는 자동(`naver_api.py --status`). 해석과 축 배분은 `NAVER_OVERRIDES.md` §6. 키가 없으면 사용자가 준 수치만 쓴다
 - 날짜가 걸린 주제면 검수 때 `--time-sensitive`를 붙인다
 
 ## 2. 조사 (쓰기 전에)
