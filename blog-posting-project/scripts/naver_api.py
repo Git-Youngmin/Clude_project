@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
-"""네이버 검색광고 API 공통 모듈: 서명, 호출 기록(로그), 호출 간격·횟수 제한, 429 처리.
-모든 검색광고 API 호출은 이 모듈의 request()로만 한다.
+"""네이버 API 공통 모듈: 인증, 호출 기록(로그), 호출 간격·횟수 제한, 429 처리.
+- 검색광고 API(검색량·입찰가): request()            환경변수 NAVER_AD_API_KEY / NAVER_AD_SECRET_KEY / NAVER_AD_CUSTOMER_ID
+- NAVER API HUB(블로그 검색·검색어 트렌드): hub_request()  환경변수 NAVER_CLIENT_ID / NAVER_CLIENT_SECRET
+  (api.ncloud-docs.com/docs/naver-api-hub-overview, 2026-10-04 확인: 주소 naverapihub.apigw.ntruss.com,
+   헤더 X-NCP-APIGW-API-KEY-ID / X-NCP-APIGW-API-KEY. 한도: 검색 하루 25,000·월 775,000회, 트렌드 월 50,000회,
+   키당 초당 50회, 초과 시 429. 월 한도의 50·80·100%에서 콘솔이 이메일 알림을 보낸다)
+모든 네이버 API 호출은 이 모듈로만 한다.
 
 사용(상태 확인):
   python scripts/naver_api.py --status     최근 24시간 호출 수, 마지막 429, 대기 중인지
@@ -16,15 +21,21 @@ import base64, collections, datetime, hashlib, hmac, json, os, pathlib, sys, tim
 import urllib.error, urllib.parse, urllib.request
 
 BASE = 'https://api.searchad.naver.com'
+HUB = 'https://naverapihub.apigw.ntruss.com'
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LOG = ROOT / '.cache' / 'naver_api_log.jsonl'
 # 엔드포인트 묶음별 (최소 간격 초, 60초당 최대 호출 수). 자체 보수 기준
-LIMITS = {'keywordstool': (2.0, 15), 'estimate': (1.0, 30), 'other': (1.0, 30)}
+LIMITS = {'keywordstool': (2.0, 15), 'estimate': (1.0, 30), 'other': (1.0, 30),
+          'hub_search': (0.25, 120), 'hub_trend': (0.5, 60)}   # HUB 공식 한도(초당 50회)보다 훨씬 낮게
 COOLDOWN = 300      # 마지막 429 이후 모든 호출 중단 시간(초). 공식 가이드 "최소 5분"
 RETRY_WAIT = 60     # 429 직후 한 번만 재시도하기 전 대기(초)
 
 
 def group(uri):
+    if uri.startswith('/search-trend'):
+        return 'hub_trend'
+    if uri.startswith('/search/'):
+        return 'hub_search'
     if uri.startswith('/keywordstool'):
         return 'keywordstool'
     if 'estimate' in uri:
@@ -116,6 +127,50 @@ def request(method, uri, query=None, body=None, n=1):
                 sys.exit(f'인증 실패({e.code}): 키·비밀키·고객 ID를 확인하세요. '
                          f'비밀키가 바뀐 경우 광고주센터에서 재확인·재발급(2026-07-02 공지). 응답: {text}')
             sys.exit(f'API 오류 {e.code} ({uri}): {text}')
+        except urllib.error.URLError as e:
+            _log_write(uri, 'neterr', n)
+            sys.exit(f'연결 실패({uri}): {e.reason}')
+    return {}
+
+
+def hub_creds():
+    out = []
+    for name in ('NAVER_CLIENT_ID', 'NAVER_CLIENT_SECRET'):
+        v = os.environ.get(name, '').strip()
+        if not v:
+            sys.exit(f'환경변수 {name} 가 없습니다(NAVER API HUB). 클라우드 환경 설정에 등록한 뒤 새 세션에서 실행하세요.')
+        out.append(v)
+    return tuple(out)
+
+
+def hub_request(method, uri, query=None, body=None, n=1):
+    """NAVER API HUB 호출. 검색은 GET+query, 검색어 트렌드는 POST+body(JSON)."""
+    cid, secret = hub_creds()
+    url = HUB + uri + ('?' + urllib.parse.urlencode(query) if query else '')
+    h = {'X-NCP-APIGW-API-KEY-ID': cid, 'X-NCP-APIGW-API-KEY': secret}
+    data = None
+    if body is not None:
+        data = json.dumps(body).encode()
+        h['Content-Type'] = 'application/json'
+    for attempt in range(2):
+        _throttle(uri) if attempt == 0 else None
+        req = urllib.request.Request(url, data=data, method=method, headers=h)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                _log_write(uri, r.status, n)
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            _log_write(uri, e.code, n)
+            text = e.read().decode(errors='replace')[:300].replace(cid, '***').replace(secret, '***')
+            if e.code == 429 and attempt == 0:
+                print(f'  429(호출 한도): {RETRY_WAIT}초 쉬고 한 번만 다시 시도합니다', file=sys.stderr)
+                time.sleep(RETRY_WAIT)
+                continue
+            if e.code == 429:
+                sys.exit('429가 반복됩니다(하루·월 한도 초과일 수 있음). 콘솔의 사용량을 확인하세요. 5분간 호출을 멈춥니다.')
+            if e.code == 401:
+                sys.exit(f'인증 실패(401): Client ID·Secret 또는 애플리케이션의 API 권한을 확인하세요. 응답: {text}')
+            sys.exit(f'API HUB 오류 {e.code} ({uri}): {text}')
         except urllib.error.URLError as e:
             _log_write(uri, 'neterr', n)
             sys.exit(f'연결 실패({uri}): {e.reason}')

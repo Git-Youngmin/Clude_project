@@ -65,26 +65,18 @@ def load_cache(max_age, need_bid):
     return cache
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument('keywords', nargs='+')
-    ap.add_argument('--bid', action='store_true')
-    ap.add_argument('--related', type=int, default=0)
-    ap.add_argument('--save', action='store_true')
-    ap.add_argument('--refresh', action='store_true', help='캐시를 무시하고 새로 조회')
-    ap.add_argument('--max-age', type=int, default=7, help='캐시 유효 일수(기본 7)')
-    a = ap.parse_args()
-
+def collect(keywords, bid=False, related=0, refresh=False, max_age=7):
+    """검색량(+입찰가)을 캐시 우선으로 모은다. 다른 스크립트(keyword_research.py)도 이 함수를 쓴다."""
     # API는 키워드 안의 공백을 받지 않으므로 붙여서 조회한다(네이버 검색량도 띄어쓰기 무시 기준)
-    kws = list(dict.fromkeys(k.replace(' ', '') for k in a.keywords if k.strip()))
+    kws = list(dict.fromkeys(k.replace(' ', '') for k in keywords if k.strip()))
     today = datetime.date.today().isoformat()
-    cache = {} if a.refresh else load_cache(a.max_age, a.bid)
+    cache = {} if refresh else load_cache(max_age, bid)
     rows = {k: dict(cache[k], hint='Y') for k in kws if k in cache}
-    from_cache = list(rows)
+    from_cache = set(rows)
     todo = [k for k in kws if k not in rows]
-    if a.related and not todo and kws:
+    if related and not todo and kws:
         todo = kws[:5]          # 연관 키워드가 필요하면 최소 한 묶음은 호출한다
-    fresh, related, calls = [], {}, 0
+    fresh, rel, calls = [], {}, 0
     for i in range(0, len(todo), 5):
         batch = todo[i:i + 5]
         calls += 1
@@ -97,11 +89,11 @@ def main():
                 if k not in rows or rows[k]['date'] != today:
                     rows[k] = row
                     fresh.append(row)
+                    from_cache.discard(k)
             else:
-                related.setdefault(k, row)
-    top = sorted(related.values(), key=lambda r: -r['total'])[:a.related]
-
-    if a.bid:
+                rel.setdefault(k, row)
+    top = sorted(rel.values(), key=lambda r: -r['total'])[:related]
+    if bid:
         need = [r for r in list(rows.values()) + top if r.get('bid', '') == '']
         if need:
             calls += 1
@@ -109,15 +101,42 @@ def main():
             for r in need:
                 b = bids.get(r['keyword'], 0)
                 r['bid'], r['value'] = b, round(r['total'] * b / 1_000_000, 1)
+    return {'kws': kws, 'rows': rows, 'top': top, 'fresh': fresh, 'calls': calls, 'cached': len(from_cache),
+            'today': today}
+
+
+def save(rows):
+    rows = [r for r in rows if r['date'] == datetime.date.today().isoformat()]
+    if not rows:
+        return 0
+    new = not OUT.exists()
+    with OUT.open('a', encoding='utf-8-sig' if new else 'utf-8', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=COLS, extrasaction='ignore')
+        if new:
+            w.writeheader()
+        w.writerows(rows)
+    return len(rows)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('keywords', nargs='+')
+    ap.add_argument('--bid', action='store_true')
+    ap.add_argument('--related', type=int, default=0)
+    ap.add_argument('--save', action='store_true')
+    ap.add_argument('--refresh', action='store_true', help='캐시를 무시하고 새로 조회')
+    ap.add_argument('--max-age', type=int, default=7, help='캐시 유효 일수(기본 7)')
+    a = ap.parse_args()
+    c = collect(a.keywords, a.bid, a.related, a.refresh, a.max_age)
+    kws, rows, top = c['kws'], c['rows'], c['top']
 
     order = sorted(rows.values(), key=lambda r: -(r['value'] or 0) if a.bid else -r['total'])
     head = f"{'키워드':<18}{'PC':>8}{'모바일':>9}{'합계':>9}  {'경쟁':<3}"
     head += f"{'입찰가(원)':>10}{'가치지수':>9}" if a.bid else ''
     line = lambda r: (f"{r['keyword']:<18}{r['pc']:>8}{r['mobile']:>9}{r['total']:>9}  {r['comp']:<3}"
                       + (f"{r['bid']:>10,}{r['value']:>9}" if a.bid else ''))
-    cached = len([k for k in from_cache if rows[k] is not None and k not in [r['keyword'] for r in fresh]])
-    print(f'[조회일 {today}] 검색량은 최근 30일, 입찰가는 모바일 중간값(최근 28일). "<10"은 합계에서 0 처리')
-    print(f'API 호출 {calls}회 · 캐시 사용 {cached}개(최근 {a.max_age}일 기록, 날짜는 csv 참고)\n')
+    print(f'[조회일 {c["today"]}] 검색량은 최근 30일, 입찰가는 모바일 중간값(최근 28일). "<10"은 합계에서 0 처리')
+    print(f'API 호출 {c["calls"]}회 · 캐시 사용 {c["cached"]}개(최근 {a.max_age}일 기록, 날짜는 csv 참고)\n')
     print(head)
     for r in order:
         print(line(r))
@@ -128,16 +147,10 @@ def main():
         print(f'\n연관 키워드 상위 {len(top)}개')
         for r in top:
             print(line(r))
-
-    new_rows = [r for r in fresh + top if r['date'] == today]
-    if a.save and new_rows:
-        new = not OUT.exists()
-        with OUT.open('a', encoding='utf-8-sig' if new else 'utf-8', newline='') as f:
-            w = csv.DictWriter(f, fieldnames=COLS, extrasaction='ignore')
-            if new:
-                w.writeheader()
-            w.writerows(new_rows)
-        print(f'\n저장: {OUT.relative_to(ROOT)} (+{len(new_rows)}행)')
+    if a.save:
+        n = save(c['fresh'] + top)
+        if n:
+            print(f'\n저장: {OUT.relative_to(ROOT)} (+{n}행)')
 
 
 if __name__ == '__main__':
