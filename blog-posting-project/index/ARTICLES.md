@@ -69,7 +69,7 @@
 | 21 | 건강보험료 오를까 동결될까, 9월 8일 결정됩니다 | `health_insurance_rate_naver.txt` |  | 2 | Y | published |
 | 42 | 건강보험 자격득실확인서, 납부확인서랑 헷갈리지 마세요 | `health_insurance_certificate_naver.txt` |  | 2 | N | published |
 | 72 | 병원동행매니저 이용 요금 총정리, 서울시는 시간당 5천 원 민간은 얼마나 다를까 | `hospital_companion_manager_naver.txt` |  | 4 | Y | written |
-| 75 | 2026년 건강검진 대상자, 짝수년생이면 12월 31일 전에 받으세요 | `national_health_checkup_2026_naver.txt` |  | 6 | Y | written |
+| 75 | 2026년 건강검진 대상자, 짝수년생이면 12월 31일 전에 받으세요 | `national_health_checkup_2026_naver.txt` |  | 7 | Y | written |
 
 ## 영양제·성분 (6편)
 
