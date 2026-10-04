@@ -21,7 +21,7 @@ def is_heading(line):
 
 def parse(text):
     d = {'title': '', 'candidates': [], 'tags': [], 'body': '', 'sections': [],
-         'faq': None, 'refs': None, 'has_markers': True}
+         'faq': None, 'refs': None, 'related': None, 'has_markers': True}
     i_c, i_t, i_g = text.find('[제목 후보]'), text.find('[제목]'), text.find('[태그]')
     if i_c < 0 or i_t < 0 or i_g < 0:
         d['has_markers'] = False
@@ -54,11 +54,19 @@ def parse(text):
             d['faq'] = s
         elif h.startswith('참고'):
             d['refs'] = s
+        elif h.startswith('함께'):
+            d['related'] = s   # 내 블로그 글 링크(scripts/related_links.py). 본문 H2로 세지 않는다
     return d
 
 
 def content_sections(d):
-    return [s for s in d['sections'] if s is not d['faq'] and s is not d['refs']]
+    return [s for s in d['sections'] if s is not d['faq'] and s is not d['refs'] and s is not d['related']]
+
+
+def related_urls(d):
+    if not d['related']:
+        return []
+    return URL_RE.findall('\n'.join(d['related']['lines']))
 
 
 def faq_counts(d):

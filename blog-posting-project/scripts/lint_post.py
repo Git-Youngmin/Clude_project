@@ -121,6 +121,21 @@ def lint(path, a, index_rows):
     if urls and not any(k == 'ab' for k, _ in kinds):
         W('공식기관·언론 등 A/B급 출처가 하나도 없음')
 
+    # 함께 보면 좋은 글: 실제 발행된 내 글 주소만 허용
+    rel = related_urls(d)
+    if d['related']:
+        pub_csv = ROOT / 'index' / 'published.csv'
+        known = set()
+        if pub_csv.exists():
+            with pub_csv.open(encoding='utf-8-sig') as f:
+                known = {r['url'] for r in csv.DictReader(f)}
+        bad = [u for u in rel if u.split('?')[0] not in known]
+        if bad:
+            E(f'함께 보면 좋은 글에 발행 목록(index/published.csv)에 없는 주소: {bad[0]} 등 {len(bad)}개. '
+              f'scripts/related_links.py로 만든다')
+        if not 1 <= len(rel) <= 5:
+            W(f'함께 보면 좋은 글 링크가 {len(rel)}개 (1~5개 권장)')
+
     # 날짜 스탬프
     head = body[:900]
     time_sensitive = a.time_sensitive or bool(TIME_WORDS.search(d['title']))
