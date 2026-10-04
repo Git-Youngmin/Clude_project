@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""글 끝에 붙일 '▶ 함께 보면 좋은 글' 블록을 만든다. 발행된 내 글 중 관련 있는 글만 고른다.
+"""'함께 보면 좋은 글' 추천 목록을 출력한다(참고용). **글 파일에는 넣지 않는다: 사용자가 발행할 때 직접 넣는다.**
+발행된 내 글 중 관련 있는 글만 고른다.
 사용:
-  python scripts/related_links.py posts/xxx_naver.txt [--n 3] [--write]
-  - 기본은 블록을 출력만 한다. --write면 글의 [태그] 바로 앞(참고 자료 다음)에 넣거나 기존 블록을 바꾼다
+  python scripts/related_links.py posts/xxx_naver.txt [--n 3]
   - 후보는 index/published.csv(실제 발행 글, 발행 제목·주소)와 articles.csv(분류·시리즈)를 잇는다.
     먼저 python scripts/sync_published.py 로 발행 목록을 갱신한다
 - 선정 기준: 같은 시리즈 > 같은 분류 > 제목 겹침. 관련성이 낮으면 개수가 모자라도 억지로 채우지 않는다
@@ -58,7 +58,6 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('path')
     ap.add_argument('--n', type=int, default=3)
-    ap.add_argument('--write', action='store_true')
     a = ap.parse_args()
     if not PUB.exists():
         sys.exit('index/published.csv가 없습니다. 먼저 python scripts/sync_published.py 를 실행하세요.')
@@ -67,16 +66,6 @@ def main():
         sys.exit('관련 있는 발행 글이 없습니다. 이 글에는 블록을 넣지 않습니다.')
     b = block(items)
     print(b)
-    if a.write:
-        p = pathlib.Path(a.path)
-        text = p.read_text(encoding='utf-8')
-        text = re.sub(r'\n*' + re.escape(HEAD) + r'.*?(?=\n\[태그\])', '', text, flags=re.S)  # 기존 블록 제거
-        i = text.find('[태그]')
-        if i < 0:
-            sys.exit('[태그] 마커가 없어 넣을 위치를 찾지 못했습니다.')
-        text = text[:i].rstrip('\n') + '\n\n\n' + b + '\n\n' + text[i:]
-        p.write_text(text, encoding='utf-8')
-        print(f'→ {p.name}에 넣었습니다 ([태그] 앞)')
 
 
 if __name__ == '__main__':
