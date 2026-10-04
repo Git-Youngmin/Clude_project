@@ -15,6 +15,11 @@
    - `python scripts/rank_check.py 비문증` → 블로그 검색 동작 확인
    - `python scripts/keyword_research.py 녹내장` → 블로그 검색 + 검색어 트렌드 동작 확인
    - 오류가 나면 응답을 보고 `scripts/naver_api.py`의 `hub_request`를 고친다(401이면 앱의 API 권한 확인)
+   - **"Connection reset by peer"(연결 끊김)가 나면**: 2026-10-04 두 번째 세션에서 한 번 발생. 같은 시각 다른 세션에서는
+     같은 주소가 curl·파이썬 모두 정상(401)이었고, 국내 공공 사이트에서도 같은 끊김이 간헐적으로 있었다 → 일시적일 가능성이 큼.
+     이제 스크립트가 3초·8초 간격으로 최대 3번 자동 재시도한다. 그래도 실패하면 아래로 진단한다
+     `curl -sS -o /dev/null -w "%{http_code}\n" "https://naverapihub.apigw.ntruss.com/search/v1/blog?query=test"`
+     → 401이면 네트워크는 정상(잠시 뒤 다시 실행), 000이나 연결 오류가 계속되면 사용자에게 Network access 설정 확인 요청
 3. 정상이면 `python scripts/rank_check.py --published`로 첫 순위 기록(약 140회 호출, 하루 한도 25,000회)
 4. 1순위 후보 종합 분석: `python scripts/keyword_research.py 비문증 녹내장 백내장수술비용 라식라섹차이 치매검사 --expand 10`
 5. 결과로 백로그를 갱신하고 첫 글 주제를 사용자에게 제안 → 승인되면 `WORKFLOW.md` 순서로 작성
