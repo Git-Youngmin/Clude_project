@@ -59,6 +59,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('url')
     ap.add_argument('--grep', help='이 키워드가 들어간 줄과 앞뒤 줄만 출력')
+    ap.add_argument('--after', help='이 문구가 처음 나오는 줄부터 출력(긴 메뉴를 건너뛸 때)')
     ap.add_argument('--max', type=int, default=6000, help='출력 최대 글자 수')
     a = ap.parse_args()
     code, doc = fetch(a.url)
@@ -67,6 +68,9 @@ def main():
     lines = [re.sub(r'\s+', ' ', ln).strip() for ln in ''.join(p.out).split('\n')]
     lines = [ln for ln in lines if ln]
     print(f'[HTTP {code}] {html.unescape(p.title).strip()}\n{a.url}\n')
+    if a.after:
+        start = next((i for i, ln in enumerate(lines) if a.after in ln), None)
+        lines = lines[start:] if start is not None else [f'(문구 "{a.after}" 없음)']
     if a.grep:
         hit = {j for i, ln in enumerate(lines) if a.grep in ln for j in range(max(0, i - 2), min(len(lines), i + 3))}
         lines = [lines[i] for i in sorted(hit)] or [f'(키워드 "{a.grep}" 없음)']
