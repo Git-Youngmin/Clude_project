@@ -16,6 +16,8 @@
   - 입찰가(POST /estimate/median-bid/keyword)는 광고주가 내는 클릭당 입찰가의 중간값. 허용 범위 70~100,000
     (네이버 최소 입찰가 70원과 일치해 원 단위로 해석). 한 번에 최대 200개
 
+광고클릭(clicks): 최근 30일 광고 1개당 평균 월 클릭 수(PC+모바일, keywordstool의 monthlyAve*ClkCnt).
+  광고를 실제로 누르는 검색자가 있는지 보는 보조값. 높으면 광고주가 돈을 쓰는 상업성 키워드(추정)
 해석 주의: 입찰가는 광고주 단가이지 애드포스트 수익이 아니다. 주제 간 "상대적인 광고 가치" 비교에만 쓴다.
 가치지수 = 월 검색량 × 모바일 중간 입찰가 / 1,000,000 (상대값, 단위 없음)
 """
@@ -25,7 +27,7 @@ import naver_api
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'index' / 'keyword_volume.csv'
-COLS = ['date', 'keyword', 'pc', 'mobile', 'total', 'comp', 'bid', 'value', 'hint']
+COLS = ['date', 'keyword', 'pc', 'mobile', 'total', 'comp', 'bid', 'value', 'hint', 'clicks']
 
 
 def volumes(hints):
@@ -83,8 +85,11 @@ def collect(keywords, bid=False, related=0, refresh=False, max_age=7):
         for it in volumes(batch):
             k = it.get('relKeyword', '')
             pc, mo = it.get('monthlyPcQcCnt', ''), it.get('monthlyMobileQcCnt', '')
+            clk = sum(float(it.get(f) or 0) for f in ('monthlyAvePcClkCnt', 'monthlyAveMobileClkCnt')
+                      if str(it.get(f, '')).replace('.', '', 1).isdigit())
             row = {'date': today, 'keyword': k, 'pc': pc, 'mobile': mo, 'total': num(pc) + num(mo),
-                   'comp': it.get('compIdx', ''), 'bid': '', 'value': '', 'hint': 'Y' if k in kws else 'N'}
+                   'comp': it.get('compIdx', ''), 'bid': '', 'value': '', 'hint': 'Y' if k in kws else 'N',
+                   'clicks': round(clk, 1)}
             if k in kws:
                 if k not in rows or rows[k]['date'] != today:
                     rows[k] = row
@@ -105,10 +110,26 @@ def collect(keywords, bid=False, related=0, refresh=False, max_age=7):
             'today': today}
 
 
+def migrate():
+    """CSV 머리글이 COLS와 다르면(칸 추가 전 파일) 새 머리글로 다시 쓴다. 예전 행의 새 칸은 비운다."""
+    if not OUT.exists():
+        return
+    with OUT.open(encoding='utf-8-sig') as f:
+        rd = csv.DictReader(f)
+        if rd.fieldnames == COLS:
+            return
+        old = list(rd)
+    with OUT.open('w', encoding='utf-8-sig', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=COLS, extrasaction='ignore')
+        w.writeheader()
+        w.writerows(old)
+
+
 def save(rows):
     rows = [r for r in rows if r['date'] == datetime.date.today().isoformat()]
     if not rows:
         return 0
+    migrate()
     new = not OUT.exists()
     with OUT.open('a', encoding='utf-8-sig' if new else 'utf-8', newline='') as f:
         w = csv.DictWriter(f, fieldnames=COLS, extrasaction='ignore')

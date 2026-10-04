@@ -24,6 +24,9 @@
              검색량 100 미만은 '수요↓'. 구간은 마피아넷 가이드에서 빌렸고, 포화도 조건은 뺐다(band() 설명). 경험칙
   의도     : 키워드 끝말로 나눈 검색 의도(비용/비교/방법/증상/정보). 제목·구조를 정할 때 쓴다
   시즌     : 13개월 중 최고 달 ÷ 월평균. 2 이상이면 특정 시기에 몰리는 키워드(성수기 1~2개월 전에 쓴다)
+  성수기량 : 성수기 달의 예상 월 검색량 = 현재 검색량 × (최고 달 비율 ÷ 지난달 비율). 데이터랩 비율을 검색광고 30일
+             검색량에 맞춰 환산한 대략값(마피아넷의 월별 검색량 표와 같은 방식으로 추정)
+  광고클릭 : 광고 1개당 월 평균 클릭 수(keyword_volume.py 설명). 높으면 상업성이 강한 키워드
   뉴스7일  : 최근 7일 뉴스 기사 수(뉴스 검색 API 최신순 100개 기준, 다 차면 일수로 환산). 높으면 지금 이슈가 있는 주제.
              소재·날짜 훅 찾기용. 기사 내용은 원문을 열어 확인한다
   최근7일  : 최신순 상위 100개 중 최근 7일 안에 쓰인 글 수. 100개가 모두 7일 안이면 100개가 쌓인 일수로
@@ -50,7 +53,7 @@ MY_LEVEL = '중'
 LEVELS = ['저', '중', '고']
 COLS = ['date', 'keyword', 'total', 'bid', 'value', 'docs', 'saturation', 'recent7', 'my_rank', 'my_url',
         'trend_pct', 'peak_month', 'ages', 'opportunity',
-        'grade', 'naver_month', 'golden', 'band', 'intent', 'season', 'news7']
+        'grade', 'naver_month', 'golden', 'band', 'intent', 'season', 'news7', 'peak_vol', 'clicks']
 INTENTS = [('비용', ('비용', '가격', '금액', '수술비', '보험', '실비', '실손', '급여', '본인부담')),
            ('비교', ('추천', '비교', '차이', '순위', '종류', 'vs')),
            ('방법', ('방법', '하는법', '검사', '치료', '관리', '운동', '청구', '신청', '먹는법')),
@@ -146,13 +149,14 @@ def trends(kws, ages=None):
         for r in res.get('results', []):
             data = [d['ratio'] for d in r.get('data', [])]
             if len(data) < 6:
-                out[r['title']] = ('', '', '')
+                out[r['title']] = ('', '', '', '')
                 continue
             last3, prev3 = sum(data[-3:]) / 3, sum(data[-6:-3]) / 3
             pct = round((last3 / prev3 - 1) * 100) if prev3 else ''
             peak = max(r['data'], key=lambda d: d['ratio'])['period'][5:7].lstrip('0') + '월'
             season = round(max(data) / (sum(data) / len(data)), 1) if sum(data) else ''
-            out[r['title']] = (pct, peak, season)
+            ratio = round(max(data) / data[-1], 2) if data[-1] else ''
+            out[r['title']] = (pct, peak, season, ratio)
     return out
 
 
@@ -181,7 +185,7 @@ def load_today():
     today = datetime.date.today().isoformat()
     with OUT.open(encoding='utf-8-sig') as f:
         # 새 지표(grade 등)가 없는 예전 행은 다시 분석한다
-        return {(r['keyword'], r['ages']): r for r in csv.DictReader(f) if r['date'] == today and r.get('band') and r.get('news7') not in (None, '')}
+        return {(r['keyword'], r['ages']): r for r in csv.DictReader(f) if r['date'] == today and r.get('band') and r.get('news7') not in (None, '') and r.get('peak_vol') is not None}
 
 
 def migrate():
@@ -244,13 +248,14 @@ def main():
         docs, recent, rank, url, month = comp[k]
         sat = round(docs / r['total'], 2) if r['total'] else ''
         opp = round(r['value'] / math.sqrt(sat), 1) if r['value'] and sat else 0
-        pct, peak, season = tr.get(k, ('', '', ''))
+        pct, peak, season, ratio = tr.get(k, ('', '', '', ''))
         out.append({'date': c['today'], 'keyword': k, 'total': r['total'], 'bid': r['bid'], 'value': r['value'],
                     'docs': docs, 'saturation': sat, 'recent7': recent, 'my_rank': rank, 'my_url': url,
                     'trend_pct': pct, 'peak_month': peak, 'ages': ages, 'opportunity': opp,
                     'grade': grade(sat), 'naver_month': month, 'golden': round(r['total'] / (month + 1), 1),
                     'band': band(r['total'], sat), 'intent': intent(k), 'season': season,
-                    'news7': news[k]})
+                    'news7': news[k], 'peak_vol': round(r['total'] * ratio) if ratio else '',
+                    'clicks': r.get('clicks', '')})
     if todo:
         new = not OUT.exists()
         with OUT.open('a', encoding='utf-8-sig' if new else 'utf-8', newline='') as f:
@@ -266,17 +271,18 @@ def main():
           + (f" · 트렌드 연령 {ages}세 이상" if ages else ''))
     print(f"내 수준: {a.level} (✕ = 이 수준으로는 어려움, 추정 기준)")
     print(f"{'':2}{'키워드':<14}{'검색량':>8}{'입찰가':>8}{'가치':>7}{'포화도':>7}{'등급':>3}{'월발행':>7}{'황금':>7}"
-          f"{'공략':>4}{'의도':>4}{'추세':>6}{'성수기':>5}{'시즌':>5}{'뉴스7일':>6}{'기회':>7}")
+          f"{'공략':>4}{'의도':>4}{'추세':>6}{'성수기':>5}{'시즌':>5}{'성수기량':>7}{'광고클릭':>6}{'뉴스7일':>6}{'기회':>7}")
     for r in out:
         pct = f"{int(r['trend_pct']):+d}%" if str(r['trend_pct']).lstrip('-').isdigit() else '-'
         bid = int(r['bid']) if str(r['bid']).isdigit() else 0
         print(f"{'' if ok(r) else '✕':2}{r['keyword']:<14}{int(r['total']):>8,}{bid:>8,}{float(r['value'] or 0):>7}"
               f"{str(r['saturation']):>7}{r['grade']:>3}{str(r['naver_month']):>7}{str(r['golden']):>7}"
               f"{r['band']:>4}{r['intent']:>4}{pct:>6}{r['peak_month'] or '-':>5}{str(r['season'] or '-'):>5}"
+              f"{str(r.get('peak_vol') or '-'):>8}{str(r.get('clicks') if r.get('clicks') not in (None, '') else '-'):>7}"
               f"{str(r.get('news7') or 0):>6}"
               f"{float(r['opportunity'] or 0):>7}")
     print('\n해석: 등급 S·A와 황금점수↑ = 수요 대비 글이 적음 · 공략 = 필요한 블로그 수준 · 시즌 2 이상 = 시기 집중'
-          ' · 뉴스7일↑ = 지금 이슈 · 기회 = 가치÷√포화도(단가 반영)'
+          ' · 성수기량 = 성수기 예상 월 검색량 · 광고클릭↑ = 상업성 · 뉴스7일↑ = 지금 이슈 · 기회 = 가치÷√포화도(단가 반영)'
           '\n저장: index/keyword_research.csv, 검색량은 index/keyword_volume.csv. 호출 현황: python scripts/naver_api.py --status')
 
 
