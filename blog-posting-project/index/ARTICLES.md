@@ -1,10 +1,10 @@
 # 글 목록 (자동 생성: python scripts/build_index.py)
 
-- 전체 파일 75개, 대체된 파일 제외 73편
+- 전체 파일 76개, 대체된 파일 제외 74편
 - status 값: written=작성완료(발행여부 미확인) / published=발행됨 / needs-fix=수정필요 / superseded=다른 글로 대체됨
 - 글을 쓰기 전에 반드시 이 목록에서 중복·유사 주제와 내부 링크 대상(실제 존재하는 글)을 확인한다
 
-## 질환·증상·생활건강 (16편)
+## 질환·증상·생활건강 (17편)
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
@@ -24,6 +24,7 @@
 | 41 | 허리 아플 때 무조건 누우면 안 되는 이유 | `back_pain_exercise_naver.txt` |  | 없음 | N | published |
 | 50 | 정신의학과 가면 기록 남아서 불이익 있다던데, 사실은 이렇습니다 | `psychiatry_record_myth_naver.txt` |  | 2 | N | published |
 | 65 | 차량용 목쿠션 사기 전 체크리스트, 두께부터 확인하세요 | `car_neck_cushion_naver.txt` |  | 3 | Y | published |
+| 76 | 라식 라섹 스마일라식 차이, 각막을 어떻게 깎느냐에 따라 회복이 달라집니다 | `lasik_lasek_smile_difference_naver.txt` | 시력교정 시리즈 | 5 | Y | written |
 
 ## 통증 (14편)
 
