@@ -9,7 +9,7 @@
 ## 1. 주제 확정
 - 중복·유사 글이 있는지 `index/ARTICLES.md`와 `index/BACKLOG.md`를 확인한다
 - 검색 의도를 한 줄로 정리: 이 키워드를 친 사람은 무엇을 해결하려는가 (원문 §3)
-- 키워드 검색량은 모른다. 사용자가 준 수치가 있으면 사용한다
+- 후보 키워드와 표현 변형을 `python scripts/keyword_volume.py 키워드1 키워드2 ... --related 20 --save`로 조회한다(최대 5개씩). 해석 규칙은 `NAVER_OVERRIDES.md` §6. 환경변수가 없으면 사용자가 준 수치만 쓴다
 - 날짜가 걸린 주제면 `--time-sensitive`로 검수할 글로 표시한다
 
 ## 2. 조사 (쓰기 전에)

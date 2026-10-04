@@ -19,7 +19,7 @@
 - 의료·금융 주제에서 진단·치료 지시, 가입·해지·전환·복용 중단 권유
 - SEO 콘텐츠 농장·AI 생성으로 보이는 사이트, 제휴 문구 사이트를 참고 링크로 쓰기
 - 마크다운 사용(네이버 에디터는 `▶` `▷`만), 한글 파일명, `posts/` 밖에 글 저장
-- 검색량을 아는 것처럼 말하기 (모른다. 사용자가 준 수치만 쓴다)
+- 검색량을 추측으로 말하기 (`scripts/keyword_volume.py`로 조회한 수치나 사용자가 준 수치만, 조회일과 함께 쓴다)
 - `reference/`의 강의 자료를 규칙처럼 따르기. 계정 다중 운영·계정/채널 매매·저작권 회피·타인 글 복제·정책 우회는 따르지 않고, 수익 수치는 검증되지 않은 주장으로 취급
 
 ## 매번 하는 것
@@ -54,7 +54,7 @@ docs/  NAVER_OVERRIDES.md  SOURCE_POLICY.md  WORKFLOW.md  DECISIONS_NEEDED.md
        POST_TEMPLATE_naver.txt  SEO_GUIDELINE_ORIGINAL.md(수정 금지)
        guideline_revision_log.md  course_summary.md
 index/ ARTICLES.md(자동)  articles.csv  category_map.csv  BACKLOG.md  LINT_BASELINE.md
-scripts/ lint_post.py  build_index.py  common.py  fetch_page.py  source_domains.json
+scripts/ lint_post.py  build_index.py  common.py  fetch_page.py  keyword_volume.py  source_domains.json
 posts/  *_naver.txt
 reference/ README.md  course_scripts/(강의 녹취 4개, 참고용)
 ```
