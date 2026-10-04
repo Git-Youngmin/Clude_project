@@ -31,6 +31,7 @@
 
 ## 도구 점검 (세션 첫 작업)
 웹 검색과 웹 페이지 열기가 되는지 확인한다. 안 되면 정책·가격·제도·의학 글을 쓰지 말고 사용자에게 알린다.
+WebFetch가 막혀도 `python scripts/fetch_page.py URL [--grep 키워드]`(curl 기반)로 열리면 그것으로 원문을 확인한다. 둘 다 막히면 클라우드 환경의 Network access 설정(Full 권장)을 사용자에게 요청한다.
 네이버 블로그 페이지는 외부에서 열리지 않을 수 있다(차단). 발행된 글의 확인은 사용자가 붙여주는 내용으로 한다.
 
 ## 사용자 선호
@@ -53,7 +54,7 @@ docs/  NAVER_OVERRIDES.md  SOURCE_POLICY.md  WORKFLOW.md  DECISIONS_NEEDED.md
        POST_TEMPLATE_naver.txt  SEO_GUIDELINE_ORIGINAL.md(수정 금지)
        guideline_revision_log.md  course_summary.md
 index/ ARTICLES.md(자동)  articles.csv  category_map.csv  BACKLOG.md  LINT_BASELINE.md
-scripts/ lint_post.py  build_index.py  common.py  source_domains.json
+scripts/ lint_post.py  build_index.py  common.py  fetch_page.py  source_domains.json
 posts/  *_naver.txt
 reference/ README.md  course_scripts/(강의 녹취 4개, 참고용)
 ```
