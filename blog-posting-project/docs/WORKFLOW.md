@@ -18,6 +18,7 @@
 - 중복 확인: `python scripts/find_articles.py 키워드1 키워드2 --recent 5` (띄어쓰기 무시, 표현 변형도 함께 넣는다). 후보는 `index/BACKLOG.md`
 - 검색 의도를 한 줄로 정리: 이 키워드를 친 사람은 무엇을 해결하려는가 (원문 §3)
 - 후보 분석: `python scripts/keyword_research.py 후보1 후보2 ... [--expand 15] [--ages 40]` → 검색량·입찰가·가치·문서수·포화도·최근 7일 발행·내 순위·추세·성수기·기회지수를 한 표로 본다. 검색량·단가만 필요하면 `keyword_volume.py --bid`. 캐시(검색량 7일, 종합 분석 당일)와 호출 간격·429 대기·로그는 자동(`naver_api.py --status`). 해석과 축 배분은 `NAVER_OVERRIDES.md` §6. 키가 없으면 사용자가 준 수치만 쓴다
+- 최종 후보는 사용자에게 블덱스 키워드 분석 조회를 요청하고, 제목 표현의 검색량을 확인한다(기준: `NAVER_OVERRIDES.md` §6-1 주제 확정 3단계)
 - 날짜가 걸린 주제면 검수 때 `--time-sensitive`를 붙인다
 
 ## 2. 조사 (쓰기 전에)

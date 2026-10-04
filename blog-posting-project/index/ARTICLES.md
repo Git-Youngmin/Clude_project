@@ -24,7 +24,7 @@
 | 41 | 허리 아플 때 무조건 누우면 안 되는 이유 | `back_pain_exercise_naver.txt` |  | 없음 | N | published |
 | 50 | 정신의학과 가면 기록 남아서 불이익 있다던데, 사실은 이렇습니다 | `psychiatry_record_myth_naver.txt` |  | 2 | N | published |
 | 65 | 차량용 목쿠션 사기 전 체크리스트, 두께부터 확인하세요 | `car_neck_cushion_naver.txt` |  | 3 | Y | published |
-| 76 | 라식 라섹 스마일라식 차이, 각막을 어떻게 깎느냐에 따라 회복이 달라집니다 | `lasik_lasek_smile_difference_naver.txt` | 시력교정 시리즈 | 5 | Y | written |
+| 76 | 라식 라섹 차이, 스마일라식까지 회복 기간과 부작용 비교 | `lasik_lasek_smile_difference_naver.txt` | 시력교정 시리즈 | 5 | Y | written |
 
 ## 통증 (14편)
 
