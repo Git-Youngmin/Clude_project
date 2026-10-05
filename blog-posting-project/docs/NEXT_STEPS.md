@@ -3,7 +3,7 @@
 새 세션은 이전 대화를 기억하지 못한다. 진행 상황과 남은 일만 여기에 적는다. 규칙은 다른 문서에 있다.
 
 ## 지금 상태
-- 2026-10-04 세션에서 저장소 정리·도구·전략을 갖춤 (브랜치 `claude/sharp-franklin-vyrwbi`)
+- 2026-10-04 세션에서 저장소 정리·도구·전략을 갖춤 (2026-10-05 PR #1로 main에 합침. 새 세션은 main에서 시작)
 - 검색광고 API(`NAVER_AD_*`): 실호출 정상 확인
 - NAVER API HUB(`NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`): 실호출 정상 확인(2026-10-04). 세션 프록시가 간헐적으로
   연결을 끊는다(Connection reset). `naver_api.py`가 자동 재시도(아래 2번 참고)
