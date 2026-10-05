@@ -121,6 +121,21 @@ def lint(path, a, index_rows):
     if urls and not any(k == 'ab' for k, _ in kinds):
         W('공식기관·언론 등 A/B급 출처가 하나도 없음')
 
+    # 함께 보면 좋은 글: 실제 발행된 내 글 주소만 허용
+    rel = related_urls(d)
+    if d['related']:
+        pub_csv = ROOT / 'index' / 'published.csv'
+        known = set()
+        if pub_csv.exists():
+            with pub_csv.open(encoding='utf-8-sig') as f:
+                known = {r['url'] for r in csv.DictReader(f)}
+        bad = [u for u in rel if u.split('?')[0] not in known]
+        if bad:
+            E(f'함께 보면 좋은 글에 발행 목록(index/published.csv)에 없는 주소: {bad[0]} 등 {len(bad)}개. '
+              f'scripts/related_links.py로 만든다')
+        if not 1 <= len(rel) <= 5:
+            W(f'함께 보면 좋은 글 링크가 {len(rel)}개 (1~5개 권장)')
+
     # 날짜 스탬프
     head = body[:900]
     time_sensitive = a.time_sensitive or bool(TIME_WORDS.search(d['title']))
@@ -153,16 +168,17 @@ def lint(path, a, index_rows):
     # 내부 참조(수동 확인용)
     refs = sorted({m.group(0) for m in XREF.finditer(body)})
     for r in refs:
-        I(f"내부 참조 확인 필요(index/articles.csv에 실제 있는 글인지): '{r}'")
+        I(f"내부 참조 확인 필요(scripts/find_articles.py로 실제 있는 글인지): '{r}'")
 
     # 변주 검사 (새 글 작성 시 --check-variety)
     if a.check_variety and index_rows:
-        recent = [r for r in index_rows if r.get('file') != p.name][-5:]
+        me = file_key(p.name)
+        recent = [r for r in index_rows if file_key(r.get('file', '')) != me][-5:]
         op = first_line(d)
         same = sum(1 for r in recent if r.get('opener') == op)
         if same >= 2:
             W(f"도입 문구가 최근 5편 중 {same}편과 동일: '{op}' (원문 §10 기계적 구조 회피)")
-        last3 = [int(r.get('faq') or 0) for r in index_rows if r.get('file') != p.name][-3:]
+        last3 = [int(r.get('faq') or 0) for r in index_rows if file_key(r.get('file', '')) != me][-3:]
         q, _ = faq_counts(d)
         if len(last3) == 3 and all(x == q for x in last3):
             W(f'FAQ 개수가 최근 3편과 모두 {q}개로 동일 (주제 복잡도에 맞게 2~4개로 변주)')

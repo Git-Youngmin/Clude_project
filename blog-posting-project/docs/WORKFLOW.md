@@ -1,57 +1,57 @@
 # 글 1편 작성 절차 (매번 이 순서대로)
 
-## 0. 세션 시작 시 (한 번)
-1. `CLAUDE.md` → `docs/NAVER_OVERRIDES.md` → `docs/SOURCE_POLICY.md`를 읽는다
-2. **`docs/SEO_GUIDELINE_ORIGINAL.md`를 실제로 연다.** 최소한 §6 §7 §9 §10 §14 §15 §16 §22 §23 §24 §26 §31. 요약이나 기억에 의존하지 않는다
-3. **도구 점검**: 웹 검색과 웹 페이지 열기가 되는지 첫 작업으로 확인한다. 안 되면 정책·가격·제도·의학 글을 쓰지 말고 사용자에게 보고한다
-4. `index/ARTICLES.md`를 읽어 이미 쓴 글과 시리즈를 파악한다
+규칙 본문은 `NAVER_OVERRIDES.md`(내용·형식)와 `SOURCE_POLICY.md`(출처)에 있다. 이 문서는 순서와 명령어만 다룬다.
+
+## 0. 세션 시작 시 도구 점검 (한 번)
+- 웹 검색과 웹 페이지 열기가 되는지 확인한다. WebFetch가 막혀도 `python scripts/fetch_page.py URL`(curl 기반)로 열리면 그것으로 원문을 확인한다
+- 둘 다 막히면 정책·가격·제도·의학 글을 쓰지 말고, 클라우드 환경의 Network access 설정(Full 권장)을 사용자에게 요청한다
+- 네이버 블로그 페이지는 외부에서 열리지 않을 수 있다. 발행된 글의 확인은 사용자가 붙여주는 내용으로 한다
+- API 키 확인: `python scripts/naver_api.py --status` (검색광고 키 3개 `NAVER_AD_*`, API HUB 키 2개 `NAVER_CLIENT_ID`·`NAVER_CLIENT_SECRET`. 없으면 해당 기능만 빼고 진행)
+
+## 주간 루틴 (성장 루프, 주 1회)
+1. 사용자가 준 실제 순위(블덱스 블로그 메뉴·직접 검색)를 `index/serp_observations.csv`에 기록. 새 글은 `python scripts/index_check.py --recent 3`으로 API 색인 여부만 참고(미발견이어도 누락으로 단정하지 않음)
+2. `python scripts/keyword_research.py --from-ranked`: 실제 순위 20위 안에 든 키워드의 연관어 중 아직 안 쓴 고가치 후보를 분석
+3. 결과를 `index/BACKLOG.md`에 반영하고, `NAVER_OVERRIDES.md` §6-2 축 비중을 성과에 맞게 조정 제안
+4. 사용자에게 받은 블로그 통계(조회수·유입 검색어)가 있으면 함께 보고에 반영
 
 ## 1. 주제 확정
-- 중복·유사 글이 있는지 `index/ARTICLES.md`와 `index/BACKLOG.md`를 확인한다
+- 중복 확인: `python scripts/find_articles.py 키워드1 키워드2 --recent 5` (띄어쓰기 무시, 표현 변형도 함께 넣는다). 후보는 `index/BACKLOG.md`
 - 검색 의도를 한 줄로 정리: 이 키워드를 친 사람은 무엇을 해결하려는가 (원문 §3)
-- 키워드 검색량은 모른다. 사용자가 준 수치가 있으면 사용한다
-- 날짜가 걸린 주제면 `--time-sensitive`로 검수할 글로 표시한다
+- 후보 분석: `python scripts/keyword_research.py 후보1 후보2 ... [--expand 15] [--ages 40]` → 검색량·입찰가·가치·문서수·포화도·최근 7일 발행·내 순위·추세·성수기·기회지수를 한 표로 본다. 검색량·단가만 필요하면 `keyword_volume.py --bid`. 캐시(검색량 7일, 종합 분석 당일)와 호출 간격·429 대기·로그는 자동(`naver_api.py --status`). 해석과 축 배분은 `NAVER_OVERRIDES.md` §6. 키가 없으면 사용자가 준 수치만 쓴다
+- 최종 후보는 사용자에게 블덱스 키워드 분석 조회를 요청하고, 제목 표현의 검색량을 확인한다(기준: `NAVER_OVERRIDES.md` §6-1 주제 확정 3단계)
+- 날짜가 걸린 주제면 검수 때 `--time-sensitive`를 붙인다
 
 ## 2. 조사 (쓰기 전에)
+- 독자 질문: `python scripts/questions.py "키워드"` → 지식iN·카페 최신 질문 20개(약 500토큰). FAQ·소제목의 **주제**만 참고하고, 문장 복사·근거 사용 금지. 병원명이 나온 질문은 쓰지 않는다
 - 검색 쿼리는 짧고 구체적으로, 서로 다른 각도로 여러 번. 핵심 사실은 원문 페이지를 연다
-- 출처 등급(`SOURCE_POLICY.md`)을 매기고, 충돌하는 내용은 정리해둔다
-- 의료·금융 주제는 "독자가 틀리면 손해 보는 정보"를 먼저 골라 가장 강한 출처로 확인한다
-- 조사 후 "근거 상태 메모"를 머릿속이 아니라 대화에 남긴다 (나중에 보고에 쓴다)
+- 페이지 열기: `python scripts/fetch_page.py URL [--grep 키워드] [--after 문구]`. 범위를 좁혀 필요한 부분만 본다(기본 4000자, 메뉴 자동 제거, `--full`은 전체)
+- 도구는 사이트의 robots.txt를 먼저 확인하고, 자동 접근이 막힌 곳(예: 건보공단 `/nhis/` 경로, 네이버 블로그)은 열지 않는다. 그때는 같은 내용의 다른 공식 출처(복지부 보도자료·고시 PDF·정책브리핑)를 쓰거나 사용자에게 화면 내용을 요청한다. 링크로 주소를 거는 것은 문제없다
+- 첨부 PDF(고시·보도자료)는 robots.txt가 허용하는 사이트에서만 내려받아 `pdftotext -layout`으로 텍스트를 뽑은 뒤 `grep`으로 필요한 줄만 본다
+- 출처 등급과 충돌 처리는 `SOURCE_POLICY.md`. 의료·금융은 "틀리면 독자가 손해 보는 정보"부터 가장 강한 출처로 확인한다
+- 조사 후 "근거 상태 메모"를 대화에 남긴다 (보고에 쓴다)
 
 ## 3. 작성
-- `docs/POST_TEMPLATE_naver.txt` 구조. 도입은 최근 5편과 겹치지 않게 변주
-- 각 H2는 검색자가 치는 질문이나 상황 표현으로. 각 H3의 첫 문장은 직접 답
-- FAQ는 **본문 재서술이 아니라 다음 궁금증**. 개수는 2~4개로 변주
-- 첫 문단에 날짜 스탬프(시점 의존 주제), 정의문이나 직접 답
-- 면책 문단은 주제에 맞게 다른 문장으로
+- `docs/POST_TEMPLATE_naver.txt` 뼈대에 `NAVER_OVERRIDES.md` 규칙을 적용한다. 도입·FAQ 개수·면책 문장은 `find_articles.py --recent 5` 결과와 겹치지 않게
 
 ## 4. 검수 (필수)
 ```
 python scripts/lint_post.py posts/파일명_naver.txt --check-variety [--time-sensitive] [--no-refs]
 ```
 - ERROR는 모두 고친다. WARN은 하나씩 읽고 타당한 이유가 있으면 두되, 보고에 적는다
-- INFO의 "내부 참조 확인 필요"는 `index/ARTICLES.md`에서 그 글이 실제로 있는지 직접 확인한다
-- 미분류 도메인이 나오면 등급을 정해 `source_domains.json`에 등록한다
+- INFO "내부 참조 확인 필요"는 `find_articles.py`로 그 글이 실제로 있는지 확인한다
+- 미분류 도메인이 나오면 등급을 정해 `scripts/source_domains.json`에 등록한다
+- 검수 도구가 못 보는 것(직접 확인): 참고 링크를 실제로 열었는가, 약한 출처를 단독 근거로 쓰지 않았는가, 경험·후기를 지어내지 않았는가, 가입·해지·복용 중단을 권유하지 않았는가
 
 ## 5. 인덱스 갱신
 ```
 python scripts/build_index.py
 ```
-- 새 글의 `category`, `series`를 `index/articles.csv`에서 채운다(비어 있으면 `category_map.csv`에 추가 후 다시 실행)
-- 사용자가 발행했다고 알려주면 `status=published`, `published_url`을 기록한다
+- 새 글의 분류는 `index/category_map.csv`에 `파일명,분류,시리즈,` 한 줄을 추가하고 다시 실행한다
+- 함께 보면 좋은 글은 사용자가 발행 때 직접 넣는다. 보고에 추천 목록을 줄 때만 `python scripts/related_links.py posts/파일명_naver.txt`
+- 사용자가 발행 주소를 알려주면: `python scripts/sync_published.py --add URL "발행 제목"` → `python scripts/build_index.py` (여러 편이면 목록을 파일로 받아 `--import`). 네이버에는 접속하지 않는다
+- 쓴 주제는 `index/BACKLOG.md`에서 지운다
 
-## 6. 사용자에게 보고
-`NAVER_OVERRIDES.md` §5 형식. 근거가 약한 부분을 숨기지 않는다.
-
-## 7. 커밋
-- 한 글당 한 커밋: `post: {주제} ({파일명})`
-- 규칙 문서를 바꿀 때는 별도 커밋: `docs: ...` (원문 가이드라인 `SEO_GUIDELINE_ORIGINAL.md`는 사용자가 지시할 때만 수정)
-
-## 자주 하는 실수 점검표
-- [ ] 같은 도입 문구를 또 썼는가
-- [ ] FAQ가 본문을 요약한 것은 아닌가, 개수가 또 3개인가
-- [ ] 날짜가 본문 첫 문단에 있는가
-- [ ] 참고 링크는 실제로 열어본 것인가, 약한 출처를 단독 근거로 쓰지 않았는가
-- [ ] 존재하지 않는 글을 "앞서 정리한 글"이라고 하지 않았는가
-- [ ] 써보지 않은 제품·가보지 않은 장소를 경험한 것처럼 쓰지 않았는가
-- [ ] 가입·해지·복용 중단을 권유하는 문장이 없는가
+## 6. 보고와 커밋
+- 세션을 마치기 전 `docs/NEXT_STEPS.md`를 갱신한다(지금 상태, 다음 할 일, 사용자에게 받을 것)
+- 보고: `NAVER_OVERRIDES.md` §5 형식. 근거가 약한 부분을 숨기지 않는다
+- 커밋: 한 글당 한 커밋 `post: {주제} ({파일명})`. 규칙 문서 변경은 별도 커밋 `docs: ...`. `SEO_GUIDELINE_ORIGINAL.md`는 사용자가 지시할 때만 수정

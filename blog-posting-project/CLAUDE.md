@@ -1,37 +1,18 @@
 # CLAUDE.md: 네이버 블로그(건강·의료·보험) 글쓰기 저장소 운영 지침
 
 이 저장소는 한국어 네이버 블로그 글을 쓰고 관리한다. 새 세션은 이 파일부터 읽는다.
-이전 대화·계정 메모리·프로젝트 지식은 **없다고 가정한다.** 규칙은 전부 이 저장소의 파일에 있다.
+이전 대화·계정 메모리·프로젝트 지식은 **없다고 가정한다.** 진행 상황과 남은 일은 **`docs/NEXT_STEPS.md`를 가장 먼저** 본다. 규칙은 전부 이 저장소의 파일에 있고, **각 규칙은 한 문서에만 적는다**(아래 표의 담당 문서). 다른 문서에는 위치만 가리킨다.
 
-## 읽는 순서 (글 작성 전 매번)
-1. `docs/NAVER_OVERRIDES.md`: 출력 형식과 규칙. **원문과 충돌하면 이 문서가 우선**
-2. `docs/SOURCE_POLICY.md`: 출처 등급과 확인 절차
-3. `docs/WORKFLOW.md`: 작성 절차와 점검표
-4. `docs/SEO_GUIDELINE_ORIGINAL.md`: 원문 가이드라인(§6 §7 §9 §10 §14 §15 §16 §22 §23 §24 §26 §31을 **실제로 열어서** 읽는다. 기억·요약으로 대체하지 않는다). 이 파일은 수정하지 않는다
-5. `index/ARTICLES.md`: 이미 쓴 글(중복·내부 링크 확인), `index/BACKLOG.md`: 후보
-6. `docs/DECISIONS_NEEDED.md`: 사용자 결정 대기 항목(기본 동작 포함)
-7. `reference/`: 강의 녹취 등 **참고용**. 규칙이 아니며, 필요할 때만 검색해서 읽는다(통째로 읽지 않는다)
+## 글 작성 전에 읽는 것 (4번 원문만 세션당 1회, 나머지는 매번)
+| 순서 | 문서 | 담당 |
+|---|---|---|
+| 1 | `docs/NAVER_OVERRIDES.md` | 출력 형식, 내용 규칙(금지·필수), 보고 형식, 주제 선정. **원문과 충돌하면 이 문서가 우선** |
+| 2 | `docs/SOURCE_POLICY.md` | 출처 등급, 사실 확인 절차, 링크 형식 |
+| 3 | `docs/WORKFLOW.md` | 작성 절차, 명령어, 도구 점검, 커밋 |
+| 4 | `docs/SEO_GUIDELINE_ORIGINAL.md` | 원문 가이드라인. §6 §7 §9 §10 §14 §15 §16 §22 §23 §24 §26 §31을 **실제로 열어서** 읽는다(기억·요약으로 대체하지 않는다). 수정하지 않는다. **세션당 1회**: 같은 세션에서 여러 편을 쓰면 첫 글 전에만 읽는다. 단 대화가 요약(압축)된 뒤이거나 원문 내용이 대화에 남아 있지 않으면 다시 읽는다 |
+| 5 | `python scripts/find_articles.py 키워드... --recent 5` | 이미 쓴 글(중복·내부 링크)과 최근 도입·FAQ 확인. `index/ARTICLES.md` 전체는 읽지 않는다 |
 
-## 하지 않는 것
-- 확인하지 않은 수치·제도·가격·의학 정보를 기억으로 쓰기 (**먼저 검색하고 원문을 연다**)
-- 지어낸 경험·후기·통계, 써보지 않은 제품 추천, 모델명·순위 추천
-- 존재하지 않는 글을 "앞서 정리한 글"로 언급하기 (`index/ARTICLES.md`에 있는 글만)
-- 의료·금융 주제에서 진단·치료 지시, 가입·해지·전환·복용 중단 권유
-- SEO 콘텐츠 농장·AI 생성으로 보이는 사이트, 제휴 문구 사이트를 참고 링크로 쓰기
-- 마크다운 사용(네이버 에디터는 `▶` `▷`만), 한글 파일명, `posts/` 밖에 글 저장
-- 검색량을 아는 것처럼 말하기 (모른다. 사용자가 준 수치만 쓴다)
-- `reference/`의 강의 자료를 규칙처럼 따르기. 계정 다중 운영·계정/채널 매매·저작권 회피·타인 글 복제·정책 우회는 따르지 않고, 수익 수치는 검증되지 않은 주장으로 취급
-
-## 매번 하는 것
-- 정책·가격·규제 주제는 **첫 문단에 "20XX년 X월 기준"**
-- 참고 자료 링크 2개 이상(실제로 연 URL), 약한 출처는 단독 근거 금지
-- 도입 문구·면책 문구·FAQ 개수를 최근 글과 겹치지 않게 변주
-- 글을 쓰면 반드시: `python scripts/lint_post.py posts/<파일> --check-variety [--time-sensitive]` → ERROR 0 → `python scripts/build_index.py`
-- 넘길 때는 근거 상태(단일 출처, 직접 계산, 일반 상식 문장, 출처 충돌, 날짜 임박)를 숨기지 않고 보고
-
-## 도구 점검 (세션 첫 작업)
-웹 검색과 웹 페이지 열기가 되는지 확인한다. 안 되면 정책·가격·제도·의학 글을 쓰지 말고 사용자에게 알린다.
-네이버 블로그 페이지는 외부에서 열리지 않을 수 있다(차단). 발행된 글의 확인은 사용자가 붙여주는 내용으로 한다.
+필요할 때만 읽는 것: `docs/POST_TEMPLATE_naver.txt`(작성 단계), `index/BACKLOG.md`(주제 고를 때), `docs/DECISIONS_NEEDED.md`(미확정 규칙이 걸릴 때), `reference/`(강의 녹취, **규칙 아님**. 검색해서 필요한 부분만. 계정 다중 운영·계정 매매·저작권 회피·타인 글 복제·정책 우회는 따르지 않고 수익 수치는 검증되지 않은 주장으로 본다)
 
 ## 사용자 선호
 - 한국어로 답한다. 명확하고 구조적이고 간결하게
@@ -39,21 +20,24 @@
 - 읽거나 확인하지 못한 자료는 추정이라고 밝힌다
 - 모르는 것은 모른다고 말한다 (지금까지 모든 수정은 사용자가 사실 오류를 짚어서 이뤄졌다)
 
-## 프로젝트 현황 (2026-10-03 기준)
+## 프로젝트 현황 (2026-10-04 기준)
 - 블로그: 네이버 `blog.naver.com/hym980610`, 건강·의료·보험 정보 중심. 티스토리는 운영 중단
-- 애드포스트 2026-10-02 승인. 일 방문자 약 200명, 평균 체류 약 3분(사용자 제공)
-- 방향: 트래픽 기반이 잡혀 고단가(의료·보험 계열) 주제로 점진 이동. 이미 쓴 주제는 제외
-- 글 현황: `index/ARTICLES.md` (72편 + 대체 파일 2개), 기준선: `index/LINT_BASELINE.md`
+- 애드포스트 2026-10-02 승인. 일 방문자 약 250명(2026-10-04), 평균 체류 약 3분(사용자 제공)
+- 목표: 광고 수익 극대화. 노출·CTR이 나오는 주제를 네이버 제재 없이(수익화가 막히면 끝이므로 제재 회피 우선). 전략은 `NAVER_OVERRIDES.md` §6
+- 최근 탈모·통증 키워드로 상위노출·트래픽 경험(지속 여부는 미확인, 사용자 제공). 고단가(의료비·보험)로 단계적으로 이동
+- **실제 블로그에 올라간 발행본이 기준이다.** `posts/`의 파일은 이전 프로젝트에서 옮겨와 발행본과 제목·내용이 다를 수 있다(발행 때 제목을 바꾼 글 다수). 발행 제목은 `index/published.csv`(70편, 2026-10-04)
+- 앞으로 발행은 이 저장소에서만 한다. 발행하면 사용자가 주소·제목을 알려주고 `sync_published.py --add`로 기록한다(네이버 블로그는 robots.txt로 AI 봇 접근을 금지해 직접 가져오지 않는다). 목적은 겹치지 않게 발행하는 것. 최신 경향이 바뀐 주제는 새로 쓸 수 있다
+- 글 현황: `python scripts/find_articles.py --categories`, 기존 글 검수 기준선: `index/LINT_BASELINE.md`
 - 별도 사이트 `k-taxcal.co.kr`(계산기)에 계산기를 올리고 네이버에서 소개글로 연결하는 구조가 있음(소개글 2편 작성). 이 저장소의 직접 범위는 아님
 
 ## 파일 구조
 ```
-CLAUDE.md                  이 파일
-docs/  NAVER_OVERRIDES.md  SOURCE_POLICY.md  WORKFLOW.md  DECISIONS_NEEDED.md
-       POST_TEMPLATE_naver.txt  SEO_GUIDELINE_ORIGINAL.md(수정 금지)
-       guideline_revision_log.md  course_summary.md
-index/ ARTICLES.md(자동)  articles.csv  category_map.csv  BACKLOG.md  LINT_BASELINE.md
-scripts/ lint_post.py  build_index.py  common.py  source_domains.json
-posts/  *_naver.txt
+docs/    NEXT_STEPS.md(인계)  NAVER_OVERRIDES.md  SOURCE_POLICY.md  WORKFLOW.md  POST_TEMPLATE_naver.txt  DECISIONS_NEEDED.md
+         SEO_GUIDELINE_ORIGINAL.md(수정 금지)  guideline_revision_log.md  course_summary.md
+index/   articles.csv  ARTICLES.md(자동 생성)  published.csv  category_map.csv  BACKLOG.md  LINT_BASELINE.md
+         keyword_volume.csv  keyword_research.csv  serp_observations.csv(실제 순위)  index_check.csv
+scripts/ lint_post.py  build_index.py  find_articles.py  fetch_page.py  keyword_volume.py  keyword_research.py  questions.py(지식iN·카페 독자 질문)  index_check.py(API 색인 확인)
+         naver_api.py(검색광고 API 공통·호출 제한·로그)  related_links.py  sync_published.py  common.py  source_domains.json
+posts/   *_naver.txt (글은 여기에만 저장)
 reference/ README.md  course_scripts/(강의 녹취 4개, 참고용)
 ```
