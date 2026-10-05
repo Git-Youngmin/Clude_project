@@ -85,7 +85,8 @@ def competition(q):
 
 def new_posts(items, days, naver_only=False):
     """최신순 items에서 최근 days일 안의 글 수. 100개가 그 기간 안에 다 차면 쌓인 일수(오늘 포함)로 환산."""
-    today = datetime.date.today()
+    # postdate는 한국 날짜라 서버(UTC) 날짜로 계산하면 자정 직후 글이 '내일'로 잡혀 0으로 나누게 된다
+    today = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date()
     dated = [(datetime.datetime.strptime(it['postdate'], '%Y%m%d').date(), it) for it in items
              if len(it.get('postdate', '')) == 8]
     if not dated:
@@ -93,7 +94,7 @@ def new_posts(items, days, naver_only=False):
     pick = lambda xs: [d for d, it in xs if not naver_only or 'blog.naver.com' in it.get('link', '')]
     oldest = min(d for d, _ in dated)
     if len(items) >= 100 and (today - oldest).days < days:
-        return round(len(pick(dated)) * days / ((today - oldest).days + 1))
+        return round(len(pick(dated)) * days / max(1, (today - oldest).days + 1))
     return len(pick([(d, it) for d, it in dated if (today - d).days < days]))
 
 
