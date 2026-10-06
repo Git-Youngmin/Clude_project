@@ -1,6 +1,6 @@
 # 글 목록 (자동 생성: python scripts/build_index.py)
 
-- 전체 파일 83개, 대체된 파일 제외 81편
+- 전체 파일 84개, 대체된 파일 제외 82편
 - status 값: written=작성완료(발행여부 미확인) / published=발행됨 / needs-fix=수정필요 / superseded=다른 글로 대체됨
 - 글을 쓰기 전에 반드시 이 목록에서 중복·유사 주제와 내부 링크 대상(실제 존재하는 글)을 확인한다
 
@@ -75,7 +75,7 @@
 | 77 | 수면 대장내시경 비용, 국가검진은 수면비만 내고 진료는 기준이 다릅니다 | `colonoscopy_sedation_cost_naver.txt` | 검진 비용 시리즈 | 6 | Y | written |
 | 79 | 치매검사 비용, 선별검사는 무료이고 정밀검사는 최대 26만 원까지 지원됩니다 | `dementia_test_cost_naver.txt` | 부모님 돌봄 시리즈 | 4 | Y | written |
 
-## 영양제·성분 (7편)
+## 영양제·성분 (8편)
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
@@ -86,6 +86,7 @@
 | 54 | 식이섬유 영양제, 이 영양소들이랑 같이 못 먹습니다 | `dietary_fiber_supplement_naver.txt` | 영양제 시리즈 | 2 | Y | published |
 | 56 | 혈액순환 영양제 먹기 전 확인할 것, 항응고제 복용자 주의사항 | `blood_circulation_supplement_naver.txt` | 영양제 시리즈 | 2 | Y | published |
 | 80 | 비문증 영양제, 루테인을 먹으면 날파리증이 줄어들까 근거부터 확인하세요 | `floaters_supplement_naver.txt` | 영양제 시리즈 | 4 | Y | written |
+| 83 | 여성 갱년기 영양제는 호르몬제가 아닙니다, 인정된 원료와 기능성 범위 정리 | `menopause_supplement_naver.txt` | 영양제 시리즈 | 5 | Y | written |
 
 ## 탈모 (6편)
 
@@ -143,7 +144,7 @@
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
-| 83 | 여성 갱년기 영양제는 호르몬제가 아닙니다, 인정된 원료와 기능성 범위 정리 | `menopause_supplement_naver.txt` |  | 5 | Y | written |
+| 84 | 스케일링 보험, 연 1회는 1월부터 12월까지이고 7월 기준은 2018년에 바뀌었습니다 | `scaling_insurance_naver.txt` |  | 3 | Y | written |
 
 ## 대체된 파일(참고용)
 
