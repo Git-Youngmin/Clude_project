@@ -1,6 +1,6 @@
 # 글 목록 (자동 생성: python scripts/build_index.py)
 
-- 전체 파일 84개, 대체된 파일 제외 82편
+- 전체 파일 85개, 대체된 파일 제외 83편
 - status 값: written=작성완료(발행여부 미확인) / published=발행됨 / needs-fix=수정필요 / superseded=다른 글로 대체됨
 - 글을 쓰기 전에 반드시 이 목록에서 중복·유사 주제와 내부 링크 대상(실제 존재하는 글)을 확인한다
 
@@ -47,6 +47,21 @@
 | 69 | 오른쪽 갈비뼈 아래 통증, 둔한지 쥐어짜는지 숨 쉴 때 아픈지로 원인이 갈립니다 | `right_rib_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
 | 78 | 엘보우 통증, 팔꿈치 바깥쪽이면 테니스엘보 안쪽이면 골프엘보입니다 | `elbow_pain_naver.txt` | 통증 시리즈 | 3 | N | written |
 
+## 제도·정책·서류 (10편)
+
+| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
+|---|---|---|---|---|---|---|
+| 4 | 정신건강 심리상담 바우처, 나도 신청될까? (2026년 대상·신청방법) | `심리상담바우처_네이버.txt` |  | 없음 | Y | published |
+| 6 | 상급종합병원 원격진료, 사실은 원칙적으로 안 됩니다 | `상급종합병원_원격진료_네이버.txt` |  | 없음 | Y | published |
+| 16 | 민생회복 소비쿠폰 최대 60만원, 나는 얼마 받을까 | `consumer_coupon_naver.txt` |  | 2 | Y | published |
+| 21 | 건강보험료 오를까 동결될까, 9월 8일 결정됩니다 | `health_insurance_rate_naver.txt` |  | 2 | Y | published |
+| 42 | 건강보험 자격득실확인서, 납부확인서랑 헷갈리지 마세요 | `health_insurance_certificate_naver.txt` |  | 2 | N | published |
+| 72 | 병원동행매니저 이용 요금 총정리, 서울시는 시간당 5천 원 민간은 얼마나 다를까 | `hospital_companion_manager_naver.txt` |  | 4 | Y | written |
+| 75 | 2026년 건강검진 대상자, 짝수년생이면 12월 31일 전에 받으세요 | `national_health_checkup_2026_naver.txt` |  | 7 | Y | written |
+| 77 | 수면 대장내시경 비용, 국가검진은 수면비만 내고 진료는 기준이 다릅니다 | `colonoscopy_sedation_cost_naver.txt` | 검진 비용 시리즈 | 6 | Y | written |
+| 79 | 치매검사 비용, 선별검사는 무료이고 정밀검사는 최대 26만 원까지 지원됩니다 | `dementia_test_cost_naver.txt` | 부모님 돌봄 시리즈 | 4 | Y | written |
+| 84 | 스케일링 보험, 연 1회는 1월부터 12월까지이고 7월 기준은 2018년에 바뀌었습니다 | `scaling_insurance_naver.txt` | 치과 비용 시리즈 | 3 | Y | written |
+
 ## 이슈·시즌·물가 (9편)
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
@@ -60,20 +75,6 @@
 | 32 | 피자설기, 일반 피자보다 정말 건강할까 | `pizza_seolgi_naver.txt` |  | 없음 | N | published |
 | 39 | 쌀 10kg 가격 부담될 때, 잡곡 섞으면 건강에도 좋은 이유 | `rice_price_grain_naver.txt` |  | 없음 | N | published |
 | 57 | 추석 연휴 문 여는 병원·약국, 이 앱 하나면 끝입니다 | `chuseok_open_hospital_naver.txt` |  | 2 | Y | published |
-
-## 제도·정책·서류 (9편)
-
-| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
-|---|---|---|---|---|---|---|
-| 4 | 정신건강 심리상담 바우처, 나도 신청될까? (2026년 대상·신청방법) | `심리상담바우처_네이버.txt` |  | 없음 | Y | published |
-| 6 | 상급종합병원 원격진료, 사실은 원칙적으로 안 됩니다 | `상급종합병원_원격진료_네이버.txt` |  | 없음 | Y | published |
-| 16 | 민생회복 소비쿠폰 최대 60만원, 나는 얼마 받을까 | `consumer_coupon_naver.txt` |  | 2 | Y | published |
-| 21 | 건강보험료 오를까 동결될까, 9월 8일 결정됩니다 | `health_insurance_rate_naver.txt` |  | 2 | Y | published |
-| 42 | 건강보험 자격득실확인서, 납부확인서랑 헷갈리지 마세요 | `health_insurance_certificate_naver.txt` |  | 2 | N | published |
-| 72 | 병원동행매니저 이용 요금 총정리, 서울시는 시간당 5천 원 민간은 얼마나 다를까 | `hospital_companion_manager_naver.txt` |  | 4 | Y | written |
-| 75 | 2026년 건강검진 대상자, 짝수년생이면 12월 31일 전에 받으세요 | `national_health_checkup_2026_naver.txt` |  | 7 | Y | written |
-| 77 | 수면 대장내시경 비용, 국가검진은 수면비만 내고 진료는 기준이 다릅니다 | `colonoscopy_sedation_cost_naver.txt` | 검진 비용 시리즈 | 6 | Y | written |
-| 79 | 치매검사 비용, 선별검사는 무료이고 정밀검사는 최대 26만 원까지 지원됩니다 | `dementia_test_cost_naver.txt` | 부모님 돌봄 시리즈 | 4 | Y | written |
 
 ## 영양제·성분 (8편)
 
@@ -144,7 +145,7 @@
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
-| 84 | 스케일링 보험, 연 1회는 1월부터 12월까지이고 7월 기준은 2018년에 바뀌었습니다 | `scaling_insurance_naver.txt` |  | 3 | Y | written |
+| 85 | 노안수술 비용, 심평원에서 검색하면 수술명이 아니라 렌즈 제품별 가격으로 나옵니다 | `presbyopia_surgery_cost_naver.txt` |  | 6 | Y | written |
 
 ## 대체된 파일(참고용)
 
