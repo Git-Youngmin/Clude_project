@@ -41,3 +41,7 @@ scripts/ lint_post.py  build_index.py  find_articles.py  fetch_page.py  keyword_
 posts/   *_naver.txt (글은 여기에만 저장)
 reference/ README.md  course_scripts/(강의 녹취 4개, 참고용)
 ```
+
+## 후보 표·지표 보정 (필수 규칙)
+- 후보 표에는 **기회점수와 월 발행**을 같이 보여준다. 경쟁 구간은 검색량 기준 필요 수준 추정이라고 밝힌다
+- 글을 쓰기 전 키워드 지표를 `index/calibration.csv`에 기록하고, 사용자가 주는 조회수 순위 화면은 `index/views_snapshots.csv`에 쌓아 `scripts/calibrate.py`로 실제 조회수와 맞춰 본다. 자세한 절차는 `docs/WORKFLOW.md` '지표 보정 루프'
