@@ -1,6 +1,6 @@
 # 글 목록 (자동 생성: python scripts/build_index.py)
 
-- 전체 파일 87개, 대체된 파일 제외 85편
+- 전체 파일 88개, 대체된 파일 제외 86편
 - status 값: written=작성완료(발행여부 미확인) / published=발행됨 / needs-fix=수정필요 / superseded=다른 글로 대체됨
 - 글을 쓰기 전에 반드시 이 목록에서 중복·유사 주제와 내부 링크 대상(실제 존재하는 글)을 확인한다
 
@@ -113,7 +113,7 @@
 | 63 | 팔뚝살 운동해도 안 빠지는 이유, 사실 지방이 아니었어요 | `arm_fat_exercise_naver.txt` |  | 없음 | N | published |
 | 64 | 위고비 끊으면 한 달에 얼마나 다시 찔까, 평균 400g이지만 5kg 느는 사람도 있습니다 | `wegovy_stop_rebound_naver.txt` |  | 3 | Y | published |
 
-## 치과 (4편)
+## 치과 (5편)
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
@@ -121,6 +121,7 @@
 | 46 | 치과 레진 비용, 앞니냐 어금니냐에 따라 갈립니다 | `dental_resin_cost_naver.txt` | 치과 비용 시리즈 | 없음 | N | published |
 | 59 | 치과 크라운 비용, 같은 지르코니아인데 50만원부터 100만원까지 차이 나는 이유 | `dental_crown_cost_naver.txt` | 치과 비용 시리즈 | 3 | Y | published |
 | 82 | 치아교정 비용, 소비자원 피해구제 사례에서는 70만 원부터 1,400만 원까지 갈렸습니다 | `orthodontic_cost_naver.txt` | 치과 비용 시리즈 | 8 | Y | written |
+| 88 | 충치치료 비용, 레진 충전은 약 10만 원대, 인레이는 30만~47만 원대로 신고돼 있습니다 | `cavity_treatment_cost_naver.txt` | 치과 비용 시리즈 | 2 | Y | written |
 
 ## 실손·보험 (3편)
 
