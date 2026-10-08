@@ -42,7 +42,7 @@
 3. 새 URL로 내부 링크를 보강할 글이 있으면 알려 준다(NEXT_STEPS 대기 목록 참고)
 
 ## R6. 조회수 순위 화면·애드포스트 화면을 보낼 때(기회점수 보정)
-1. 화면 시각과 순위·제목 앞부분·조회수를 `index/views_snapshots.csv`에 적고, 누적은 `views_cumulative.csv`에, 애드포스트 일별 수치는 `index/adpost_daily.csv`에 적는다
+1. 화면 시각과 순위·제목 앞부분·조회수를 `index/views_snapshots.csv`에 적고, 누적은 `views_cumulative.csv`에, 애드포스트 일별 수치는 `index/adpost_daily.csv`에, '수익 기여 콘텐츠' 화면(노출 기여도 상위·클릭 기여도)은 `index/adpost_content.csv`에 적는다(클릭 기여 글은 정확, 노출 막대는 눈대중 추정이라고 표시)
 2. `python scripts/calibrate.py` → `python scripts/score_v2.py --log`(로그는 `index/calibration_log.csv`에 쌓인다)
 3. 보고는 짧게 한다: 어느 글이 빨리 오르는지, 실험 글(시즌·트래픽·아침 발행)의 경과, 점수와 조회수의 순위상관(경과일 보정값 우선). **20편 미만이면 규칙을 바꾸지 않는다**고 함께 말한다
 4. 흐름이 끊기지 않을 때 `[기회점수 보정용 요청]`이라고 밝히고 자료를 한두 가지 요청한다. 예: 자정 직후 조회수 순위 화면, 애드포스트 일별 화면, 유입 검색어 비율, 통계 엑셀 내보내기
