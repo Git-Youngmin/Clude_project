@@ -29,6 +29,7 @@
 
 ## R3. 심평원 비급여 가격이 필요할 때
 - 1순위는 API(`reference/hira_npay_api_guide.md`, 원문 `reference/hira_npay_openapi_guide_2019.docx`)다. 단 2026-10-08 시험에서 웹 화면 수치와 불일치했고 의원 자료가 없어 **글 근거로는 보류** 중이다(`reference/hira_npay_api_test_2026-10-08.md`). 불일치가 해결되기 전에는 캡처를 쓴다
+- API 활용안 전체와 시도 결과(의원 자료 없음 확정, 병원급 이상 전용, 신청만 하면 쓰는 서비스 4개): `reference/hira_npay_api_uses_2026-10-09.md`
 - 캡처를 요청할 때는 링크 `https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000`을 주고, 어떤 화면이 필요한지 구체적으로 말한다(항목 경로, '지역별·규모별 금액비교' 지도, 평균/중간/최빈 기준, 의원 규모 등). 한 번에 다 요청하고, 받은 뒤 "충분한지"에 바로 답한다
 - 받은 수치는 `reference/hira_npay_<항목>_<날짜>.md`에 옮겨 적는다. 병원 이름은 글에 쓰지 않는다
 
