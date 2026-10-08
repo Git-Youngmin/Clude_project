@@ -24,7 +24,7 @@
 | 41 | 허리 아플 때 무조건 누우면 안 되는 이유 | `back_pain_exercise_naver.txt` |  | 없음 | N | published |
 | 50 | 정신의학과 가면 기록 남아서 불이익 있다던데, 사실은 이렇습니다 | `psychiatry_record_myth_naver.txt` |  | 2 | N | published |
 | 65 | 차량용 목쿠션 사기 전 체크리스트, 두께부터 확인하세요 | `car_neck_cushion_naver.txt` |  | 3 | Y | published |
-| 76 | 라식 라섹 차이, 스마일라식까지 회복 기간과 부작용 비교 | `lasik_lasek_smile_difference_naver.txt` | 시력교정 시리즈 | 5 | Y | written |
+| 76 | 라식 라섹 차이, 스마일라식까지 회복 기간과 부작용 비교 | `lasik_lasek_smile_difference_naver.txt` | 시력교정 시리즈 | 5 | Y | published |
 | 81 | 스마일라식 비용, 심평원 비급여 가격표에서는 라식 항목으로 찾아야 나옵니다 | `smile_lasik_cost_naver.txt` | 시력교정 시리즈 | 4 | Y | written |
 | 85 | 노안수술 비용, 심평원에서 검색하면 수술명이 아니라 렌즈 제품별 가격으로 나옵니다 | `presbyopia_surgery_cost_naver.txt` | 시력교정 시리즈 | 6 | Y | written |
 | 87 | 모발이식 비용, 심평원 공개 금액 기준으로 2,000모 이상은 평균 약 696만 원입니다 | `hair_transplant_cost_naver.txt` | 탈모 시리즈 | 2 | Y | written |
@@ -47,7 +47,7 @@
 | 62 | 왼쪽 등 통증, 근육통이라고 넘기기 전에 심장부터 확인해야 하는 경우 | `left_back_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
 | 68 | 오른쪽 아랫배 통증, 맹장염은 처음엔 명치나 배꼽 주위에서 시작합니다 | `right_lower_abdomen_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
 | 69 | 오른쪽 갈비뼈 아래 통증, 둔한지 쥐어짜는지 숨 쉴 때 아픈지로 원인이 갈립니다 | `right_rib_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
-| 78 | 엘보우 통증, 팔꿈치 바깥쪽이면 테니스엘보 안쪽이면 골프엘보입니다 | `elbow_pain_naver.txt` | 통증 시리즈 | 3 | N | written |
+| 78 | 엘보우 통증, 팔꿈치 바깥쪽이면 테니스엘보 안쪽이면 골프엘보입니다 | `elbow_pain_naver.txt` | 통증 시리즈 | 3 | N | published |
 
 ## 제도·정책·서류 (12편)
 
@@ -58,10 +58,10 @@
 | 16 | 민생회복 소비쿠폰 최대 60만원, 나는 얼마 받을까 | `consumer_coupon_naver.txt` |  | 2 | Y | published |
 | 21 | 건강보험료 오를까 동결될까, 9월 8일 결정됩니다 | `health_insurance_rate_naver.txt` |  | 2 | Y | published |
 | 42 | 건강보험 자격득실확인서, 납부확인서랑 헷갈리지 마세요 | `health_insurance_certificate_naver.txt` |  | 2 | N | published |
-| 72 | 병원동행매니저 이용 요금 총정리, 서울시는 시간당 5천 원 민간은 얼마나 다를까 | `hospital_companion_manager_naver.txt` |  | 4 | Y | written |
+| 72 | 병원동행매니저 이용 요금 총정리, 서울시는 시간당 5천 원 민간은 얼마나 다를까 | `hospital_companion_manager_naver.txt` |  | 4 | Y | published |
 | 75 | 2026년 건강검진 대상자, 짝수년생이면 12월 31일 전에 받으세요 | `national_health_checkup_2026_naver.txt` |  | 7 | Y | written |
-| 77 | 수면 대장내시경 비용, 국가검진은 수면비만 내고 진료는 기준이 다릅니다 | `colonoscopy_sedation_cost_naver.txt` | 검진 비용 시리즈 | 6 | Y | written |
-| 79 | 치매검사 비용, 선별검사는 무료이고 정밀검사는 최대 26만 원까지 지원됩니다 | `dementia_test_cost_naver.txt` | 부모님 돌봄 시리즈 | 4 | Y | written |
+| 77 | 수면 대장내시경 비용, 국가검진은 수면비만 내고 진료는 기준이 다릅니다 | `colonoscopy_sedation_cost_naver.txt` | 검진 비용 시리즈 | 6 | Y | published |
+| 79 | 치매검사 비용, 선별검사는 무료이고 정밀검사는 최대 26만 원까지 지원됩니다 | `dementia_test_cost_naver.txt` | 부모님 돌봄 시리즈 | 4 | Y | published |
 | 84 | 스케일링 보험, 연 1회는 1월부터 12월까지이고 7월 기준은 2018년에 바뀌었습니다 | `scaling_insurance_naver.txt` | 치과 비용 시리즈 | 3 | Y | written |
 | 86 | 요양병원 비용, 입원비는 20%지만 간병비는 따로 내고 내년 시범사업이 예정돼 있습니다 | `nursing_hospital_cost_naver.txt` | 부모님 돌봄 시리즈 | 6 | Y | written |
 | 89 | 자궁경부암검사, 국가검진은 공단이 전액 부담하고 HPV 검사 도입은 논의 단계입니다 | `cervical_cancer_screening_naver.txt` | 건강검진 시리즈 | 6 | Y | written |
@@ -122,7 +122,7 @@
 | 46 | 치과 레진 비용, 앞니냐 어금니냐에 따라 갈립니다 | `dental_resin_cost_naver.txt` | 치과 비용 시리즈 | 없음 | N | published |
 | 59 | 치과 크라운 비용, 같은 지르코니아인데 50만원부터 100만원까지 차이 나는 이유 | `dental_crown_cost_naver.txt` | 치과 비용 시리즈 | 3 | Y | published |
 | 82 | 치아교정 비용, 소비자원 피해구제 사례에서는 70만 원부터 1,400만 원까지 갈렸습니다 | `orthodontic_cost_naver.txt` | 치과 비용 시리즈 | 8 | Y | written |
-| 88 | 충치치료 비용, 레진 충전은 약 10만 원대, 인레이는 30만~47만 원대로 신고돼 있습니다 | `cavity_treatment_cost_naver.txt` | 치과 비용 시리즈 | 2 | Y | written |
+| 88 | 충치치료 비용, 레진 충전은 약 10만 원대, 인레이는 30만~47만 원대로 신고돼 있습니다 | `cavity_treatment_cost_naver.txt` | 치과 비용 시리즈 | 2 | Y | published |
 
 ## 실손·보험 (3편)
 
