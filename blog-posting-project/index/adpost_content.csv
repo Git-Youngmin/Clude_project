@@ -1,4 +1,13 @@
 ﻿date,kind,rank,title_head,file,published,bar_pct,note
+2026-10-02,노출,1,정신의학과 가면,psychiatry_record_myth_naver.txt,2026-9-17,13.3,막대 길이 눈대중(±2%p)
+2026-10-02,노출,2,오른쪽 골반 통증,right_pelvic_pain_naver.txt,2026-9-28,11.9,막대 길이 눈대중(±2%p)
+2026-10-02,노출,3,치과 레진 비용,dental_resin_cost_naver.txt,2026-9-16,9.3,막대 길이 눈대중(±2%p)
+2026-10-02,노출,4,오른쪽 갈비뼈 아래,right_rib_pain_naver.txt,2026-10-2,7.4,막대 길이 눈대중(±2%p)
+2026-10-02,노출,5,탈모약 오리지널 vs 제네릭,hairloss_med_price_naver.txt,2026-9-11,6.6,막대 길이 눈대중(±2%p)
+2026-10-02,노출,6,탈모약 해외직구,hairloss_import_risk_naver.txt,2026-9-21,6.6,막대 길이 눈대중(±2%p)
+2026-10-02,노출,7,오른쪽 가슴통증,right_chest_pain_naver.txt,2026-9-10,5.2,막대 길이 눈대중(±2%p)
+2026-10-02,노출,8,왼쪽 아랫배 통증,left_lower_abdomen_pain_naver.txt,2026-9-22,5.2,막대 길이 눈대중(±2%p)
+2026-10-02,클릭,1,오른쪽 갈비뼈 아래,right_rib_pain_naver.txt,2026-10-2,100,클릭 기여 비율(1클릭=100% 또는 2클릭 각 50%)
 2026-10-03,노출,1,탈모약 오리지널 vs 제네릭,hairloss_med_price_naver.txt,2026-9-11,10.9,막대 길이 눈대중(±2%p)
 2026-10-03,노출,2,오른쪽 골반 통증,right_pelvic_pain_naver.txt,2026-9-28,10.9,막대 길이 눈대중(±2%p)
 2026-10-03,노출,3,오른쪽 등 통증,right_back_pain_naver.txt,2026-9-30,5.7,막대 길이 눈대중(±2%p)
