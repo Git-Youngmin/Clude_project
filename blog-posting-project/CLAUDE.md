@@ -1,7 +1,7 @@
 # CLAUDE.md: 네이버 블로그(건강·의료·보험) 글쓰기 저장소 운영 지침
 
 이 저장소는 한국어 네이버 블로그 글을 쓰고 관리한다. 새 세션은 이 파일부터 읽는다.
-이전 대화·계정 메모리·프로젝트 지식은 **없다고 가정한다.** 진행 상황과 남은 일은 **`docs/NEXT_STEPS.md`를 가장 먼저** 본다. 규칙은 전부 이 저장소의 파일에 있고, **각 규칙은 한 문서에만 적는다**(아래 표의 담당 문서). 다른 문서에는 위치만 가리킨다.
+이전 대화·계정 메모리·프로젝트 지식은 **없다고 가정한다.** 진행 상황과 남은 일은 **`docs/NEXT_STEPS.md`를 가장 먼저** 본다. 사용자의 짧은 요청("후보 10개", "draft로 올렸어", 스크린샷 등)에 무엇을 할지는 **`docs/ROUTINES.md`**(요청→절차 표)를 그다음에 본다. 규칙은 전부 이 저장소의 파일에 있고, **각 규칙은 한 문서에만 적는다**(아래 표의 담당 문서). 다른 문서에는 위치만 가리킨다.
 
 ## 글 작성 전에 읽는 것 (4번 원문만 세션당 1회, 나머지는 매번)
 | 순서 | 문서 | 담당 |
@@ -32,7 +32,7 @@
 
 ## 파일 구조
 ```
-docs/    NEXT_STEPS.md(인계)  NAVER_OVERRIDES.md  SOURCE_POLICY.md  WORKFLOW.md  POST_TEMPLATE_naver.txt  DECISIONS_NEEDED.md
+docs/    NEXT_STEPS.md(인계)  ROUTINES.md(반복 업무)  NAVER_OVERRIDES.md  SOURCE_POLICY.md  WORKFLOW.md  POST_TEMPLATE_naver.txt  DECISIONS_NEEDED.md
          SEO_GUIDELINE_ORIGINAL.md(수정 금지)  guideline_revision_log.md  course_summary.md
 index/   articles.csv  ARTICLES.md(자동 생성)  published.csv  category_map.csv  BACKLOG.md  LINT_BASELINE.md
          keyword_volume.csv  keyword_research.csv  serp_observations.csv(실제 순위)  index_check.csv
