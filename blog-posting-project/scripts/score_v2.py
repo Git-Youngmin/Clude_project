@@ -82,12 +82,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('keywords', nargs='*')
     ap.add_argument('--fit', action='store_true')
+    ap.add_argument('--log', action='store_true', help='모든 스냅샷에 대해 지표별 순위상관을 계산해 index/calibration_log.csv에 저장')
     ap.add_argument('--month', type=int)
     ap.add_argument('--date'); ap.add_argument('--time')
     a = ap.parse_args()
     P = json.load(open(ROOT / 'index/score_params.json', encoding='utf-8'))
     ov = json.load(open(ROOT / 'index/score_overrides.json', encoding='utf-8'))
     now_month = a.month or (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).month
+    if a.log:
+        return log_all(P, ov, now_month)
     if a.fit:
         return fit(P, ov, a, now_month)
     kws = a.keywords or ov['candidates']
@@ -133,6 +136,46 @@ def fit(P, ov, a, now_month):
         spearman([float(c['bid']) for c, *_ in rows], views),
         spearman([float(c['monthly_posts']) for c, *_ in rows], views)))
     print('주의: v0는 사전지식 가중치이고 이 표본은 20편 미만이라 방향만 본다. 경과일이 다른 글이 섞여 있다.')
+
+
+def log_all(P, ov, now_month):
+    """스냅샷마다 지표별 순위상관(조회수, 일 평균 조회수)을 계산해 누적 기록한다. 같은 날짜·시각은 덮어쓴다."""
+    snaps = read('index/views_snapshots.csv')
+    cal = read('index/calibration.csv')
+    keys = sorted({(s['date'], s['time']) for s in snaps})
+    out = []
+    for date, tm in keys:
+        cur = [s for s in snaps if s['date'] == date and s['time'] == tm]
+        rows = []
+        for c in cal:
+            hit = [s for s in cur if s['title_head'].startswith(c['views_key'])]
+            if not hit or not c['published']:
+                continue
+            days = (datetime.date.fromisoformat(date) - datetime.date.fromisoformat(c['published'])).days
+            if days < 0:
+                continue
+            r = dict(bid=c['bid'], total=c['total'], monthly_posts=c['monthly_posts'], intent=c['intent'])
+            rows.append((c, int(hit[0]['views']), days, components(r, P, ov, c['keyword'], now_month)['score']))
+        if len(rows) < 5:
+            continue
+        v = [x[1] for x in rows]
+        vd = [x[1] / (x[2] + 1) for x in rows]
+        def sp(f, y):
+            return spearman([f(x) for x in rows], y)
+        out.append(dict(date=date, time=tm, n=len(rows),
+                        opp_old=sp(lambda x: float(x[0]['opportunity']), v), opp_old_perday=sp(lambda x: float(x[0]['opportunity']), vd),
+                        v0=sp(lambda x: x[3], v), v0_perday=sp(lambda x: x[3], vd),
+                        bid=sp(lambda x: float(x[0]['bid']), v), monthly=sp(lambda x: float(x[0]['monthly_posts']), v),
+                        total=sp(lambda x: float(x[0]['total']), v), golden=sp(lambda x: float(x[0]['golden']), v)))
+    import csv as _csv
+    path = ROOT / 'index/calibration_log.csv'
+    with open(path, 'w', encoding='utf-8-sig', newline='') as f:
+        w = _csv.DictWriter(f, fieldnames=list(out[0].keys())); w.writeheader(); w.writerows(out)
+    print('스냅샷별 순위상관(n>=5). opp_old=기존 기회점수, v0=새 점수, *_perday=경과일 보정(조회수/(경과일+1))')
+    print(f"{'스냅샷':<18}{'n':>3}{'opp_old':>8}{'opp/일':>7}{'v0':>6}{'v0/일':>7}{'입찰가':>7}{'월발행':>7}{'검색량':>7}")
+    for o in out:
+        print(f"{o['date']+' '+o['time']:<18}{o['n']:>3}{o['opp_old']:>8}{o['opp_old_perday']:>7}{o['v0']:>6}{o['v0_perday']:>7}{o['bid']:>7}{o['monthly']:>7}{o['total']:>7}")
+    print('저장: index/calibration_log.csv (표본 20편 전에는 방향만 본다)')
 
 
 if __name__ == '__main__':
