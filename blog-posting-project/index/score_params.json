@@ -1,12 +1,21 @@
 {
-  "_설명": "점수 v0(사전지식 기반, 미검증). 표본 20편 전에는 값을 바꾸지 않는다. 20편 이상 쌓이면 scripts/score_v2.py --fit 결과로 지수·유형계수를 조정한다",
-  "exp_demand": 0.5,
-  "exp_price": 0.5,
-  "exp_volume": 0.15,
-  "demand_cap": 3000,
-  "price_ref": 60000,
-  "volume_ref": 50000,
-  "type_factor": {"비용": 1.0, "증상": 0.8, "방법": 0.8, "정보": 0.7},
-  "season_weight": 0.25,
-  "trend_exp": 0.2
+ "_설명": "점수 v0(사전지식 기반, 미검증). 표본 20편 전에는 값을 바꾸지 않는다. 20편 이상 쌓이면 scripts/score_v2.py --fit 결과로 지수·유형계수를 조정한다",
+ "exp_demand": 0.5,
+ "exp_price": 0.5,
+ "exp_volume": 0.15,
+ "demand_cap": 3000,
+ "price_ref": 60000,
+ "volume_ref": 50000,
+ "type_factor": {
+  "비용": 1.0,
+  "증상": 0.8,
+  "방법": 0.8,
+  "정보": 0.7
+ },
+ "season_weight": 0.25,
+ "trend_exp": 0.2,
+ "click_w_max": 0.5,
+ "click_n0": 90,
+ "click_prior": 5,
+ "_클릭항": "클릭 가능성 항 K = m^w. m = 같은 분류 글의 (클릭 수/글 노출 일수)를 전체 평균으로 나눈 배수(표본이 적으면 1에 가깝게 수축), w = click_w_max * n/(n+click_n0), n = 지금까지 관측한 클릭 수. 데이터가 쌓이면 w가 저절로 커진다. 이미 발행된 글의 조회수 보정(--fit, --log)에는 같은 데이터로 만든 항이라 쓰지 않는다(오염)"
 }

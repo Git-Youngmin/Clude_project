@@ -33,6 +33,50 @@ def month_of(txt):
         return 0
 
 
+CLICK = None   # main()의 후보 목록에서만 클릭 모델을 켠다. --fit/--log(이미 발행된 글의 조회수 보정)는 같은 클릭 데이터로 만든 항이라 끈다(오염 방지)
+
+
+def _pdate(x):
+    x = str(x).replace(' ', '').rstrip('.')
+    for sep in ('-', '.'):
+        t = x.split(sep)
+        if len(t) == 3 and all(i.isdigit() for i in t):
+            return datetime.date(int(t[0]), int(t[1]), int(t[2]))
+    return None
+
+
+def click_model(P):
+    """분류별 클릭률 배수 m(수축)과 반영 비중 w를 돌려준다. 클릭 관측이 없으면 None."""
+    ads = [r for r in read('index/adpost_daily.csv') if num(r.get('impressions')) > 0]
+    if not ads:
+        return None
+    start, end = min(r['date'] for r in ads), max(r['date'] for r in ads)
+    s0, e0 = datetime.date.fromisoformat(start), datetime.date.fromisoformat(end)
+    cat = {r['file']: r['category'] for r in read('index/category_map.csv')}
+    ad_days, clicks = {}, {}
+    for r in read('index/published.csv'):
+        d = _pdate(r['date'])
+        g = cat.get(r['file'])
+        if not d or not g or d > e0:
+            continue
+        ad_days[g] = ad_days.get(g, 0) + (e0 - max(d, s0)).days + 1
+    n = 0
+    for r in read('index/adpost_content.csv'):
+        if r['kind'] == '클릭' and r['file']:
+            g = cat.get(r['file'])
+            if g:
+                clicks[g] = clicks.get(g, 0) + 1
+                n += 1
+    tot_days = sum(ad_days.values())
+    if not n or not tot_days:
+        return None
+    p0 = n / tot_days
+    prior = P.get('click_prior', 5)
+    m = {g: ((clicks.get(g, 0) + prior) / (days + prior / p0)) / p0 for g, days in ad_days.items()}
+    w = P.get('click_w_max', 0.5) * n / (n + P.get('click_n0', 90))
+    return dict(m=m, w=w, n=n, clicks=clicks, days=ad_days, start=start, end=end)
+
+
 def components(r, P, ov, kw, now_month):
     d = min(num(r.get('naver_month') or r.get('monthly_posts')), P['demand_cap']) / P['demand_cap']
     D = d ** P['exp_demand']
@@ -47,8 +91,12 @@ def components(r, P, ov, kw, now_month):
     S = ov.get('series', {}).get(kw, 1.0)
     E = ov.get('effort', {}).get(kw, 1.0)
     O = ov.get('overlap', {}).get(kw, 1.0)
-    score = D * Pr * V * T * Se * tr * S * E * O
-    return dict(D=D, P=Pr, V=V, T=T, Se=Se, Tr=tr, S=S, E=E, O=O, score=score)
+    K = 1.0
+    if CLICK:
+        g = ov.get('click_group', {}).get(kw)
+        K = CLICK['m'].get(g, 1.0) ** CLICK['w'] if g else 1.0
+    score = D * Pr * V * T * Se * tr * S * E * O * K
+    return dict(D=D, P=Pr, V=V, T=T, Se=Se, Tr=tr, S=S, E=E, O=O, K=K, score=score)
 
 
 def latest_rows():
@@ -83,6 +131,7 @@ def main():
     ap.add_argument('keywords', nargs='*')
     ap.add_argument('--fit', action='store_true')
     ap.add_argument('--log', action='store_true', help='모든 스냅샷에 대해 지표별 순위상관을 계산해 index/calibration_log.csv에 저장')
+    ap.add_argument('--no-click', action='store_true', help='클릭 가능성 항 K를 끄고 계산')
     ap.add_argument('--month', type=int)
     ap.add_argument('--date'); ap.add_argument('--time')
     a = ap.parse_args()
@@ -93,6 +142,8 @@ def main():
         return log_all(P, ov, now_month)
     if a.fit:
         return fit(P, ov, a, now_month)
+    global CLICK
+    CLICK = None if a.no_click else click_model(P)
     kws = a.keywords or ov['candidates']
     rows = latest_rows(); res = []
     for k in kws:
@@ -105,9 +156,12 @@ def main():
         return
     top = max(c['score'] for _, _, c in res)
     print(f"기회점수(신, 내부명 v0)(미검증, 상대값. 최고=100) · 기준월 {now_month}월")
-    print(f"{'키워드':<14}{'신':>5} {'구':>7} {'수요':>5}{'단가':>5}{'검색':>5}{'유형':>5}{'시즌':>5}{'추세':>5}{'시리즈':>6}{'난이도':>6}{'겹침':>5}  입찰가/검색량/월발행")
+    print(f"{'키워드':<14}{'신':>5} {'구':>7} {'수요':>5}{'단가':>5}{'검색':>5}{'유형':>5}{'시즌':>5}{'추세':>5}{'시리즈':>6}{'난이도':>6}{'겹침':>5}{'클릭':>6}  입찰가/검색량/월발행")
+    if CLICK:
+        ms = ' / '.join(f"{g} {CLICK['m'][g]:.2f}배" for g in sorted(CLICK['m'], key=lambda x: -CLICK['m'][x]) if CLICK['clicks'].get(g))
+        print(f"  클릭 항 K: 반영 비중 w={CLICK['w']:.3f} (클릭 {CLICK['n']}건 관측, {CLICK['start']}~{CLICK['end']}). 분류별 클릭률 배수(수축 후): {ms}. 그 외 분류 1.00배")
     for k, r, c in sorted(res, key=lambda x: -x[2]['score']):
-        print(f"{k:<14}{100*c['score']/top:>5.0f} {num(r['opportunity']):>7.1f} {c['D']:>5.2f}{c['P']:>5.2f}{c['V']:>5.2f}{c['T']:>5.1f}{c['Se']:>5.2f}{c['Tr']:>5.2f}{c['S']:>6.2f}{c['E']:>6.2f}{c['O']:>5.2f}  {num(r['bid']):,.0f}/{num(r['total']):,.0f}/{num(r.get('naver_month')):,.0f}")
+        print(f"{k:<14}{100*c['score']/top:>5.0f} {num(r['opportunity']):>7.1f} {c['D']:>5.2f}{c['P']:>5.2f}{c['V']:>5.2f}{c['T']:>5.1f}{c['Se']:>5.2f}{c['Tr']:>5.2f}{c['S']:>6.2f}{c['E']:>6.2f}{c['O']:>5.2f}{c['K']:>6.3f}  {num(r['bid']):,.0f}/{num(r['total']):,.0f}/{num(r.get('naver_month')):,.0f}")
 
 
 def fit(P, ov, a, now_month):
