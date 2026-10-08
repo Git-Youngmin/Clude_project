@@ -20,7 +20,8 @@
     "kbthink.com": "보험사 콘텐츠. 자사 상품 안내 사실에 한해서만, 공식 출처와 교차확인",
     "banksalad.com": "핀테크 콘텐츠(2차 정리). 공식 출처와 교차확인",
     "news.kyobo.com": "보험사 콘텐츠(교보생명 뉴스룸). 일반 보장 안내는 약관 확인 전제로만, 출처를 본문에 밝힌다",
-    "idbins.com": "보험사(DB손해보험) 자사 상품 약관 원문. 해당 약관 문구 사실에 한해서만"
+    "idbins.com": "보험사(DB손해보험) 자사 상품 약관 원문. 해당 약관 문구 사실에 한해서만",
+    "lilly.com": "제약사 공지(허가 문구 확인용, 가격·효과 홍보 아님. 본문에 출처를 밝히고 단독 근거로 쓰지 않는다)"
   },
   "ab": [
     "go.kr",
@@ -64,6 +65,9 @@
     "dailydental.co.kr",
     "bosa.co.kr",
     "ncc.re.kr",
-    "medigatenews.com"
+    "medigatenews.com",
+    "newsis.com",
+    "dailypharm.com",
+    "imnews.imbc.com"
   ]
 }
