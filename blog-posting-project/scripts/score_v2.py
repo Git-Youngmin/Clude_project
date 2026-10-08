@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""주제 점수 v0: 기대수익 지수(EV index) = 수요 x 단가 x 유형 x 시즌 x 시리즈 x 자료난이도. 미검증 사전지식 기반.
+
+목표(장기): 실제 조회수, 광고 단가(애드포스트 1,000회당 수익), 키워드 지표, 상호작용(수요 x 단가, 유형 x 지속성)을
+합쳐 '발행 후 일정 기간 누적 기대수익'을 예측하는 점수로 보정한다. 지금은 표본이 적어 가중치를 사전지식으로 둔다.
+
+사용:
+  python scripts/score_v2.py                    후보 목록(score_overrides.json)을 점수순으로 출력
+  python scripts/score_v2.py 키워드1 키워드2    지정 키워드만
+  python scripts/score_v2.py --fit              발행한 글(calibration.csv)에 점수를 적용해 조회수와 순위상관 확인(기존 지표와 비교)
+입력: index/keyword_research.csv(키워드별 최신 행), index/score_params.json, index/score_overrides.json
+"""
+import argparse, csv, datetime, json, pathlib, math
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def read(p):
+    return list(csv.DictReader(open(ROOT / p, encoding='utf-8-sig')))
+
+
+def num(x, d=0.0):
+    try:
+        return float(str(x).replace(',', ''))
+    except Exception:
+        return d
+
+
+def month_of(txt):
+    try:
+        return int(str(txt).replace('월', ''))
+    except Exception:
+        return 0
+
+
+def components(r, P, ov, kw, now_month):
+    d = min(num(r.get('naver_month') or r.get('monthly_posts')), P['demand_cap']) / P['demand_cap']
+    D = d ** P['exp_demand']
+    Pr = min(num(r['bid']) / P['price_ref'], 1.0) ** P['exp_price']
+    V = min(num(r['total']) / P['volume_ref'], 1.0) ** P['exp_volume']
+    T = P['type_factor'].get(r.get('intent') or '', 0.8)
+    sea = num(r.get('season'), 1.0)
+    pk = month_of(r.get('peak_month'))
+    near = pk and (pk == now_month or pk == now_month % 12 + 1)
+    Se = 1 + P['season_weight'] * (sea - 1) if near else 1.0
+    tr = max(0.5, min(2.0, 1 + num(r.get('trend_pct')) / 100)) ** P['trend_exp']
+    S = ov.get('series', {}).get(kw, 1.0)
+    E = ov.get('effort', {}).get(kw, 1.0)
+    O = ov.get('overlap', {}).get(kw, 1.0)
+    score = D * Pr * V * T * Se * tr * S * E * O
+    return dict(D=D, P=Pr, V=V, T=T, Se=Se, Tr=tr, S=S, E=E, O=O, score=score)
+
+
+def latest_rows():
+    out = {}
+    for r in read('index/keyword_research.csv'):
+        out[r['keyword'].replace(' ', '')] = r      # 날짜순 파일이라 마지막 행이 최신
+    return out
+
+
+def rank(v):
+    s = sorted(range(len(v)), key=lambda i: v[i]); r = [0.0] * len(v); i = 0
+    while i < len(s):
+        j = i
+        while j + 1 < len(s) and v[s[j + 1]] == v[s[i]]:
+            j += 1
+        for k in range(i, j + 1):
+            r[s[k]] = (i + j) / 2
+        i = j + 1
+    return r
+
+
+def spearman(x, y):
+    a, b = rank(x), rank(y); n = len(x)
+    ma, mb = sum(a) / n, sum(b) / n
+    cov = sum((p - ma) * (q - mb) for p, q in zip(a, b))
+    va = sum((p - ma) ** 2 for p in a) ** .5; vb = sum((q - mb) ** 2 for q in b) ** .5
+    return round(cov / (va * vb), 2) if va and vb else 0.0
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('keywords', nargs='*')
+    ap.add_argument('--fit', action='store_true')
+    ap.add_argument('--month', type=int)
+    ap.add_argument('--date'); ap.add_argument('--time')
+    a = ap.parse_args()
+    P = json.load(open(ROOT / 'index/score_params.json', encoding='utf-8'))
+    ov = json.load(open(ROOT / 'index/score_overrides.json', encoding='utf-8'))
+    now_month = a.month or (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).month
+    if a.fit:
+        return fit(P, ov, a, now_month)
+    kws = a.keywords or ov['candidates']
+    rows = latest_rows(); res = []
+    for k in kws:
+        r = rows.get(k.replace(' ', ''))
+        if not r:
+            print(f'- {k}: keyword_research.csv에 없음(먼저 keyword_research.py로 조회)'); continue
+        c = components(r, P, ov, k, now_month)
+        res.append((k, r, c))
+    if not res:
+        return
+    top = max(c['score'] for _, _, c in res)
+    print(f"점수 v0(미검증, 상대값. 최고=100) · 기준월 {now_month}월")
+    print(f"{'키워드':<14}{'v0':>5} {'기존기회':>7} {'수요':>5}{'단가':>5}{'검색':>5}{'유형':>5}{'시즌':>5}{'추세':>5}{'시리즈':>6}{'난이도':>6}{'겹침':>5}  입찰가/검색량/월발행")
+    for k, r, c in sorted(res, key=lambda x: -x[2]['score']):
+        print(f"{k:<14}{100*c['score']/top:>5.0f} {num(r['opportunity']):>7.1f} {c['D']:>5.2f}{c['P']:>5.2f}{c['V']:>5.2f}{c['T']:>5.1f}{c['Se']:>5.2f}{c['Tr']:>5.2f}{c['S']:>6.2f}{c['E']:>6.2f}{c['O']:>5.2f}  {num(r['bid']):,.0f}/{num(r['total']):,.0f}/{num(r.get('naver_month')):,.0f}")
+
+
+def fit(P, ov, a, now_month):
+    snaps = read('index/views_snapshots.csv')
+    date = a.date or max(s['date'] for s in snaps)
+    tm = a.time or [s['time'] for s in snaps if s['date'] == date][-1]
+    cur = [s for s in snaps if s['date'] == date and s['time'] == tm]
+    rows = []
+    for c in read('index/calibration.csv'):
+        hit = [s for s in cur if c['views_key'] in s['title_head']]
+        if not hit or not c['published']:
+            continue
+        days = (datetime.date.fromisoformat(date) - datetime.date.fromisoformat(c['published'])).days
+        r = dict(bid=c['bid'], total=c['total'], monthly_posts=c['monthly_posts'], intent=c['intent'])
+        sc = components(r, P, ov, c['keyword'], now_month)['score']
+        rows.append((c, int(hit[0]['views']), days, sc))
+    print(f'스냅샷 {date} {tm} · 매칭 {len(rows)}편')
+    if len(rows) < 5:
+        print('표본이 5편 미만이라 계산하지 않음'); return
+    views = [v for _, v, _, _ in rows]
+    print('순위상관(조회수와): v0 %s · 기회점수 %s · 입찰가 %s · 월발행 %s' % (
+        spearman([s for *_, s in rows], views),
+        spearman([float(c['opportunity']) for c, *_ in rows], views),
+        spearman([float(c['bid']) for c, *_ in rows], views),
+        spearman([float(c['monthly_posts']) for c, *_ in rows], views)))
+    print('주의: v0는 사전지식 가중치이고 이 표본은 20편 미만이라 방향만 본다. 경과일이 다른 글이 섞여 있다.')
+
+
+if __name__ == '__main__':
+    main()

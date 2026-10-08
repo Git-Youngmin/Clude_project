@@ -1,0 +1,12 @@
+{
+  "_설명": "점수 v0(사전지식 기반, 미검증). 표본 20편 전에는 값을 바꾸지 않는다. 20편 이상 쌓이면 scripts/score_v2.py --fit 결과로 지수·유형계수를 조정한다",
+  "exp_demand": 0.5,
+  "exp_price": 0.5,
+  "exp_volume": 0.15,
+  "demand_cap": 3000,
+  "price_ref": 60000,
+  "volume_ref": 50000,
+  "type_factor": {"비용": 1.0, "증상": 0.8, "방법": 0.8, "정보": 0.7},
+  "season_weight": 0.25,
+  "trend_exp": 0.2
+}
