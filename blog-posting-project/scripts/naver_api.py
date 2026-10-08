@@ -72,6 +72,12 @@ def _log_write(uri, status, n):
     with LOG.open('a', encoding='utf-8') as f:
         f.write(json.dumps({'ts': time.time(), 'group': group(uri), 'uri': uri, 'status': status, 'n': n},
                            ensure_ascii=False) + '\n')
+    if status != 'neterr':
+        try:
+            import api_usage   # 세션 간 공유되는 일별 합계(index/api_usage.csv)
+            api_usage.bump('naver', group(uri))
+        except Exception:
+            pass
 
 
 def _throttle(uri):

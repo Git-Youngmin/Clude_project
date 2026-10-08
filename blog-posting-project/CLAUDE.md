@@ -37,7 +37,7 @@ docs/    NEXT_STEPS.md(인계)  ROUTINES.md(반복 업무)  NAVER_OVERRIDES.md  
 index/   articles.csv  ARTICLES.md(자동 생성)  published.csv  category_map.csv  BACKLOG.md  LINT_BASELINE.md
          keyword_volume.csv  keyword_research.csv  serp_observations.csv(실제 순위)  index_check.csv
 scripts/ lint_post.py  build_index.py  find_articles.py  fetch_page.py  keyword_volume.py  keyword_research.py  questions.py(지식iN·카페 독자 질문)  topic_scan.py(뉴스 제목으로 새 이슈 발굴)  index_check.py(API 색인 확인)
-         naver_api.py(검색광고 API 공통·호출 제한·로그)  related_links.py  sync_published.py  common.py  source_domains.json
+         naver_api.py(검색광고 API 공통·호출 제한·로그)  datagokr_api.py(공공데이터포털 공통·일일 상한)  api_usage.py(API 일별 합계, 세션 간 공유)  related_links.py  sync_published.py  common.py  source_domains.json
 posts/   *_naver.txt (글은 여기에만 저장)
 reference/ README.md  course_scripts/(강의 녹취 4개, 참고용)
 ```
