@@ -1,6 +1,7 @@
 ﻿date,provider,service,calls,note
 2026-10-08,data.go.kr,nonPaymentDamtInfoService,45,"추정(datagokr_api.py 이전 임시 스크립트, 1차 시험·통계 수집)"
 2026-10-09,data.go.kr,nonPaymentDamtInfoService,165,160 추정(임시 스크립트: 종별 코드 전수 대입·엔드포인트 확인·병원 상세) + 모듈 시험 1
-2026-10-09,naver,keywordstool,8,이관: .cache 로그 실제 기록
-2026-10-09,naver,estimate,2,이관: .cache 로그 실제 기록
-2026-10-09,naver,hub_search,1,
+2026-10-09,naver,keywordstool,9,이관: .cache 로그 실제 기록
+2026-10-09,naver,estimate,3,이관: .cache 로그 실제 기록
+2026-10-09,naver,hub_search,29,
+2026-10-09,naver,hub_trend,1,
