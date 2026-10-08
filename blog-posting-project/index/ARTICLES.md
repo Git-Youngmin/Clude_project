@@ -1,6 +1,6 @@
 # 글 목록 (자동 생성: python scripts/build_index.py)
 
-- 전체 파일 90개, 대체된 파일 제외 88편
+- 전체 파일 91개, 대체된 파일 제외 89편
 - status 값: written=작성완료(발행여부 미확인) / published=발행됨 / needs-fix=수정필요 / superseded=다른 글로 대체됨
 - 글을 쓰기 전에 반드시 이 목록에서 중복·유사 주제와 내부 링크 대상(실제 존재하는 글)을 확인한다
 
@@ -94,6 +94,17 @@
 | 80 | 비문증 영양제, 루테인을 먹으면 날파리증이 줄어들까 근거부터 확인하세요 | `floaters_supplement_naver.txt` | 영양제 시리즈 | 4 | Y | written |
 | 83 | 여성 갱년기 영양제는 호르몬제가 아닙니다, 인정된 원료와 기능성 범위 정리 | `menopause_supplement_naver.txt` | 영양제 시리즈 | 5 | Y | published |
 
+## 다이어트·체중 (6편)
+
+| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
+|---|---|---|---|---|---|---|
+| 2 | 저속노화 하는 법, 이거 하나만 바꿔도 확 달라져요 (2030 필수 습관) | `저속노화_네이버_핫한버전.txt` |  | 없음 | N | published |
+| 8 | 다이어트약 종류와 비용, 2026년 기준 정리 | `다이어트약_종류비용_네이버.txt` |  | 없음 | N | published |
+| 29 | 다이어트 도시락 매일 먹으면 오히려 살찔 수 있어요 | `diet_lunchbox_sodium_naver.txt` |  | 없음 | N | published |
+| 63 | 팔뚝살 운동해도 안 빠지는 이유, 사실 지방이 아니었어요 | `arm_fat_exercise_naver.txt` |  | 없음 | N | published |
+| 64 | 위고비 끊으면 한 달에 얼마나 다시 찔까, 평균 400g이지만 5kg 느는 사람도 있습니다 | `wegovy_stop_rebound_naver.txt` |  | 3 | Y | published |
+| 91 | 마운자로 가격, 출시 공급가는 2.5mg 약 28만 원부터이고 병원 판매가는 의료기관이 정합니다 | `mounjaro_price_naver.txt` |  | 7 | Y | written |
+
 ## 탈모 (6편)
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
@@ -104,16 +115,6 @@
 | 47 | 탈모 산정특례, 사실은 다른 제도였습니다 | `hairloss_special_program_naver.txt` | 탈모 시리즈 | 없음 | N | published |
 | 52 | 탈모약 해외직구, 싸다고 좋아할 일이 아닙니다 | `hairloss_import_risk_naver.txt` | 탈모 시리즈 | 2 | N | published |
 | 66 | 탈모약 먹은 지 한 달인데 머리가 더 빠져요, 언제까지 지켜봐야 할까 | `hairloss_shedding_naver.txt` | 탈모 시리즈 | 4 | Y | published |
-
-## 다이어트·체중 (5편)
-
-| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
-|---|---|---|---|---|---|---|
-| 2 | 저속노화 하는 법, 이거 하나만 바꿔도 확 달라져요 (2030 필수 습관) | `저속노화_네이버_핫한버전.txt` |  | 없음 | N | published |
-| 8 | 다이어트약 종류와 비용, 2026년 기준 정리 | `다이어트약_종류비용_네이버.txt` |  | 없음 | N | published |
-| 29 | 다이어트 도시락 매일 먹으면 오히려 살찔 수 있어요 | `diet_lunchbox_sodium_naver.txt` |  | 없음 | N | published |
-| 63 | 팔뚝살 운동해도 안 빠지는 이유, 사실 지방이 아니었어요 | `arm_fat_exercise_naver.txt` |  | 없음 | N | published |
-| 64 | 위고비 끊으면 한 달에 얼마나 다시 찔까, 평균 400g이지만 5kg 느는 사람도 있습니다 | `wegovy_stop_rebound_naver.txt` |  | 3 | Y | published |
 
 ## 치과 (5편)
 
