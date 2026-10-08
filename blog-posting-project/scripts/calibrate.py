@@ -56,10 +56,12 @@ def main():
     cal = read('index/calibration.csv')
     rows = []
     for c in cal:
-        hit = [s for s in cur if c['views_key'] in s['title_head']]
+        hit = [s for s in cur if s['title_head'].startswith(c['views_key'])]
         if not hit or not c['published']:
             continue
         days = (datetime.date.fromisoformat(date) - datetime.date.fromisoformat(c['published'])).days
+        if days < 0:
+            continue                          # 아직 발행 전인 글은 제외
         rows.append((c, int(hit[0]['views']), days))
     print(f'스냅샷 {date} {tm} · 매칭 {len(rows)}편 (조회수는 순위 화면에 보인 글만)')
     print(f"{'글':<12}{'조회수':>6}{'경과일':>6}{'검색량':>8}{'입찰가':>8}{'월발행':>7}{'기회':>7}{'황금':>6}  의도")

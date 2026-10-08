@@ -114,10 +114,12 @@ def fit(P, ov, a, now_month):
     cur = [s for s in snaps if s['date'] == date and s['time'] == tm]
     rows = []
     for c in read('index/calibration.csv'):
-        hit = [s for s in cur if c['views_key'] in s['title_head']]
+        hit = [s for s in cur if s['title_head'].startswith(c['views_key'])]
         if not hit or not c['published']:
             continue
         days = (datetime.date.fromisoformat(date) - datetime.date.fromisoformat(c['published'])).days
+        if days < 0:
+            continue
         r = dict(bid=c['bid'], total=c['total'], monthly_posts=c['monthly_posts'], intent=c['intent'])
         sc = components(r, P, ov, c['keyword'], now_month)['score']
         rows.append((c, int(hit[0]['views']), days, sc))
