@@ -1,0 +1,2999 @@
+# 심평원 비급여진료비정보서비스 OpenAPI 활용가이드 원문 텍스트 추출 (같은 이름 .docx에서 자동 추출, 표는 ' | '로 구분)
+
+-158750-23939500공공데이터 개방•공유•활용 체계 개발
+OpenAPI 활용가이드
+문서 정보
+프로젝트
+ | 공공데이터 개방•공유•활용 체계 개발
+ | 내용
+ | Open API 서비스 사용법, 서비스 목록 및 명세
+ | 파일명
+ |  FILENAME   \* MERGEFORMAT OpenAPI활용가이드_건강보험심사평가원(비급여진료비정보서비스)
+ | 
+개정 이력
+버 전
+ | 변경일
+ | 변경 사유
+ | 변경 내용
+ | 작성자
+ | 1.0
+ | 2014-11-25
+ | 최초작성
+ | 최초작성
+ | 
+ | 2.0
+ | 2018-
+ | 서비스변경
+ | 서비스변경(오퍼레이션 추가)
+ | 
+ | 3.0
+ | 2019-09-27
+ | 서비스변경
+ | 서비스변경(오퍼레이션 추가)
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+center-114300목 차
+00목 차
+ TOC \o "1-3" \h \z \u 1. 서비스 개요 PAGEREF _Toc470787964 \h 4
+1.1. OpenAPI 서비스 개요 PAGEREF _Toc470787965 \h 4
+가. 배경 및 필요성 PAGEREF _Toc470787966 \h 4
+나. OpenAPI 서비스 설명 PAGEREF _Toc470787967 \h 4
+1.2. 기대효과 PAGEREF _Toc470787968 \h 4
+2. 서비스 목록 PAGEREF _Toc470787969 \h 5
+3. 서비스 명세 PAGEREF _Toc470787970 \h 5
+3.1. 비급여진료비정보서비스 PAGEREF _Toc470787971 \h 5
+가. 서비스 개요 PAGEREF _Toc470787972 \h 5
+나. 오퍼레이션 목록 PAGEREF _Toc470787973 \h 6
+서비스 개요
+OpenAPI 서비스 개요
+배경 및 필요성
+공공데이터는 공공영역을 넘어 사적 영역의 다양한 사회적•경제적 가치 창출 활동에 활용될 수 있는 잠재성 내재
+민간 영역의 자원과 융복합을 통한 신규 비즈니스 창출이 용이한 형태의 공공데이터 개방•공유•활용 대한 수요 증대
+OpenAPI 서비스 설명
+비급여 진료비의 항목정보, 병원별 가격정보 등을 제공하는 건강보험심사평가원의 비급여진료비정보서비스
+기대효과
+비급여진료비정보서비스의 비급여항목코드, 비급여항목병원목록을 일반 개발자에 공개하여 대국민의 접근성을 높이는 서비스
+서비스 목록
+순번
+ | 서비스 ID
+ | 서비스명(국문)
+ | 서비스명(영문)
+ | 1
+ | SC-OA-08-06
+ | 비급여진료비정보서비스
+ | NonPaymentDamtInfoService
+ | ※ 오퍼레이션 목록은 각각의 서비스 명세에 표기
+서비스 명세
+비급여진료비정보서비스
+서비스 개요
+서비스 정보
+ | 서비스 ID
+ | SC-OA-08-06
+ | 
+ | 서비스명(국문)
+ | 비급여진료비정보서비스
+ | 
+ | 서비스명(영문)
+ | NonPaymentDamtInfoService
+ | 
+ | 서비스 설명
+ | 비급여진료비 정보 조회(저작권에 위배되지 않는 정보)
+ | 서비스 보안
+ | 서비스 인증/권한
+ | [O] 서비스 Key[ ] 인증서 (GPKI)
+[] Basic (ID/PW) [ ] 없음
+ | [ ]WS-Security
+ | 
+ | 메시지 레벨 암호화
+ | [  ] 전자서명  [  ] 암호화  [O] 없음
+ |  | 
+ | 전송 레벨 암호화
+ | [  ] SSL[ O] 없음
+ | 적용 기술 수준
+ | 인터페이스 표준
+ | [  ] SOAP 1.2
+(RPC-Encoded, Document Literal, Document Literal Wrapped)
+[ O ] REST (GET)
+[ ] RSS 1.0 [ ] RSS 2.0 [ ] Atom 1.0 [ ] 기타
+ | 
+ | 교환 데이터 표준
+ | [ O ] XML[ ] JSON[ ] MIME[ ] MTOM
+ | 서비스 URL
+ | 개발환경
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/
+ | 
+ | 운영환경
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/
+ | 서비스 WADL
+ | 개발환경
+ | N/A
+ | 
+ | 운영환경
+ | N/A
+ | 서비스 배포 정보
+ | 서비스 버전
+ | 1.0
+ | 
+ | 유효일자
+ | 2014-11-25
+ | 배포 일자
+ | 2014-11-25
+ | 
+ | 서비스 이력
+ | N/A
+ | 
+ | 서비스 제공자
+ | 유보라 / 빅데이터실 / 033-739-1083 / yoobora@hira.or.kr
+ | 
+ | 데이터 갱신주기
+ | 월 1회
+ | 메시지 교환 유형
+ | [O] Request-Response[ ] Publish-Subscribe
+[ ] Fire-and-Forgot[ ] Notification
+ | 메시지 로깅 수준
+ | 성공
+ | [O] Header [ ] Body
+ | 실패
+ | [O] Header [O} Body
+ | 사용 제약 사항 (비고)
+ | N/A
+ | 오퍼레이션 목록
+일련번호
+ | 서비스명(국문)
+ | 오퍼레이션명(영문)
+ | 오퍼레이션명(국문)
+ | 메시지명(영문)
+ | 1
+ | 비급여진료비
+정보서비스
+ | getNonPaymentItemCodeList
+ | 비급여항목코드조회(’16.2월이전)
+ | N/A
+ | 2
+ | 
+ | getNonPaymentItemHospList
+ | 비급여항목병원목록(’16.2월이전)
+ | N/A
+ | 3
+ | 
+ | getNonPaymentItemCodeList2
+ | 비급여항목코드조회(’16.3월이후)
+ | N/A
+ | 4
+ | 
+ | getNonPaymentItemHospList2
+ | 비급여항목병원목록요약(’16.3월이후)
+ | N/A
+ | 5
+ | 
+ | getNonPaymentItemHospDtlList
+ | 비급여항목병원목록상세(’16.3월이후)
+ | N/A
+ | 6
+ | 
+ | getNonPaymentItemClcdList
+ | 비급여진료비용종별정보
+ | N/A
+ | 7
+ | 
+ | getNonPaymentItemSidoCdList
+ | 비급여진료비용지역별정보
+ | N/A
+ | 
+[비급여항목코드조회] 오퍼레이션 명세
+오퍼레이션 정보
+ | 오퍼레이션 번호
+ | 1
+ | 오퍼레이션명(국문)
+ | 비급여항목코드조회
+(’16.2월이전)
+ | 
+ | 오퍼레이션 유형
+ | 조회(목록)
+ | 오퍼레이션명(영문)
+ | getNonPaymentItemCodeList
+ | 
+ | 오퍼레이션 설명
+ | 16.2월 이전의 비급여진료비 항목코드에 대한 정보 조회 기능
+(저작권에 위배되지 않는 정보)
+ | 
+ | Call Back URL
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemCodeList
+ | 
+ | 최대메시지 사이즈
+ | [ 4000bytes]
+ | 
+ | 평균 응답 시간
+ | [ 500ms]
+ | 초당 최대 트랜잭션
+ | [ 30tps]
+ | 요청 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | ServiceKey
+ | 서비스 인증키
+ | 400
+ | 1
+ | 공공데이터포털에서 받은 인증키
+ | 공공데이터포털에서 받은 인증키
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | pageNo
+ | numOfRows
+ | 한 페이지 결과 수
+ | 2
+ | 0
+ | 10
+ | numOfRows
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+응답 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | resultCode
+ | 결과코드
+ | 5
+ | 1
+ | 00
+ |  | resultMsg
+ | 결과메시지
+ | 50
+ | 1
+ | NORMAL SERVICE.
+ | 결과메시지
+ | numOfRows
+ | 한 페이지 결과 수
+ | 2
+ | 0
+ | 10
+ | 한 페이지 결과 수
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | 페이지 번호
+ | totalCount
+ | 총건수
+ | 7
+ | 0
+ | 2
+ | 조회데이터의 총건수
+ | items
+ | 리스트 항목
+ |  | 1
+ |  | 리스트항목
+ |  | item
+ | 세부 항목
+ |  | 0..n
+ |  | 세부 항목
+ |  |  | divCd1
+ | 1차분류코드
+ | 5
+ | 0
+ | E
+ | 1차분류코드
+ |  |  | divCd1Nm
+ | 1차분류코드명
+ | 100
+ | 0
+ | 제증명수수료
+ | 1차분류코드명
+ |  |  | divCd1Dsc
+ | 1차분류코드설명
+ | 1000
+ | 0
+ | 각종 진단서, 증명서 발급수수료를 말합니다. 일부 진단서는 진찰료가 별도로 발생할 수 있습니다.
+ | 1차분류코드설명
+ |  |  | divCd2
+ | 2차분류코드
+ | 5
+ | 0
+ | E1400
+ | 2차분류코드
+ |  |  | divCd2Nm
+ | 2차분류코드명
+ | 100
+ | 0
+ | 장애진단서(읍면동사무소제출용)
+ | 2차분류코드명
+ |  |  | divCd2Dsc
+ | 2차분류코드설명
+ | 1000
+ | 0
+ | 장애인 등록증을 발급받기 위해 필요한 서류로 장애유형, 장애부위, 장애원인 등이 기재<br>- 병원에 따라 `정신지체 및 발달장애` 범주는 다르게 운영되기도 합니다.<br>※  아래비용은 국문 제증명서 기준입니다.
+ | 2차분류코드설명
+ |  |  | divCd3
+ | 3차분류코드
+ | 5
+ | 0
+ | E1401
+ | 3차분류코드
+ |  |  | divCd3Nm
+ | 3차분류코드명
+ | 100
+ | 0
+ | 일반장애
+ | 3차분류코드명
+ |  |  | divCd3Dsc
+ | 3차분류코드설명
+ | 1000
+ | 0
+ | 장애인 등록증을 발급받기 위해 필요한 서류로 장애유형, 장애부위, 장애원인 등이 기재<br>- 병원에 따라 `정신지체 및 발달장애` 범주는 다르게 운영되기도 합니다.<br>※  아래비용은 국문 제증명서 기준입니다.
+ | 3차분류코드설명
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+요청 / 응답 메시지 예제
+REST(URI)
+ |  HYPERLINK "http://openapi.hira.or.kr/openapi/service/nonPaymentDamtInfoService/getNonPaymentItemCodeList?pageNo=1&numOfRows=10&ServiceKey" http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemCodeList?pageNo=1&numOfRows=10&ServiceKey=서비스키(URL Encode)
+(단, 익스플로러에서 확인 시 파라미터 입력이 한글인 경우 utf-8로 인코딩 필요)
+ | 응답 메시지
+ | <response>
+<header>
+<resultCode>00</resultCode>
+<resultMsg>NORMAL SERVICE.</resultMsg>
+</header>
+<body>
+<items>
+<item>
+<divCd1>A</divCd1>
+<divCd1Dsc>건강보험에서 정한 비용 외에 추가로 비용부담이 있는 병실입니다. (상급병실을 운영하는 병원은 일정규모의 보험적용 병실을 갖추어야 함) <br>※ 다만, 대형병원(상급종합병원)의 1인실 병실료는 건강보험 제외 대상입니다. <br>▶ 특실, 출산 관련 병실, 정신과병실은 특수성을 감안하여 정보제공에서 제외하였습니다.</divCd1Dsc>
+<divCd1Nm>상급병실료차액</divCd1Nm>
+<divCd2>A1100</divCd2>
+<divCd2Dsc>1개의 입원실에 1인 입원</divCd2Dsc>
+<divCd2Nm>1인실</divCd2Nm>
+</item>
+<item>
+<divCd1>A</divCd1>
+<divCd1Dsc>건강보험에서 정한 비용 외에 추가로 비용부담이 있는 병실입니다. (상급병실을 운영하는 병원은 일정규모의 보험적용 병실을 갖추어야 함) <br>※ 다만, 대형병원(상급종합병원)의 1인실 병실료는 건강보험 제외 대상입니다. <br>▶ 특실, 출산 관련 병실, 정신과병실은 특수성을 감안하여 정보제공에서 제외하였습니다.</divCd1Dsc>
+<divCd1Nm>상급병실료차액</divCd1Nm>
+<divCd2>A1200</divCd2>
+<divCd2Dsc>1개의 입원실에 2인 입원</divCd2Dsc>
+<divCd2Nm>2인실</divCd2Nm>
+</item>
+<item>
+<divCd1>A</divCd1>
+<divCd1Dsc>건강보험에서 정한 비용 외에 추가로 비용부담이 있는 병실입니다. (상급병실을 운영하는 병원은 일정규모의 보험적용 병실을 갖추어야 함) <br>※ 다만, 대형병원(상급종합병원)의 1인실 병실료는 건강보험 제외 대상입니다. <br>▶ 특실, 출산 관련 병실, 정신과병실은 특수성을 감안하여 정보제공에서 제외하였습니다.</divCd1Dsc>
+<divCd1Nm>상급병실료차액</divCd1Nm>
+<divCd2>A1300</divCd2>
+<divCd2Dsc>1개의 입원실에 3인 입원</divCd2Dsc>
+<divCd2Nm>3인실</divCd2Nm>
+</item>
+<item>
+<divCd1>B</divCd1>
+<divCd1Dsc>초음파를 생성하는 탐촉자를 검사부위에 밀착시켜 초음파를 보낸 다음 되돌아오는 초음파를 실시간 영상화하는 검사입니다.<br><br>※ 아래비용은 진단 목적으로 실시하는 검사로 추적검사는 공개비용에서 제외하였습니다.</divCd1Dsc>
+<divCd1Nm>초음파검사료</divCd1Nm>
+<divCd2>B1100</divCd2>
+<divCd2Dsc>물혹, 염증, 양성종양, 악성종양 등의 진단을 위해 실시하는 검사로 추적검사는 공개비용에서 제외하였습니다.</divCd2Dsc>
+<divCd2Nm>갑상선(부갑상선포함)</divCd2Nm>
+</item>
+<item>
+<divCd1>B</divCd1>
+<divCd1Dsc>초음파를 생성하는 탐촉자를 검사부위에 밀착시켜 초음파를 보낸 다음 되돌아오는 초음파를 실시간 영상화하는 검사입니다.<br><br>※ 아래비용은 진단 목적으로 실시하는 검사로 추적검사는 공개비용에서 제외하였습니다.</divCd1Dsc>
+<divCd1Nm>초음파검사료</divCd1Nm>
+<divCd2>B1200</divCd2>
+<divCd2Dsc>물혹, 염증, 양성고형종양, 악성종양 등의 진단을 위해 실시하는 검사로 추적검사는 공개비용에서 제외하였습니다</divCd2Dsc>
+<divCd2Nm>유방</divCd2Nm>
+</item>
+<item>
+<divCd1>B</divCd1>
+<divCd1Dsc>초음파를 생성하는 탐촉자를 검사부위에 밀착시켜 초음파를 보낸 다음 되돌아오는 초음파를 실시간 영상화하는 검사입니다.<br><br>※ 아래비용은 진단 목적으로 실시하는 검사로 추적검사는 공개비용에서 제외하였습니다.</divCd1Dsc>
+<divCd1Nm>초음파검사료</divCd1Nm>
+<divCd2>B1300</divCd2>
+<divCd2Dsc>물혹, 염증, 양성종양, 악성종양 등의 진단을 위해 실시하는 검사로 추적검사는 공개비용에서 제외하였습니다.</divCd2Dsc>
+<divCd2Nm>상복부(간, 담낭, 담도, 비장, 췌장)</divCd2Nm>
+</item>
+<item>
+<divCd1>E</divCd1>
+<divCd1Dsc>각종 진단서, 증명서 발급수수료를 말합니다. 일부 진단서는 진찰료가 별도로 발생할 수 있습니다.</divCd1Dsc>
+<divCd1Nm>제증명수수료</divCd1Nm>
+<divCd2>E1100</divCd2>
+<divCd2Dsc>환자의 질병명, 진단날짜, 치료내용, 의사성명 등이 기재<br>※ 아래비용은 국문 제증명서 기준입니다.</divCd2Dsc>
+<divCd2Nm>일반진단서</divCd2Nm>
+</item>
+<item>
+<divCd1>E</divCd1>
+<divCd1Dsc>각종 진단서, 증명서 발급수수료를 말합니다. 일부 진단서는 진찰료가 별도로 발생할 수 있습니다.</divCd1Dsc>
+<divCd1Nm>제증명수수료</divCd1Nm>
+<divCd2>E1200</divCd2>
+<divCd2Dsc>개인의 사망을 증명하는 진단서로 사망원인, 사망일시, 사망장소 등이 기재. 의사가 환자를 진료한지 48시간 내에 예견된 원인으로 사망한 경우 발급 <br>※ 아래비용은 국문 제증명서 기준입니다.</divCd2Dsc>
+<divCd2Nm>사망진단서</divCd2Nm>
+</item>
+<item>
+<divCd1>E</divCd1>
+<divCd1Dsc>각종 진단서, 증명서 발급수수료를 말합니다. 일부 진단서는 진찰료가 별도로 발생할 수 있습니다.</divCd1Dsc>
+<divCd1Nm>제증명수수료</divCd1Nm>
+<divCd2>E1300</divCd2>
+<divCd2Dsc>아기의 출생 증명서로 출생병원, 부모이름, 출생시간, 성별 등 기재<br>※ 아래비용은 국문 제증명서 기준입니다.</divCd2Dsc>
+<divCd2Nm>출생증명서</divCd2Nm>
+</item>
+<item>
+<divCd1>E</divCd1>
+<divCd1Dsc>각종 진단서, 증명서 발급수수료를 말합니다. 일부 진단서는 진찰료가 별도로 발생할 수 있습니다.</divCd1Dsc>
+<divCd1Nm>제증명수수료</divCd1Nm>
+<divCd2>E1400</divCd2>
+<divCd2Dsc>장애인 등록증을 발급받기 위해 필요한 서류로 장애유형, 장애부위, 장애원인 등이 기재<br>- 병원에 따라 `정신지체 및 발달장애` 범주는 다르게 운영되기도 합니다.<br>※ 아래비용은 국문 제증명서 기준입니다.</divCd2Dsc>
+<divCd2Nm>장애진단서(읍면동사무소제출용)</divCd2Nm>
+<divCd3>E1401</divCd3>
+<divCd3Dsc>장애인 등록증을 발급받기 위해 필요한 서류로 장애유형, 장애부위, 장애원인 등이 기재<br>- 병원에 따라 `정신지체 및 발달장애` 범주는 다르게 운영되기도 합니다.<br>※ 아래비용은 국문 제증명서 기준입니다.</divCd3Dsc>
+<divCd3Nm>일반장애</divCd3Nm>
+</item>
+</items>
+<numOfRows>10</numOfRows>
+<pageNo>1</pageNo>
+<totalCount>48</totalCount>
+</body>
+</response>
+ | [비급여항목병원목록] 오퍼레이션 명세
+오퍼레이션 정보
+ | 오퍼레이션 번호
+ | 2
+ | 오퍼레이션명(국문)
+ | 비급여항목병원목록
+(’16.2월이전)
+ | 
+ | 오퍼레이션 유형
+ | 조회(목록)
+ | 오퍼레이션명(영문)
+ | getNonPaymentItemHospList
+ | 
+ | 오퍼레이션 설명
+ | 지역/종별/병원명/비급여진료비 항목 등을 통해 지정한 그룹의 16.2월 이전 비급여진료비 항목 병원목록 정보를 조회하는 기능
+(저작권에 위배되지 않는 정보)
+ | 
+ | Call Back URL
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemHospList
+ | 
+ | 최대 메시지 사이즈
+ | [ 4000bytes]
+ | 
+ | 평균 응답 시간
+ | [ 500 ms]
+ | 초당 최대 트랜잭션
+ | [ 30tps]
+ | 요청 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | ServiceKey
+ | 서비스 인증키
+ | 400
+ | 1
+ | 공공데이터포털에서 받은 인증키
+ | 공공데이터포털에서 받은 인증키
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | 페이지 번호
+ | numOfRows
+ | 한 페이지 결과 수
+ | 2
+ | 0
+ | 10
+ | 한 페이지 결과 수
+ | itemCd
+ | 항목코드
+ | 10
+ | 1
+ | A1100
+ | 항목코드
+ | clCd
+ | 종별코드
+ | 2
+ | 0
+ | 01
+ | "":전체
+01:상급종합
+11:종합병원
+41:치과병원
+ | sidoCd
+ | 시도코드
+ | 6
+ | 0
+ | 110000
+ | 시도코드
+ | sgguCd
+ | 시군구코드
+ | 6
+ | 0
+ | 110007
+ | 시군구코드
+ | yadmNm
+ | 병원명
+ | 150
+ | 0
+ | 경희대학교병원
+ | 병원명
+ | searchWrd
+ | 비급여항목명
+ | 200
+ | 0
+ | 인실
+ | 비급여항목명
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+응답 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | resultCode
+ | 결과코드
+ | 5
+ | 1
+ | 00
+ | 결과코드
+ | resultMsg
+ | 결과메시지
+ | 50
+ | 1
+ | NORMAL SERVICE.
+ | 결과메시지
+ | numOfRows
+ | 한 페이지 결과 수
+ | 2
+ | 0
+ | 10
+ | 한 페이지 결과 수
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | 페이지 번호
+ | totalCount
+ | 총건수
+ | 7
+ | 0
+ | 2
+ | 조회데이터의 총건수
+ | items
+ | 리스트 항목
+ |  | 1
+ |  | 리스트항목
+ |  | item
+ | 세부 항목
+ |  | 0..n
+ |  | 세부 항목
+ |  |  | clCd
+ | 종별코드(병원구분코드)
+ | 2
+ | 0
+ | 1
+ | 종별코드(병원구분코드)
+ |  |  | clCdNm
+ | 종별코드명(병원구분)
+ | 100
+ | 0
+ | 상급종합
+ | 종별코드명(병원구분)
+ |  |  | divCd1
+ | 1차분류코드(항목명코드)
+ | 5
+ | 0
+ | A
+ | 1차분류코드(항목명코드)
+ |  |  | divCd1Nm
+ | 1차분류코드명(항목명)
+ | 50
+ | 0
+ | 상급병실료차액
+ | 1차분류코드명(항목명)
+ |  |  | divCd2
+ | 2차분류코드(중분류코드)
+ | 5
+ | 0
+ | 1100
+ | 2차분류코드(중분류코드)
+ |  |  | divCd2Nm
+ | 2차분류코드명(중분류)
+ | 100
+ | 0
+ | 1인실
+ | 2차분류코드명(중분류)
+ |  |  | divCd3
+ | 3차분류코드
+ | 5
+ | 0
+ | 1100
+ | 3차분류코드
+ |  |  | divCd3Nm
+ | 3차분류코드명
+ | 100
+ | 0
+ | 1인실
+ | 3차분류코드명
+ |  |  | invtDt
+ | 기준일
+ | 8
+ | 0
+ | 2014-10-14
+ | 기준일
+ |  |  | itmCd
+ | 항목코드
+ | 1
+ | 0
+ | 1
+ | 항목코드
+ |  |  | itmCdNm
+ | 항목코드명(병원사용명칭)
+ | 100
+ | 0
+ | 실료차1인실(1B)
+ | 항목코드명(병원사용명칭)
+ |  |  | itmPrcMax
+ | 항목의 최대비용
+ | 18
+ | 0
+ | 249000
+ | 항목의 최대비용
+ |  |  | itmPrcMin
+ | 항목의 최소비용
+ | 18
+ | 0
+ | 249000
+ | 항목의 최소비용
+ |  |  | prcMax
+ | 최대비용
+ | 18
+ | 0
+ | 196500
+ | 최대비용
+ |  |  | prcMin
+ | 최소비용
+ | 18
+ | 0
+ | 343500
+ | 최소비용
+ |  |  | rmk1
+ | 비고1
+ | 2000
+ | 0
+ | (null)
+ | 비고1
+ |  |  | sgguCd
+ | 시군구코드
+ | 6
+ | 0
+ | 110007
+ | 시군구코드
+ |  |  | sgguCdNm
+ | 시군구명
+ | 100
+ | 0
+ | 동대문구
+ | 시군구명
+ |  |  | sidoCd
+ | 시도코드
+ | 6
+ | 0
+ | 110000
+ | 시도코드
+ |  |  | sidoCdNm
+ | 시도명
+ | 100
+ | 0
+ | 서울
+ | 시도명
+ |  |  | url
+ | 확인URL
+ | 300
+ | 0
+ | http://www.khuhs.or.kr/np/index.php
+ | 확인URL
+ |  |  | yadmNm
+ | 병원명
+ | 100
+ | 0
+ | 경희대학교병원
+ | 병원명
+ |  |  | ykiho
+ | 암호화된 요양기호
+ | 500
+ | 0
+ | {생략}
+ | 암호화된 요양기호
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+요청 / 응답 메시지 예제
+REST(URI)
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemHospList?pageNo=1&numOfRows=10&itemCd=A1100&clCd=01&sidoCd=110000&sgguCd=110007&yadmNm=경희대학교병원&searchWrd=인실&ServiceKey=서비스키(URL Encode)
+(단, 익스플로러에서 확인 시 파라미터 입력이 한글인 경우 utf-8로 인코딩 필요)
+ | 응답 메시지
+ | <response>
+<header>
+<resultCode>00</resultCode>
+<resultMsg>NORMAL SERVICE.</resultMsg>
+</header>
+<body>
+<items>
+<item>
+<clCd>01</clCd>
+<clCdNm>상급종합</clCdNm>
+<divCd1>A</divCd1>
+<divCd2>1100</divCd2>
+<divCd2Nm>1인실</divCd2Nm>
+<divCd3>1100</divCd3>
+<divCd3Nm>1인실</divCd3Nm>
+<divCd1Nm>상급병실료차액</divCd1Nm>
+<invtDt>14-10-14</invtDt>
+<itmCd>1</itmCd>
+<itmCdNm>실료차1인실(1B)</itmCdNm>
+<itmPrcMax>249000</itmPrcMax>
+<itmPrcMin>249000</itmPrcMin>
+<prcMax>343500</prcMax>
+<prcMin>196500</prcMin>
+<sgguCd>110007</sgguCd>
+<sgguCdNm>동대문구</sgguCdNm>
+<sidoCd>110000</sidoCd>
+<sidoCdNm>서울</sidoCdNm>
+<url>http://www.khuhs.or.kr/np/index.php</url>
+<yadmNm>경희대학교병원</yadmNm>
+<ykiho>
+JDQ4MTg4MSM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ4OSQzNjEyMjIjODEjJDEjJDIjJDgz
+</ykiho>
+</item>
+<item>
+<clCd>01</clCd>
+<clCdNm>상급종합</clCdNm>
+<divCd1>A</divCd1>
+<divCd2>1100</divCd2>
+<divCd2Nm>1인실</divCd2Nm>
+<divCd3>1100</divCd3>
+<divCd3Nm>1인실</divCd3Nm>
+<dovCd1Nm>상급병실료차액</dovCd1Nm>
+<invtDt>14-10-14</invtDt>
+<itmCd>2</itmCd>
+<itmCdNm>실료차1인실(1C)</itmCdNm>
+<itmPrcMax>280500</itmPrcMax>
+<itmPrcMin>280500</itmPrcMin>
+<prcMax>343500</prcMax>
+<prcMin>196500</prcMin>
+<sgguCd>110007</sgguCd>
+<sgguCdNm>동대문구</sgguCdNm>
+<sidoCd>110000</sidoCd>
+<sidoCdNm>서울</sidoCdNm>
+<url>http://www.khuhs.or.kr/np/index.php</url>
+<yadmNm>경희대학교병원</yadmNm>
+<ykiho>
+JDQ4MTg4MSM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ4OSQzNjEyMjIjODEjJDEjJDIjJDgz
+</ykiho>
+</item>
+<item>
+<clCd>01</clCd>
+<clCdNm>상급종합</clCdNm>
+<divCd1>A</divCd1>
+<divCd2>1100</divCd2>
+<divCd2Nm>1인실</divCd2Nm>
+<divCd3>1100</divCd3>
+<divCd3Nm>1인실</divCd3Nm>
+<dovCd1Nm>상급병실료차액</dovCd1Nm>
+<invtDt>14-10-14</invtDt>
+<itmCd>3</itmCd>
+<itmCdNm>실료차1인실(서관C)</itmCdNm>
+<itmPrcMax>343500</itmPrcMax>
+<itmPrcMin>343500</itmPrcMin>
+<prcMax>343500</prcMax>
+<prcMin>196500</prcMin>
+<sgguCd>110007</sgguCd>
+<sgguCdNm>동대문구</sgguCdNm>
+<sidoCd>110000</sidoCd>
+<sidoCdNm>서울</sidoCdNm>
+<url>http://www.khuhs.or.kr/np/index.php</url>
+<yadmNm>경희대학교병원</yadmNm>
+<ykiho>
+JDQ4MTg4MSM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ4OSQzNjEyMjIjODEjJDEjJDIjJDgz
+</ykiho>
+</item>
+<item>
+<clCd>01</clCd>
+<clCdNm>상급종합</clCdNm>
+<divCd1>A</divCd1>
+<divCd2>1100</divCd2>
+<divCd2Nm>1인실</divCd2Nm>
+<divCd3>1100</divCd3>
+<divCd3Nm>1인실</divCd3Nm>
+<dovCd1Nm>상급병실료차액</dovCd1Nm>
+<invtDt>14-10-14</invtDt>
+<itmCd>4</itmCd>
+<itmCdNm>실료차1인실(OB)</itmCdNm>
+<itmPrcMax>196500</itmPrcMax>
+<itmPrcMin>196500</itmPrcMin>
+<prcMax>343500</prcMax>
+<prcMin>196500</prcMin>
+<sgguCd>110007</sgguCd>
+<sgguCdNm>동대문구</sgguCdNm>
+<sidoCd>110000</sidoCd>
+<sidoCdNm>서울</sidoCdNm>
+<url>http://www.khuhs.or.kr/np/index.php</url>
+<yadmNm>경희대학교병원</yadmNm>
+<ykiho>
+JDQ4MTg4MSM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ4OSQzNjEyMjIjODEjJDEjJDIjJDgz
+</ykiho>
+</item>
+</items>
+<numOfRows>10</numOfRows>
+<pageNo>1</pageNo>
+<totalCount>4</totalCount>
+</body>
+</response>
+ | 
+[비급여항목코드조회] 오퍼레이션 명세
+오퍼레이션 정보
+ | 오퍼레이션 번호
+ | 3
+ | 오퍼레이션명(국문)
+ | 비급여항목코드조회
+(’16.3월이후)
+ | 
+ | 오퍼레이션 유형
+ | 조회(목록)
+ | 오퍼레이션명(영문)
+ | getNonPaymentItemCodeList2
+ | 
+ | 오퍼레이션 설명
+ | 16.3월 이후의 비급여진료비 항목코드에 대한 정보 조회 기능
+(저작권에 위배되지 않는 정보)
+ | 
+ | Call Back URL
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemCodeList2
+ | 
+ | 최대 메시지 사이즈
+ | [ 4000bytes]
+ | 
+ | 평균 응답 시간
+ | [ 500ms]
+ | 초당 최대 트랜잭션
+ | [ 30tps]
+ | 요청 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | ServiceKey
+ | 서비스 인증키
+ | 400
+ | 1
+ | 공공데이터포털에서 받은 인증키
+ | 공공데이터포털에서 받은 인증키
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | pageNo
+ | numOfRows
+ | 한 페이지
+결과 수
+ | 2
+ | 0
+ | 10
+ | numOfRows
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+응답 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | resultCode
+ | 결과코드
+ | 5
+ | 1
+ | 00
+ | 
+ | resultMsg
+ | 결과메시지
+ | 50
+ | 1
+ | NORMAL SERVICE.
+ | 결과메시지
+ | numOfRows
+ | 한 페이지 결과 수
+ | 2
+ | 0
+ | 10
+ | 한 페이지 결과 수
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | 페이지 번호
+ | totalCount
+ | 총건수
+ | 7
+ | 0
+ | 2
+ | 조회데이터의 총건수
+ | items
+ | 리스트 항목
+ | 
+ | 1
+ | 
+ | 리스트항목
+ | 
+ | item
+ | 세부 항목
+ | 
+ | 0..n
+ | 
+ | 세부 항목
+ | 
+ | 
+ | npayCd
+ | 비급여코드
+ | 50
+ | 0
+ | RZ6410000
+ | 비급여코드
+ | 
+ | 
+ | npayKorNm
+ | 비급여한글명
+ | 400
+ | 0
+ | 처치 및 수술료/보조생식술-난자채취 및 처리
+ | 비급여한글명
+ | 
+ | 
+ | npayMdivCd
+ | 비급여중분류코드
+ | 10
+ | 0
+ | P
+ | 비급여중분류코드
+ | 
+ | 
+ | npayMdivCdNm
+ | 비급여중분류코드명
+ | 400
+ | 0
+ | 처치 및 수술료
+ | 비급여중분류코드명
+ | 
+ | 
+ | npaySdivCd
+ | 비급여소분류코드
+ | 10
+ | 0
+ | P12
+ | 비급여소분류코드
+ | 
+ | 
+ | npaySdivCdNm
+ | 비급여소분류코드명
+ | 400
+ | 0
+ | 보조생식술-난자채취 및 처리
+ | 비급여소분류코드명
+ | 
+ | 
+ | npayDtlDivCd
+ | 비급여상세분류코드
+ | 10
+ | 0
+ | P12
+ | 비급여상세분류코드
+ | 
+ | 
+ | npayDtlDivCdNm
+ | 비급여상세분류코드명
+ | 400
+ | 0
+ | 보조생식술-난자채취 및 처리
+ | 비급여상세분류코드명
+ | 
+ | 
+ | cmmtTxt
+ | 비급여상세분류코드설명
+ | 1000
+ | 0
+ | 양측기준이며, 초음파유도료 포함입니다.
+ | 비급여상세분류코드설명
+ | 
+ | 
+ | adtFrDd
+ | 적용개시일자
+ | 8
+ | 0
+ | 20180402
+ | 적용개시일자
+ | 
+ | 
+ | adtEndDd
+ | 적용종료일자
+ | 8
+ | 0
+ | 99991231
+ | 적용종료일자
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+요청 / 응답 메시지 예제
+REST(URI)
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemCodeList2?pageNo=1&numOfRows=10&ServiceKey=서비스키(URL Encode)
+(단, 익스플로러에서 확인 시 파라미터 입력이 한글인 경우 utf-8로 인코딩 필요)
+ | 응답 메시지
+ | <response>
+<header>
+<resultCode>00</resultCode>
+<resultMsg>NORMAL SERVICE.</resultMsg>
+</header>
+<body>
+<items>
+<item>
+<npayCd>RZ6410000</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-난자채취 및 처리</npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P12</npaySdivCd>
+<npaySdivCdNm>보조생식술-난자채취 및 처리</npaySdivCdNm>
+<npayDtlDivCd>P12</npayDtlDivCd>
+<npayDtlDivCdNm>보조생식술-난자채취 및 처리</npayDtlDivCdNm>
+<cmmtTxt>양측기준이며, 초음파유도료 포함입니다.</cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>P13</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-수정 및 확인</npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P13</npaySdivCd>
+<npaySdivCdNm>보조생식술-수정 및 확인</npaySdivCdNm>
+<npayDtlDivCd>P13</npayDtlDivCd>
+<npayDtlDivCdNm>보조생식술-수정 및 확인</npayDtlDivCdNm>
+<cmmtTxt> </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>RZ6420001</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-수정 및 확인 /일반 체외수정</npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P13</npaySdivCd>
+<npaySdivCdNm>보조생식술-수정 및 확인</npaySdivCdNm>
+<npayDtlDivCd>P131</npayDtlDivCd>
+<npayDtlDivCdNm>일반 체외수정</npayDtlDivCdNm>
+<cmmtTxt> </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>RZ6420002</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-수정 및 확인 /세포질내 정자주입술</npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P13</npaySdivCd>
+<npaySdivCdNm>보조생식술-수정 및 확인 </npaySdivCdNm>
+<npayDtlDivCd>P132</npayDtlDivCd>
+<npayDtlDivCdNm>세포질내 정자주입술</npayDtlDivCdNm>
+<cmmtTxt> </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>RZ6420002</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-수정 및 확인 /세포질내 정자주입술</npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P13</npaySdivCd>
+<npaySdivCdNm>보조생식술-수정 및 확인 </npaySdivCdNm>
+<npayDtlDivCd>P132</npayDtlDivCd>
+<npayDtlDivCdNm>세포질내 정자주입술</npayDtlDivCdNm>
+<cmmtTxt> </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>RZ6430000</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-해동</npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P14</npaySdivCd>
+<npaySdivCdNm>보조생식술-해동</npaySdivCdNm>
+<npayDtlDivCd>P14</npayDtlDivCd>
+<npayDtlDivCdNm>보조생식술-해동</npayDtlDivCdNm>
+<cmmtTxt> </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>RZ6440000</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-배아 배양 및 관찰 </npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P15</npaySdivCd>
+<npaySdivCdNm>보조생식술-배아 배양 및 관찰 </npaySdivCdNm>
+<npayDtlDivCd>P15</npayDtlDivCd>
+<npayDtlDivCdNm>보조생식술-배아 배양 및 관찰 </npayDtlDivCdNm>
+<cmmtTxt> </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>RZ6450000</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-배아 이식 </npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P16</npaySdivCd>
+<npaySdivCdNm>보조생식술-배아 이식 </npaySdivCdNm>
+<npayDtlDivCd>P16</npayDtlDivCd>
+<npayDtlDivCdNm>보조생식술-배아 이식 </npayDtlDivCdNm>
+<cmmtTxt>초음파유도료 포함입니다. </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>RZ6460000</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-자궁강내 정자주입술 </npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P17</npaySdivCd>
+<npaySdivCdNm>보조생식술-자궁강내 정자주입술 </npaySdivCdNm>
+<npayDtlDivCd>P17</npayDtlDivCd>
+<npayDtlDivCdNm>보조생식술-자궁강내 정자주입술 </npayDtlDivCdNm>
+<cmmtTxt>초음파유도료 포함입니다. </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>RZ6470000</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-배아 동결·보존 </npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P18</npaySdivCd>
+<npaySdivCdNm>보조생식술-배아 동결·보존 </npaySdivCdNm>
+<npayDtlDivCd>P18</npayDtlDivCd>
+<npayDtlDivCdNm>보조생식술-배아 동결·보존 </npayDtlDivCdNm>
+<cmmtTxt> </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>SZ0350000</npayCd>
+<npayKorNm>처치 및 수술료/레이저를 이용한 손발톱 진균증 치료 </npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P19</npaySdivCd>
+<npaySdivCdNm>레이저를 이용한 손발톱 진균증 치료 </npaySdivCdNm>
+<npayDtlDivCd>P19</npayDtlDivCd>
+<TNPAY_DTL_DIV_CD_NMD>레이저를 이용한 손발톱 진균증 치료 </npayDtlDivCdNm>
+<cmmtTxt>경구 항진균제 복용이 불가능한 손발톱진균증 환자에게 증상을 개선하기 위하여 치료 부위에 레이저를 조사하는 치료법입니다. </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>RZ6430000</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-해동</npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P14</npaySdivCd>
+<npaySdivCdNm>보조생식술-해동</npaySdivCdNm>
+<npayDtlDivCd>P14</npayDtlDivCd>
+<npayDtlDivCdNm>보조생식술-해동</npayDtlDivCdNm>
+<cmmtTxt> </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>RZ6440000</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-배아 배양 및 관찰 </npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P15</npaySdivCd>
+<npaySdivCdNm>보조생식술-배아 배양 및 관찰 </npaySdivCdNm>
+<npayDtlDivCd>P15</npayDtlDivCd>
+<npayDtlDivCdNm>보조생식술-배아 배양 및 관찰 </npayDtlDivCdNm>
+<cmmtTxt> </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>RZ6450000</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-배아 이식 </npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P16</npaySdivCd>
+<npaySdivCdNm>보조생식술-배아 이식 </npaySdivCdNm>
+<npayDtlDivCd>P16</npayDtlDivCd>
+<npayDtlDivCdNm>보조생식술-배아 이식 </npayDtlDivCdNm>
+<cmmtTxt>초음파유도료 포함입니다. </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>RZ6460000</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-자궁강내 정자주입술 </npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P17</npaySdivCd>
+<npaySdivCdNm>보조생식술-자궁강내 정자주입술 </npaySdivCdNm>
+<npayDtlDivCd>P17</npayDtlDivCd>
+<npayDtlDivCdNm>보조생식술-자궁강내 정자주입술 </npayDtlDivCdNm>
+<cmmtTxt>초음파유도료 포함입니다. </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>RZ6470000</npayCd>
+<npayKorNm>처치 및 수술료/보조생식술-배아 동결·보존 </npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P18</npaySdivCd>
+<npaySdivCdNm>보조생식술-배아 동결·보존 </npaySdivCdNm>
+<npayDtlDivCd>P18</npayDtlDivCd>
+<npayDtlDivCdNm>보조생식술-배아 동결·보존 </npayDtlDivCdNm>
+<cmmtTxt> </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<item>
+<npayCd>SZ0350000</npayCd>
+<npayKorNm>처치 및 수술료/레이저를 이용한 손발톱 진균증 치료 </npayKorNm>
+<npayMdivCd>P</npayMdivCd>
+<npayMdivCdNm>처치 및 수술료</npayMdivCdNm>
+<npaySdivCd>P19</npaySdivCd>
+<npaySdivCdNm>레이저를 이용한 손발톱 진균증 치료 </npaySdivCdNm>
+<npayDtlDivCd>P19</npayDtlDivCd>
+<TNPAY_DTL_DIV_CD_NMD>레이저를 이용한 손발톱 진균증 치료 </npayDtlDivCdNm>
+<cmmtTxt>경구 항진균제 복용이 불가능한 손발톱진균증 환자에게 증상을 개선하기 위하여 치료 부위에 레이저를 조사하는 치료법입니다. </cmmtTxt>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+</item>
+<items>
+<numOfRows>10</numOfRows>
+<pageNo>1</pageNo>
+<totalCount>266</totalCount>
+</body>
+</response>
+ | 
+[비급여항목병원목록요약] 오퍼레이션 명세
+오퍼레이션 정보
+ | 오퍼레이션 번호
+ | 4
+ | 오퍼레이션명(국문)
+ | 비급여항목병원목록요약
+(’16.3월이후)
+ | 
+ | 오퍼레이션 유형
+ | 조회(목록)
+ | 오퍼레이션명(영문)
+ | getNonPaymentItemHospList2
+ | 
+ | 오퍼레이션 설명
+ | 지역/종별/병원명/비급여진료비 항목 등을 입력하여 16.3월 이후 비급여진료비 항목 병원별 가격정보(요약)를 조회하는 기능
+(저작권에 위배되지 않는 정보)
+ | 
+ | Call Back URL
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemHospList2
+ | 
+ | 최대 메시지 사이즈
+ | [ 4000bytes]
+ | 
+ | 평균 응답 시간
+ | [ 500ms]
+ | 초당 최대 트랜잭션
+ | [ 30tps]
+ | 요청 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | ServiceKey
+ | 서비스 인증키
+ | 400
+ | 1
+ | 공공데이터포털에서 받은 인증키
+ | 공공데이터포털에서 받은 인증키
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | 페이지 번호
+ | numOfRows
+ | 한 페이지 결과 수
+ | 2
+ | 0
+ | 10
+ | 한 페이지 결과 수
+ | itemCd
+ | 항목코드
+ | 10
+ | 1
+ | ABZ010001
+ | 항목코드
+ | clCd
+ | 종별코드
+ | 2
+ | 0
+ | 01
+ | "":전체, 01:상급종합, 11:종합병원, 41:치과병원
+ | sidoCd
+ | 시도코드
+ | 6
+ | 0
+ | 110000
+ | 시도코드
+ | sgguCd
+ | 시군구코드
+ | 6
+ | 0
+ | 110007
+ | 시군구코드
+ | yadmNm
+ | 병원명
+ | 150
+ | 0
+ | 경희대학교병원
+ | 병원명
+ | searchWrd
+ | 비급여항목명
+ | 200
+ | 0
+ | 인실
+ | 비급여항목명
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+응답 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | resultCode
+ | 결과코드
+ | 5
+ | 1
+ | 00
+ | 결과코드
+ | resultMsg
+ | 결과메시지
+ | 50
+ | 1
+ | NORMAL SERVICE.
+ | 결과메시지
+ | numOfRows
+ | 한 페이지 결과 수
+ | 2
+ | 0
+ | 10
+ | 한 페이지 결과 수
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | 페이지 번호
+ | totalCount
+ | 총건수
+ | 7
+ | 0
+ | 1
+ | 조회데이터의 총건수
+ | items
+ | 리스트 항목
+ |  | 1
+ |  | 리스트항목
+ |  | item
+ | 세부 항목
+ |  | 0..n
+ |  | 세부 항목
+ |  |  | ykiho
+ | 암호화된 요양기호
+ | 8
+ | 0
+ | JDQ4MTg4MSM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ4OSQzNjEyMjIjODEjJDEjJDIjJDgz
+ | 암호화된 요양기호
+ |  |  | yadmNm
+ | 병원명
+ | 200
+ | 0
+ | 경희대학교병원
+ | 병원명
+ |  |  | clCd
+ | 종별코드
+ | 2
+ | 0
+ | 01
+ | 종별코드
+ |  |  | clCdNm
+ | 종별코드명
+ | 50
+ | 0
+ | 상급종합
+ | 종별코드명
+ |  |  | sidoCd
+ | 시도코드
+ | 6
+ | 0
+ | 110000
+ | 시도코드
+ |  |  | sidoCdNm
+ | 시도명
+ | 40
+ | 0
+ | 서울
+ | 시도명
+ |  |  | sgguCd
+ | 시군구코드
+ | 6
+ | 0
+ | 110007
+ | 시군구코드
+ |  |  | sgguCdNm
+ | 시군구명
+ | 40
+ | 0
+ | 동대문구
+ | 시군구명
+ |  |  | urlAddr
+ | URL주소
+ | 500
+ | 0
+ | http://www.khuhs.or.kr/np/index.php?hospital=md
+ | URL주소
+ |  |  | npayCd
+ | 비급여코드
+ | 50
+ | 0
+ | ABZ010001
+ | 비급여코드
+ |  |  | npayKorNm
+ | 비급여한글명
+ | 400
+ | 0
+ | 상급병실료차액/1인실
+ | 비급여한글명
+ |  |  | npayMdivCd
+ | 비급여중분류코드
+ | 10
+ | 0
+ | A
+ | 비급여중분류코드0
+ |  |  | npayMdivCdNm
+ | 비급여중분류코드명
+ | 400
+ | 0
+ | 상급병실료차액
+ | 비급여중분류코드명
+ |  |  | npaySdivCd
+ | 비급여소분류코드
+ | 10
+ | 0
+ | A01
+ | 비급여소분류코드
+ |  |  | npaySdivCdNm
+ | 비급여소분류코드명
+ | 400
+ | 0
+ | 1인실
+ | 비급여소분류코드명
+ |  |  | npayDtlDivCd
+ | 비급여상세분류코드
+ | 10
+ | 0
+ | A01
+ | 비급여상세분류코드
+ |  |  | npayDtlDivCdNm
+ | 비급여상세분류코드명
+ | 400
+ | 0
+ | 1인실
+ | 비급여상세분류코드명
+ |  |  | adtFrDd
+ | 적용개시일자
+ | 8
+ | 0
+ | 20180402
+ | 적용개시일자
+ |  |  | adtEndDd
+ | 적용종료일자
+ | 8
+ | 0
+ | 99991231
+ | 적용종료일자
+ |  |  | minPrc
+ | 최소가격
+ | 18
+ | 0
+ | 206000
+ | 최소가격
+ |  |  | maxPrc
+ | 최대비용
+ | 18
+ | 0
+ | 360000
+ | 최대비용
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+요청 / 응답 메시지 예제
+REST(URI)
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemHospList2?pageNo=1&numOfRows=10&itemCd=ABZ010001&clCd=01&sidoCd=110000&sgguCd=110007&yadmNm=경희대학교병원&searchWrd=인실&ServiceKey=서비스키(URL Encode)
+(단, 익스플로러에서 확인 시 파라미터 입력이 한글인 경우 utf-8로 인코딩 필요)
+ | 응답 메시지
+ | <response>
+<header>
+<resultCode>00</resultCode>
+<resultMsg>NORMAL SERVICE.</resultMsg>
+</header>
+<body>
+<items>
+<item>
+<ykiho>JDQ4MTg4MSM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ4OSQzNjEyMjIjODEjJDEjJDIjJDgz</ykiho>
+<yadmNm>경희대학교병원</yadmNm>
+<clCd>01</clCd>
+<clCdNm>상급종합</clCdNm>
+<sidoCd>110000</sidoCd>
+<sidoCdNm>서울</sidoCdNm>
+<sgguCd>110007</sgguCd>
+<sgguCdNm>동대문구</sgguCdNm>
+<urlAddr>http://www.khuhs.or.kr/np/index.php?hospital=md</urlAddr>
+<npayCd>ABZ010001</npayCd>
+<npayKorNm>상급병실료차액/1인실</npayKorNm>
+<npayMdivCd>A</npayMdivCd>
+<npayMdivCdNm>상급병실료차액</npayMdivCdNm>
+<npaySdivCd>A01</npaySdivCd>
+<npaySdivCdNm>1인실</npaySdivCdNm>
+<npayDtlDivCd>A01</npayDtlDivCd>
+<npayDtlDivCdNm>1인실</npayDtlDivCdNm>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+<minPrc>206000</minPrc>
+<maxPrc>360000</maxPrc>
+</item>
+</items>
+<numOfRows>10</numOfRows>
+<pageNo>1</pageNo>
+<totalCount>3</totalCount>
+</body>
+</response>
+ | [비급여항목병원목록상세] 오퍼레이션 명세
+오퍼레이션 정보
+ | 오퍼레이션 번호
+ | 5
+ | 오퍼레이션명(국문)
+ | 비급여항목병원목록상세
+(’16.3월이후)
+ | 
+ | 오퍼레이션 유형
+ | 조회(목록)
+ | 오퍼레이션명(영문)
+ | getNonPaymentItemHospDtlList
+ | 
+ | 오퍼레이션 설명
+ | 지역/종별/병원명/비급여진료비 항목 등을 입력하여 16.3월 이후 비급여진료비 항목 병원별 가격정보(상세)를 조회하는 기능
+(저작권에 위배되지 않는 정보)
+ | 
+ | Call Back URL
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemHospDtlList
+ | 
+ | 최대 메시지 사이즈
+ | [ 4000bytes]
+ | 
+ | 평균 응답 시간
+ | [ 500ms]
+ | 초당 최대 트랜잭션
+ | [ 30tps]
+ | 요청 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | ServiceKey
+ | 서비스 인증키
+ | 400
+ | 1
+ | 공공데이터포털에서 받은 인증키
+ | 공공데이터포털에서 받은 인증키
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | 페이지 번호
+ | numOfRows
+ | 한 페이지 결과 수
+ | 2
+ | 0
+ | 2
+ | 한 페이지 결과 수
+ | ykiho
+ | 암호화된 요양기호
+ | 400
+ | 1
+ | {생략}
+ | 암호화된 요양기호
+ | clCd
+ | 종별코드
+ | 2
+ | 0
+ | 01
+ | "":전체, 01:상급종합, 11:종합병원, 41:치과병원
+ | sidoCd
+ | 시도코드
+ | 6
+ | 0
+ | 110000
+ | 시도코드
+ | sgguCd
+ | 시군구코드
+ | 6
+ | 0
+ | 110008
+ | 시군구코드
+ | yadmNm
+ | 병원명
+ | 150
+ | 0
+ | 중앙대학교병원
+ | 병원명
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+응답 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | resultCode
+ | 결과코드
+ | 5
+ | 1
+ | 00
+ | 결과코드
+ | resultMsg
+ | 결과메시지
+ | 50
+ | 1
+ | NORMAL SERVICE.
+ | 결과메시지
+ | numOfRows
+ | 한 페이지 결과 수
+ | 2
+ | 0
+ | 2
+ | 한 페이지 결과 수
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | 페이지 번호
+ | totalCount
+ | 총건수
+ | 7
+ | 0
+ | 229
+ | 조회데이터의 총건수
+ | items
+ | 리스트 항목
+ |  | 1
+ |  | 리스트항목
+ |  | item
+ | 세부 항목
+ |  | 0..n
+ |  | 세부 항목
+ |  |  | ykiho
+ | 암호화된 요양기호
+ | 8
+ | 0
+ | JDQ4MTg4MSM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ3OSQzNjEwMDIjNTEjJDEjJDIjJDgz
+ | 암호화된 요양기호
+ |  |  | yadmNm
+ | 병원명
+ | 200
+ | 0
+ | 중앙대학교병원
+ | 병원명
+ |  |  | clCd
+ | 종별코드
+ | 2
+ | 0
+ | 01
+ | 종별코드
+ |  |  | clCdNm
+ | 종별코드명
+ | 50
+ | 0
+ | 상급종합
+ | 종별코드명
+ |  |  | sidoCd
+ | 시도코드
+ | 6
+ | 0
+ | 110000
+ | 시도코드
+ |  |  | sidoCdNm
+ | 시도명
+ | 40
+ | 0
+ | 서울
+ | 시도명
+ |  |  | sgguCd
+ | 시군구코드
+ | 6
+ | 0
+ | 110008
+ | 시군구코드
+ |  |  | sgguCdNm
+ | 시군구명
+ | 40
+ | 0
+ | 동작구
+ | 시군구명
+ |  |  | urlAddr
+ | URL주소
+ | 500
+ | 0
+ | http://ch.cauhs.or.kr/prescribe.asp?cat_no=04100000
+ | URL주소
+ |  |  | sno
+ | 일련번호
+ | 7
+ | 0
+ | 240
+ | 일련번호
+ |  |  | npayCd
+ | 비급여코드
+ | 50
+ | 0
+ | HE1180000
+ | 비급여코드
+ |  |  | npayKorNm
+ | 비급여한글명
+ | 400
+ | 0
+ | MRI진단료/근골격계 /고관절
+ | 비급여한글명
+ |  |  | yadmNpayCdNm
+ | 요양기관비급여코드명
+ | 400
+ | 0
+ | Hip MRI
+ | 요양기관비급여코드명
+ |  |  | adtFrDd
+ | 적용개시일자
+ | 8
+ | 0
+ | 20180402
+ | 적용개시일자
+ |  |  | adtEndDd
+ | 적용종료일자
+ | 8
+ | 0
+ | 99991231
+ | 적용종료일자
+ |  |  | curAmt
+ | 현재금액
+ | 18
+ | 0
+ | 739000
+ | 현재금액
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+요청 / 응답 메시지 예제
+REST(URI)
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemHospDtlList?pageNo=1&numOfRows=2&clCd=01&sidoCd=110000&sgguCd=110008&yadmNm=중앙대학교병원&ServiceKey=서비스키(URL Encode)
+(단, 익스플로러에서 확인 시 파라미터 입력이 한글인 경우 utf-8로 인코딩 필요)
+ | 응답 메시지
+ | <response>
+<header>
+<resultCode>00</resultCode>
+<resultMsg>NORMAL SERVICE.</resultMsg>
+</header>
+<body>
+<items>
+<item>
+<ykiho>JDQ4MTg4MSM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ3OSQzNjEwMDIjNTEjJDEjJDIjJDgz</ykiho>
+<yadmNm>중앙대학교병원</yadmNm>
+<clCd>01</clCd>
+<clCdNm>상급종합</clCdNm>
+<sidoCd>110000</sidoCd>
+<sidoCdNm>서울</sidoCdNm>
+<sgguCd>110008</sgguCd>
+<sgguCdNm>동작구</sgguCdNm>
+<urlAddr>http://ch.cauhs.or.kr/prescribe.asp?cat_no=04100000</urlAddr>
+<sno>240</sno>
+<npayCd>HE1180000</npayCd>
+<npayKorNm>MRI진단료/근골격계 /고관절</npayKorNm>
+<yadmNpayCdNm>Hip MRI</yadmNpayCdNm>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+<curAmt>739000</curAmt>
+</item>
+<item>
+<ykiho>JDQ4MTg4MSM1MSMkMSMkMCMkODkkMzgxMzUxIzExIyQxIyQzIyQ3OSQzNjEwMDIjNTEjJDEjJDIjJDgz</ykiho>
+<yadmNm>중앙대학교병원</yadmNm>
+<clCd>01</clCd>
+<clCdNm>상급종합</clCdNm>
+<sidoCd>110000</sidoCd>
+<sidoCdNm>서울</sidoCdNm>
+<sgguCd>110008</sgguCd>
+<sgguCdNm>동작구</sgguCdNm>
+<urlAddr>http://ch.cauhs.or.kr/prescribe.asp?cat_no=04100000</urlAddr>
+<sno>35</sno>
+<npayCd>EB4210000</npayCd>
+<npayKorNm>초음파검사료/흉부-유방·액와부 초음파 </npayKorNm>
+<yadmNpayCdNm>유방 초음파(비급여)</yadmNpayCdNm>
+<adtFrDd>20180402</adtFrDd>
+<adtEndDd>99991231</adtEndDd>
+<curAmt>190000</curAmt>
+</item>
+</items>
+<numOfRows>2</numOfRows>
+<pageNo>1</pageNo>
+<totalCount>229</totalCount>
+</body>
+</response>
+ | [비급여항목병원목록상세] 오퍼레이션 명세
+오퍼레이션 정보
+ | 오퍼레이션 번호
+ | 6
+ | 오퍼레이션명(국문)
+ | 비급여진료비용종별정보
+ | 
+ | 오퍼레이션 유형
+ | 조회(목록)
+ | 오퍼레이션명(영문)
+ | getNonPaymentItemClcdList
+ | 
+ | 오퍼레이션 설명
+ | 16.3월 이후 비급여진료비 항목의 병원 종별 가격정보(통계)를 조회하는 기능
+(저작권에 위배되지 않는 정보)
+ | 
+ | Call Back URL
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemClcdList
+ | 
+ | 최대 메시지 사이즈
+ | [ 4000bytes]
+ | 
+ | 평균 응답 시간
+ | [ 500ms]
+ | 초당 최대 트랜잭션
+ | [ 30tps]
+ | 요청 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | ServiceKey
+ | 서비스 인증키
+ | 400
+ | 1
+ | 공공데이터포털에서 받은 인증키
+ | 공공데이터포털에서 받은 인증키
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | 페이지 번호
+ | numOfRows
+ | 한 페이지 결과 수
+ | 2
+ | 0
+ | 2
+ | 한 페이지 결과 수
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+응답 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | resultCode
+ | 결과코드
+ | 5
+ | 1
+ | 00
+ | 결과코드
+ | resultMsg
+ | 결과메시지
+ | 50
+ | 1
+ | NORMAL SERVICE.
+ | 결과메시지
+ | numOfRows
+ | 한 페이지 결과 수
+ | 2
+ | 0
+ | 2
+ | 한 페이지 결과 수
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | 페이지 번호
+ | totalCount
+ | 총건수
+ | 7
+ | 0
+ | 229
+ | 조회데이터의 총건수
+ | items
+ | 리스트 항목
+ |  | 1
+ |  | 리스트항목
+ |  | item
+ | 세부 항목
+ |  | 1..n
+ |  | 세부 항목
+ |  |  | npayCd
+ | 비급여코드
+ | 50
+ | 1
+ | 1Z9230004
+ | 비급여코드
+ |  |  | npayKorNm
+ | 비급여코드명
+ | 400
+ | 1
+ | 모발이식술료/모발이식술/2,000모이상
+ | 비급여코드명
+ |  |  | stdDate
+ | 적용시작일
+ | 8
+ | 1
+ | 20191021
+ | 적용시작일
+ |  |  | prcMaxAll
+ | 전체최대비용
+ | 18
+ | 1
+ | 8000000
+ | 전체종별최대비용
+ | 　
+ | 　
+ | prcMaxUsgh
+ | 상급종합최대비용
+ | 18
+ | 1
+ | 8000000
+ | 상급종합최대비용
+ | 　
+ | 　
+ | prcMaxGnhp
+ | 종합병원최대비용
+ | 18
+ | 1
+ | 0
+ | 종합병원최대비용
+ | 　
+ | 　
+ | prcMaxDety
+ | 치과병원최대비용
+ | 18
+ | 1
+ | 0
+ | 치과병원최대비용
+ | 　
+ | 　
+ | prcMaxCmdc
+ | 한방병원최대비용
+ | 18
+ | 1
+ | 0
+ | 한방병원최대비용
+ | 　
+ | 　
+ | prcMaxHosp
+ | 병원최대비용
+ | 18
+ | 1
+ | 0
+ | 병원최대비용
+ | 　
+ | 　
+ | prcMaxRecu
+ | 요양병원최대비용
+ | 18
+ | 1
+ | 0
+ | 요양병원최대비용
+ | 　
+ | 　
+ | prcMinAll
+ | 전체최소비용
+ | 18
+ | 1
+ | 6500000
+ | 전체종별최소비용
+ | 　
+ | 　
+ | prcMinUsgh
+ | 상급종합최소비용
+ | 18
+ | 1
+ | 6500000
+ | 상급종합최소비용
+ | 　
+ | 　
+ | prcMinGnhp
+ | 종합병원최소비용
+ | 18
+ | 1
+ | 0
+ | 종합병원최소비용
+ | 　
+ | 　
+ | prcMinDety
+ | 치과병원최소비용
+ | 18
+ | 1
+ | 0
+ | 치과병원최소비용
+ | 　
+ | 　
+ | prcMinCmdc
+ | 한방병원최소비용
+ | 18
+ | 1
+ | 0
+ | 한방병원최소비용
+ | 　
+ | 　
+ | prcMinHosp
+ | 병원최소비용
+ | 18
+ | 1
+ | 0
+ | 병원최소비용
+ | 　
+ | 　
+ | prcMinRecu
+ | 요양병원최소비용
+ | 18
+ | 1
+ | 0
+ | 요양병원최소비용
+ | 　
+ | 　
+ | prcAvgAll
+ | 전체평균비용
+ | 18
+ | 1
+ | 7250000
+ | 전체종별평균비용
+ | 　
+ | 　
+ | prcAvgUsgh
+ | 상급종합평균비용
+ | 18
+ | 1
+ | 7250000
+ | 상급종합평균비용
+ | 　
+ | 　
+ | prcAvgGnhp
+ | 종합병원평균비용
+ | 18
+ | 1
+ | 0
+ | 종합병원평균비용
+ | 　
+ | 　
+ | prcAvgDety
+ | 치과병원평균비용
+ | 18
+ | 1
+ | 0
+ | 치과병원평균비용
+ | 　
+ | 　
+ | prcAvgCmdc
+ | 한방병원평균비용
+ | 18
+ | 1
+ | 0
+ | 한방병원평균비용
+ | 　
+ | 　
+ | prcAvgHosp
+ | 병원평균비용
+ | 18
+ | 1
+ | 0
+ | 병원평균비용
+ | 　
+ | 　
+ | prcAvgRecu
+ | 요양병원평균비용
+ | 18
+ | 1
+ | 0
+ | 요양병원평균비용
+ | 　
+ | 　
+ | middAvgAll
+ | 전체중간비용
+ | 18
+ | 1
+ | 7250000
+ | 전체종별중간비용
+ | 　
+ | 　
+ | middAvgUsgh
+ | 상급종합중간비용
+ | 18
+ | 1
+ | 7250000
+ | 상급종합중간비용
+ | 　
+ | 　
+ | middAvgGnhp
+ | 종합병원중간비용
+ | 18
+ | 1
+ | 0
+ | 종합병원중간비용
+ | 　
+ | 　
+ | middAvgDety
+ | 치과병원중간비용
+ | 18
+ | 1
+ | 0
+ | 치과병원중간비용
+ | 　
+ | 　
+ | middAvgCmdc
+ | 한방병원중간비용
+ | 18
+ | 1
+ | 0
+ | 한방병원중간비용
+ | 　
+ | 　
+ | middAvgHosp
+ | 병원중간비용
+ | 18
+ | 1
+ | 0
+ | 병원중간비용
+ | 　
+ | 　
+ | middAvgRecu
+ | 요양병원중간비용
+ | 18
+ | 1
+ | 0
+ | 요양병원중간비용
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+요청 / 응답 메시지 예제
+REST(URI)
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemClcdList?pageNo=1&numOfRows=2& ServiceKey=서비스키(URL Encode)
+(단, 익스플로러에서 확인 시 파라미터 입력이 한글인 경우 utf-8로 인코딩 필요)
+ | 응답 메시지
+ | <response>
+<header>
+<resultCode>00</resultCode>
+<resultMsg>NORMAL SERVICE.</resultMsg>
+</header>
+<body>
+<items>
+<item>
+<npayCd>1Z9230004</npayCd >
+<npayKorNm>모발이식술료/모발이식술/2,000모이상</npayKorNm >
+<stdDate>20191021</stdDate>
+<prcMaxAll>8000000</prcMaxAll>
+<prcMaxUsgh>8000000</prcMaxUsgh>
+<prcMaxGnhp>0</prcMaxGnhp>
+<prcMaxDety>0</prcMaxDety>
+<prcMaxCmdc>0</prcMaxCmdc>
+<prcMaxHosp>0</prcMaxHosp>
+<prcMaxRecu>0</prcMaxRecu>
+<prcMinAll>6500000</prcMinAll>
+<prcMinUsgh>6500000</prcMinUsgh>
+<prcMinGnhp>0</prcMinGnhp>
+<prcMinDety>0</prcMinDety>
+<prcMinCmdc>0</prcMinCmdc>
+<prcMinHosp>0</prcMinHosp>
+<prcMinRecu>0</prcMinRecu>
+<prcAvgAll>7250000</prcAvgAll>
+<prcAvgUsgh>7250000</prcAvgUsgh>
+<prcAvgGnhp>0</prcAvgGnhp>
+<prcAvgDety>0</prcAvgDety>
+<prcAvgCmdc>0</prcAvgCmdc>
+<prcAvgHosp>0</prcAvgHosp>
+<prcAvgRecu>0</prcAvgRecu>
+<middAvgAll>7250000</middAvgAll>
+<middAvgUsgh>7250000</middAvgUsgh>
+<middAvgGnhp>0</middAvgGnhp>
+<middAvgDety>0</middAvgDety>
+<middAvgCmdc>0</middAvgCmdc>
+<middAvgHosp>0</middAvgHosp>
+<middAvgRecu>0</middAvgRecu></item>
+<item>
+<npayCd>2Z9620001</npayCd>
+<npayKorNm>시력교정술료/레이저각막상피절삭성형술(라섹) </npayKorNm>
+<stdDate>20191021</stdDate>
+<prcMaxAll>2400000</prcMaxAll>
+<prcMaxUsgh>2400000</prcMaxUsgh>
+<prcMaxGnhp>0</prcMaxGnhp>
+<prcMaxDety>0</prcMaxDety>
+<prcMaxCmdc>0</prcMaxCmdc>
+<prcMaxHosp>0</prcMaxHosp>
+<prcMaxRecu>0</prcMaxRecu>
+<prcMinAll>1700000</prcMinAll>
+<prcMinUsgh>1700000</prcMinUsgh>
+<prcMinGnhp>0</prcMinGnhp>
+<prcMinDety>0</prcMinDety>
+<prcMinCmdc>0</prcMinCmdc>
+<prcMinHosp>0</prcMinHosp>
+<prcMinRecu>0</prcMinRecu>
+<prcAvgAll>2050000</prcAvgAll>
+<prcAvgUsgh>2050000</prcAvgUsgh>
+<prcAvgGnhp>0</prcAvgGnhp>
+<prcAvgDety>0</prcAvgDety>
+<prcAvgCmdc>0</prcAvgCmdc>
+<prcAvgHosp>0</prcAvgHosp>
+<prcAvgRecu>0</prcAvgRecu>
+<middAvgAll>2050000</middAvgAll>
+<middAvgUsgh>2050000</middAvgUsgh>
+<middAvgGnhp>0</middAvgGnhp>
+<middAvgDety>0</middAvgDety>
+<middAvgCmdc>0</middAvgCmdc>
+<middAvgHosp>0</middAvgHosp>
+<middAvgRecu>0</middAvgRecu></item>
+</items>
+<numOfRows>2</numOfRows>
+<pageNo>1</pageNo>
+<totalCount>229</totalCount>
+</body>
+</response>
+ | 
+[비급여항목병원목록상세] 오퍼레이션 명세
+오퍼레이션 정보
+ | 오퍼레이션 번호
+ | 7
+ | 오퍼레이션명(국문)
+ | 비급여진료비용지역별정보
+ | 
+ | 오퍼레이션 유형
+ | 조회(목록)
+ | 오퍼레이션명(영문)
+ | getNonPaymentItemSidoCdList
+ | 
+ | 오퍼레이션 설명
+ | 16.3월 이후 비급여진료비 항목의 지역별 가격정보(통계)를 조회하는 기능
+(저작권에 위배되지 않는 정보)
+ | 
+ | Call Back URL
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/ getNonPaymentItemSidoCdList
+ | 
+ | 최대 메시지 사이즈
+ | [ 4000bytes]
+ | 
+ | 평균 응답 시간
+ | [ 500ms]
+ | 초당 최대 트랜잭션
+ | [ 30tps]
+ | 요청 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | ServiceKey
+ | 서비스 인증키
+ | 400
+ | 1
+ | 공공데이터포털에서 받은 인증키
+ | 공공데이터포털에서 받은 인증키
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | 페이지 번호
+ | numOfRows
+ | 한 페이지 결과 수
+ | 2
+ | 0
+ | 2
+ | 한 페이지 결과 수
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+응답 메시지 명세
+항목명(영문)
+ | 항목명(국문)
+ | 항목크기
+ | 항목구분
+ | 샘플데이터
+ | 항목설명
+ | resultCode
+ | 결과코드
+ | 5
+ | 1
+ | 00
+ | 결과코드
+ | resultMsg
+ | 결과메시지
+ | 50
+ | 1
+ | NORMAL SERVICE.
+ | 결과메시지
+ | numOfRows
+ | 한 페이지 결과 수
+ | 2
+ | 0
+ | 2
+ | 한 페이지 결과 수
+ | pageNo
+ | 페이지 번호
+ | 5
+ | 0
+ | 1
+ | 페이지 번호
+ | totalCount
+ | 총건수
+ | 7
+ | 0
+ | 229
+ | 조회데이터의 총건수
+ | items
+ | 리스트 항목
+ |  | 1
+ |  | 리스트항목
+ |  | item
+ | 세부 항목
+ |  | 0..n
+ |  | 세부 항목
+ |  |  | npayCd
+ | 비급여코드
+ | 50
+ | 1
+ | 1Z9230004
+ | 비급여코드
+ |  |  | npayKorNm
+ | 비급여코드명
+ | 400
+ | 1
+ | 모발이식술료/모발이식술/2,000모이상
+ | 비급여코드명
+ |  |  | stdDate
+ | 적용시작일
+ | 1
+ | 1
+ | 20191021
+ | 적용시작일
+ |  |  | prcMaxAll
+ | 전체최대비용
+ | 18
+ | 1
+ | 8000000
+ | 전체최대비용
+ |  |  | prcMaxSl
+ | 서울최대비용
+ | 18
+ | 1
+ | 0
+ | 서울최대비용
+ |  |  | prcMaxPs
+ | 부산최대비용
+ | 18
+ | 1
+ | 0
+ | 부산최대비용
+ |  |  | prcMaxIch
+ | 인천최대비용
+ | 18
+ | 1
+ | 0
+ | 인천최대비용
+ |  |  | prcMaxTg
+ | 대구최대비용
+ | 18
+ | 1
+ | 8000000
+ | 대구최대비용
+ |  |  | prcMaxKw
+ | 광주최대비용
+ | 18
+ | 1
+ | 0
+ | 광주최대비용
+ |  |  | prcMaxDj
+ | 대전최대비용
+ | 18
+ | 1
+ | 0
+ | 대전최대비용
+ |  |  | prcMaxUsn
+ | 울산최대비용
+ | 18
+ | 1
+ | 0
+ | 울산최대비용
+ |  |  | prcMaxKyg
+ | 경기최대비용
+ | 18
+ | 1
+ | 0
+ | 경기최대비용
+ |  |  | prcMaxKaw
+ | 강원최대비용
+ | 18
+ | 1
+ | 0
+ | 강원최대비용
+ |  |  | prcMaxCcbk
+ | 충북최대비용
+ | 18
+ | 1
+ | 0
+ | 충북최대비용
+ |  |  | prcMaxCcn
+ | 충남최대비용
+ | 18
+ | 1
+ | 0
+ | 충남최대비용
+ |  |  | prcMaxClb
+ | 전북최대비용
+ | 18
+ | 1
+ | 0
+ | 전북최대비용
+ |  |  | prcMaxCln
+ | 전남최대비용
+ | 18
+ | 1
+ | 0
+ | 전남최대비용
+ |  |  | prcMaxKsb
+ | 경북최대비용
+ | 18
+ | 1
+ | 0
+ | 경북최대비용
+ |  |  | prcMaxKsn
+ | 경남최대비용
+ | 18
+ | 1
+ | 0
+ | 경남최대비용
+ |  |  | prcMaxChj
+ | 제주최대비용
+ | 18
+ | 1
+ | 0
+ | 제주최대비용
+ |  |  | prcMaxSejong
+ | 세종최대비용
+ | 18
+ | 1
+ | 0
+ | 세종최대비용
+ |  |  | prcMinAll
+ | 전체최소비용
+ | 18
+ | 1
+ | 6500000
+ | 전체최소비용
+ |  |  | prcMinSl
+ | 서울최소비용
+ | 18
+ | 1
+ | 0
+ | 서울최소비용
+ |  |  | prcMinPs
+ | 부산최소비용
+ | 18
+ | 1
+ | 0
+ | 부산최소비용
+ |  |  | prcMinIch
+ | 인천최소비용
+ | 18
+ | 1
+ | 0
+ | 인천최소비용
+ |  |  | prcMinTg
+ | 대구최소비용
+ | 18
+ | 1
+ | 6500000
+ | 대구최소비용
+ |  |  | prcMinKw
+ | 광주최소비용
+ | 18
+ | 1
+ | 0
+ | 광주최소비용
+ |  |  | prcMinDj
+ | 대전최소비용
+ | 18
+ | 1
+ | 0
+ | 대전최소비용
+ |  |  | prcMinUsn
+ | 울산최소비용
+ | 18
+ | 1
+ | 0
+ | 울산최소비용
+ |  |  | prcMinKyg
+ | 경기최소비용
+ | 18
+ | 1
+ | 0
+ | 경기최소비용
+ |  |  | prcMinKaw
+ | 강원최소비용
+ | 18
+ | 1
+ | 0
+ | 강원최소비용
+ |  |  | prcMinCcbk
+ | 충북최소비용
+ | 18
+ | 1
+ | 0
+ | 충북최소비용
+ |  |  | prcMinCcn
+ | 충남최소비용
+ | 18
+ | 1
+ | 0
+ | 충남최소비용
+ |  |  | prcMinClb
+ | 전북최소비용
+ | 18
+ | 1
+ | 0
+ | 전북최소비용
+ |  |  | prcMinCln
+ | 전남최소비용
+ | 18
+ | 1
+ | 0
+ | 전남최소비용
+ |  |  | prcMinKsb
+ | 경북최소비용
+ | 18
+ | 1
+ | 0
+ | 경북최소비용
+ |  |  | prcMinKsn
+ | 경남최소비용
+ | 18
+ | 1
+ | 0
+ | 경남최소비용
+ |  |  | prcMinChj
+ | 제주최소비용
+ | 18
+ | 1
+ | 0
+ | 제주최소비용
+ |  |  | prcMinSejong
+ | 세종최소비용
+ | 18
+ | 1
+ | 0
+ | 세종최소비용
+ |  |  | prcAvgAll
+ | 전체평균비용
+ | 18
+ | 1
+ | 7250000
+ | 전체평균비용
+ |  |  | prcAvgSl
+ | 서울평균비용
+ | 18
+ | 1
+ | 0
+ | 서울평균비용
+ |  |  | prcAvgPs
+ | 부산평균비용
+ | 18
+ | 1
+ | 0
+ | 부산평균비용
+ |  |  | prcAvgIch
+ | 인천평균비용
+ | 18
+ | 1
+ | 0
+ | 인천평균비용
+ |  |  | prcAvgTg
+ | 대구평균비용
+ | 18
+ | 1
+ | 7250000
+ | 대구평균비용
+ |  |  | prcAvgKw
+ | 광주평균비용
+ | 18
+ | 1
+ | 0
+ | 광주평균비용
+ |  |  | prcAvgDj
+ | 대전평균비용
+ | 18
+ | 1
+ | 0
+ | 대전평균비용
+ |  |  | prcAvgUsn
+ | 울산평균비용
+ | 18
+ | 1
+ | 0
+ | 울산평균비용
+ |  |  | prcAvgKyg
+ | 경기평균비용
+ | 18
+ | 1
+ | 0
+ | 경기평균비용
+ |  |  | prcAvgKaw
+ | 강원평균비용
+ | 18
+ | 1
+ | 0
+ | 강원평균비용
+ |  |  | prcAvgCcbk
+ | 충북평균비용
+ | 18
+ | 1
+ | 0
+ | 충북평균비용
+ |  |  | prcAvgCcn
+ | 충남평균비용
+ | 18
+ | 1
+ | 0
+ | 충남평균비용
+ |  |  | prcAvgClb
+ | 전북평균비용
+ | 18
+ | 1
+ | 0
+ | 전북평균비용
+ |  |  | prcAvgCln
+ | 전남평균비용
+ | 18
+ | 1
+ | 0
+ | 전남평균비용
+ |  |  | prcAvgKsb
+ | 경북평균비용
+ | 18
+ | 1
+ | 0
+ | 경북평균비용
+ |  |  | prcAvgKsn
+ | 경남평균비용
+ | 18
+ | 1
+ | 0
+ | 경남평균비용
+ |  |  | prcAvgChj
+ | 제주평균비용
+ | 18
+ | 1
+ | 0
+ | 제주평균비용
+ |  |  | prcAvgSejong
+ | 세종평균비용
+ | 18
+ | 1
+ | 0
+ | 세종평균비용
+ |  |  | middAvgAll
+ | 전체중간비용
+ | 18
+ | 1
+ | 7250000
+ | 전체중간비용
+ |  |  | middAvgSl
+ | 서울중간비용
+ | 18
+ | 1
+ | 0
+ | 서울중간비용
+ |  |  | middAvgPs
+ | 부산중간비용
+ | 18
+ | 1
+ | 0
+ | 부산중간비용
+ |  |  | middAvgIch
+ | 인천중간비용
+ | 18
+ | 1
+ | 0
+ | 인천중간비용
+ |  |  | middAvgTg
+ | 대구중간비용
+ | 18
+ | 1
+ | 7250000
+ | 대구중간비용
+ |  |  | middAvgKw
+ | 광주중간비용
+ | 18
+ | 1
+ | 0
+ | 광주중간비용
+ |  |  | middAvgDj
+ | 대전중간비용
+ | 18
+ | 1
+ | 0
+ | 대전중간비용
+ |  |  | middAvgUsn
+ | 울산중간비용
+ | 18
+ | 1
+ | 0
+ | 울산중간비용
+ |  |  | middAvgKyg
+ | 경기중간비용
+ | 18
+ | 1
+ | 0
+ | 경기중간비용
+ |  |  | middAvgKaw
+ | 강원중간비용
+ | 18
+ | 1
+ | 0
+ | 강원중간비용
+ |  |  | middAvgCcbk
+ | 충북중간비용
+ | 18
+ | 1
+ | 0
+ | 충북중간비용
+ |  |  | middAvgCcn
+ | 충남중간비용
+ | 18
+ | 1
+ | 0
+ | 충남중간비용
+ |  |  | middAvgClb
+ | 전북중간비용
+ | 18
+ | 1
+ | 0
+ | 전북중간비용
+ |  |  | middAvgCln
+ | 전남중간비용
+ | 18
+ | 1
+ | 0
+ | 전남중간비용
+ |  |  | middAvgKsb
+ | 경북중간비용
+ | 18
+ | 1
+ | 0
+ | 경북중간비용
+ |  |  | middAvgKsn
+ | 경남중간비용
+ | 18
+ | 1
+ | 0
+ | 경남중간비용
+ |  |  | middAvgChj
+ | 제주중간비용
+ | 18
+ | 1
+ | 0
+ | 제주중간비용
+ |  |  | middAvgSejong
+ | 세종중간비용
+ | 18
+ | 1
+ | 0
+ | 세종중간비용
+ | ※ 항목구분 : 필수(1), 옵션(0), 1건 이상 복수건(1..n), 0건 또는 복수건(0..n)
+요청 / 응답 메시지 예제
+REST(URI)
+ | http://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemSidoCdList?pageNo=1&numOfRows=2&ServiceKey=서비스키(URL Encode)
+(단, 익스플로러에서 확인 시 파라미터 입력이 한글인 경우 utf-8로 인코딩 필요)
+ | 응답 메시지
+ | <response>
+<header>
+<resultCode>00</resultCode>
+<resultMsg>NORMAL SERVICE.</resultMsg>
+</header>
+<body>
+<items>
+<item>
+<npayCd>1Z9230004</npayCd>
+<npayKorNm>모발이식술료/모발이식술/2,000모이상</npayKorNm>
+<stddate>20191021</stdDate>
+<prcMaxAll>8000000</prcMaxAll>
+<prcMaxSl>0</prcMaxSl>
+<prcMaxPs>0</prcMaxPs>
+<prcMaxIch>0</prcMaxIch>
+<prcMaxTg>8000000</prcMaxTg>
+<prcMaxKw>0</prcMaxKw>
+<prcMaxDj>0</prcMaxDj>
+<prcMaxUsn>0</prcMaxUsn>
+<prcMaxKyg>0</prcMaxKyg>
+<prcMaxKaw>0</prcMaxKaw>
+<prcMaxCcbk>0</prcMaxCcbk>
+<prcMaxCcn>0</prcMaxCcn>
+<prcMaxClb>0</prcMaxClb>
+<prcMaxCln>0</prcMaxCln>
+<prcMaxKsb>0</prcMaxKsb>
+<prcMaxKsn>0</prcMaxKsn>
+<prcMaxChj>0</prcMaxChj>
+<prcMaxSejong>0</prcMaxSejong>
+<prcMinAll>6500000</prcMinAll>
+<prcMinSl>0</prcMinSl>
+<prcMinPs>0</prcMinPs>
+<prcMinIch>0</prcMinIch>
+<prcMinTg>6500000</prcMinTg>
+<prcMinKw>0</prcMinKw>
+<prcMinDj>0</prcMinDj>
+<prcMinUsn>0</prcMinUsn>
+<prcMinKyg>0</prcMinKyg>
+<prcMinKaw>0</prcMinKaw>
+<prcMinCcbk>0</prcMinCcbk>
+<prcMinCcn>0</prcMinCcn>
+<prcMinClb>0</prcMinClb>
+<prcMinCln>0</prcMinCln>
+<prcMinKsb>0</prcMinKsb>
+<prcMinKsn>0</prcMinKsn>
+<prcMinChj>0</prcMinChj>
+<prcMinSejong>0</prcMinSejong>
+<prcAvgAll>7250000</prcAvgAll>
+<prcAvgSl>0</prcAvgSl>
+<prcAvgPs>0</prcAvgPs>
+<prcAvgIch>0</prcAvgIch>
+<prcAvgTg>7250000</prcAvgTg>
+<prcAvgKw>0</prcAvgKw>
+<prcAvgDj>0</prcAvgDj>
+<prcAvgUsn>0</prcAvgUsn>
+<prcAvgKyg>0</prcAvgKyg>
+<prcAvgKaw>0</prcAvgKaw>
+<prcAvgCcbk>0</prcAvgCcbk>
+<prcAvgCcn>0</prcAvgCcn>
+<prcAvgClb>0</prcAvgClb>
+<prcAvgCln>0</prcAvgCln>
+<prcAvgKsb>0</prcAvgKsb>
+<prcAvgKsn>0</prcAvgKsn>
+<prcAvgChj>0</prcAvgChj>
+<prcAvgSejong>0</prcAvgSejong>
+<middAvgAll>7250000</middAvgAll>
+<middAvgSl>0</middAvgSl>
+<middAvgPs>0</middAvgPs>
+<middAvgIch>0</middAvgIch>
+<middAvgTg>7250000</middAvgTg>
+<middAvgKw>0</middAvgKw>
+<middAvgDj>0</middAvgDj>
+<middAvgUsn>0</middAvgUsn>
+<middAvgKyg>0</middAvgKyg>
+<middAvgKaw>0</middAvgKaw>
+<middAvgCcbk>0</middAvgCcbk>
+<middAvgCcn>0</middAvgCcn>
+<middAvgClb>0</middAvgClb>
+<middAvgCln>0</middAvgCln>
+<middAvgKsb>0</middAvgKsb>
+<middAvgKsn>0</middAvgKsn>
+<middAvgChj>0</middAvgChj>
+<middAvgSejong>0</middAvgSejong></item>
+<item>
+<npayCd>2Z9620001</npayCd>
+<npayKorNm>시력교정술료/레이저각막상피절삭성형술(라섹)</npayKorNm>
+<stddate>20191021</stdDate>
+<prcMaxAll>2400000</prcMaxAll>
+<prcMaxSl>2400000</prcMaxSl>
+<prcMaxPs>0</prcMaxPs>
+<prcMaxIch>0</prcMaxIch>
+<prcMaxTg>0</prcMaxTg>
+<prcMaxKw>0</prcMaxKw>
+<prcMaxDj>0</prcMaxDj>
+<prcMaxUsn>0</prcMaxUsn>
+<prcMaxKyg>0</prcMaxKyg>
+<prcMaxKaw>0</prcMaxKaw>
+<prcMaxCcbk>0</prcMaxCcbk>
+<prcMaxCcn>0</prcMaxCcn>
+<prcMaxClb>0</prcMaxClb>
+<prcMaxCln>0</prcMaxCln>
+<prcMaxKsb>0</prcMaxKsb>
+<prcMaxKsn>0</prcMaxKsn>
+<prcMaxChj>0</prcMaxChj>
+<prcMaxSejong>0</prcMaxSejong>
+<prcMinAll>1700000</prcMinAll>
+<prcMinSl>1700000</prcMinSl>
+<prcMinPs>0</prcMinPs>
+<prcMinIch>0</prcMinIch>
+<prcMinTg>0</prcMinTg>
+<prcMinKw>0</prcMinKw>
+<prcMinDj>0</prcMinDj>
+<prcMinUsn>0</prcMinUsn>
+<prcMinKyg>0</prcMinKyg>
+<prcMinKaw>0</prcMinKaw>
+<prcMinCcbk>0</prcMinCcbk>
+<prcMinCcn>0</prcMinCcn>
+<prcMinClb>0</prcMinClb>
+<prcMinCln>0</prcMinCln>
+<prcMinKsb>0</prcMinKsb>
+<prcMinKsn>0</prcMinKsn>
+<prcMinChj>0</prcMinChj>
+<prcMinSejong>0</prcMinSejong>
+<prcAvgAll>2050000</prcAvgAll>
+<prcAvgSl>2050000</prcAvgSl>
+<prcAvgPs>0</prcAvgPs>
+<prcAvgIch>0</prcAvgIch>
+<prcAvgTg>0</prcAvgTg>
+<prcAvgKw>0</prcAvgKw>
+<prcAvgDj>0</prcAvgDj>
+<prcAvgUsn>0</prcAvgUsn>
+<prcAvgKyg>0</prcAvgKyg>
+<prcAvgKaw>0</prcAvgKaw>
+<prcAvgCcbk>0</prcAvgCcbk>
+<prcAvgCcn>0</prcAvgCcn>
+<prcAvgClb>0</prcAvgClb>
+<prcAvgCln>0</prcAvgCln>
+<prcAvgKsb>0</prcAvgKsb>
+<prcAvgKsn>0</prcAvgKsn>
+<prcAvgChj>0</prcAvgChj>
+<prcAvgSejong>0</prcAvgSejong>
+<middAvgAll>2050000</middAvgAll>
+<middAvgSl>2050000</middAvgSl>
+<middAvgPs>0</middAvgPs>
+<middAvgIch>0</middAvgIch>
+<middAvgTg>0</middAvgTg>
+<middAvgKw>0</middAvgKw>
+<middAvgDj>0</middAvgDj>
+<middAvgUsn>0</middAvgUsn>
+<middAvgKyg>0</middAvgKyg>
+<middAvgKaw>0</middAvgKaw>
+<middAvgCcbk>0</middAvgCcbk>
+<middAvgCcn>0</middAvgCcn>
+<middAvgClb>0</middAvgClb>
+<middAvgCln>0</middAvgCln>
+<middAvgKsb>0</middAvgKsb>
+<middAvgKsn>0</middAvgKsn>
+<middAvgChj>0</middAvgChj>
+<middAvgSejong>0</middAvgSejong>
+</item>
+</items>
+<numOfRows>2</numOfRows>
+<pageNo>1</pageNo>
+<totalCount>229</totalCount>
+</body>
+</response>
+ | 

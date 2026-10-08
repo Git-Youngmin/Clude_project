@@ -1,4 +1,5 @@
 # 심평원 비급여진료비정보서비스 OpenAPI 활용 요약 (공공데이터포털, 사용자 제공 docx 2종 = 동일 파일, 2019-09 개정판)
+원문: `reference/hira_npay_openapi_guide_2019.docx` (원본 통째 보관), 검색용 텍스트 `reference/hira_npay_openapi_guide_2019.txt`
 
 용도: 비급여 비용 글(모발이식·충치·라식 등)의 수치를 사용자 캡처 대신 API로 받는다. 병원명은 집계에만 쓰고 글에는 쓰지 않는다.
 키: 환경변수 `DATA_GO_KR_KEY`로만 읽는다. 채팅·저장소에 키를 쓰지 않는다(`.env`도 커밋 금지).
