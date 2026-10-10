@@ -29,7 +29,7 @@
 | `views_monthly.csv` | 월간 순위(2026-09, 59편) | rank, 제목, file, 월 조회수, 일평균 | related_links(내부 링크 예외) |
 | `adpost_daily.csv` | 애드포스트 일별 노출·클릭·수익 | date, impressions, clicks, revenue | score_v2(클릭 항 K) |
 | `adpost_content.csv` | 수익 기여 콘텐츠(노출 기여도 막대 눈대중, 클릭 기여는 정확) | kind(노출/클릭), rank, file | score_v2(클릭 항 K) |
-| `inflow.csv` | 유입 채널·검색어(일간현황) | level(채널/검색어), 비중(%), 추정 방문, file(추정 연결) | (수동 분석) |
+| `inflow.csv` | 유입 채널·검색어(블로그 전체는 file 열이 비어 있고, 글별 지표는 file이 채워져 분모가 그 글 방문수) | level(채널/검색어), 비중(%), 추정 방문, file(연결), note(분모) | (수동 분석) |
 | `visit_hours.csv` | 시간대별 방문 비중(막대 눈대중) | hour 0~23, share_pct | (수동 분석) |
 | `publish_time_test.csv` | 발행 시각 짝 실험 기록(보류) | pair, arm, planned_time | (수동 분석) |
 
