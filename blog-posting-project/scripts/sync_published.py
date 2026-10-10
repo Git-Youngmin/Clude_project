@@ -13,7 +13,7 @@ status=published, published_url을 채운다.
 - 발행할 때 제목을 바꾼 글이 많아 제목 유사도로 짝짓는다. 점수가 낮으면 자동 기록하지 않고 확인 목록으로 출력한다
 - 이미 published_url이 적힌 글(사람이 확인해 적은 짝 포함)은 덮어쓰지 않는다
 """
-import argparse, csv, datetime, difflib, pathlib, re, sys
+import argparse, csv, datetime, difflib, email.utils, html, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from common import file_key
 
@@ -34,8 +34,31 @@ def load_pub():
         return list(csv.DictReader(f))
 
 
+def parse_rss(text, default_date):
+    """RSS(XML) 원문을 붙여넣은 경우: <item>마다 제목·주소·발행일을 읽는다(발행일은 한국 시간 날짜)."""
+    out = []
+    for item in re.findall(r'<item>(.*?)</item>', text, re.S):
+        m = URL_RE.search(item)
+        t = re.search(r'<title>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</title>', item, re.S)
+        if not m:
+            continue
+        d = default_date
+        pd = re.search(r'<pubDate>(.*?)</pubDate>', item, re.S)
+        if pd:
+            try:
+                dt = email.utils.parsedate_to_datetime(pd.group(1).strip())
+                d = (dt.astimezone(datetime.timezone(datetime.timedelta(hours=9)))).date().isoformat()
+            except (TypeError, ValueError):
+                pass
+        out.append({'log_no': m.group(1), 'url': f'https://blog.naver.com/{BLOG_ID}/{m.group(1)}',
+                    'title': html.unescape(t.group(1).strip()) if t else '', 'date': d, 'file': '', 'match': ''})
+    return out
+
+
 def parse_paste(text, date):
-    """붙여넣은 목록에서 (글 번호, 제목)을 읽는다. 제목은 같은 줄의 나머지 또는 바로 윗줄."""
+    """붙여넣은 목록에서 (글 번호, 제목)을 읽는다. 제목은 같은 줄의 나머지 또는 바로 윗줄. RSS 원문이면 parse_rss."""
+    if '<item>' in text:
+        return parse_rss(text, date)
     out, prev = [], ''
     for ln in text.splitlines():
         ln = ln.strip()

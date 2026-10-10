@@ -42,6 +42,7 @@
 3. "우선순위/추천해줘"라고 하면 날짜×시각 표 하나와 이유 한 줄씩으로 답한다
 
 ## R5. RSS·발행 주소를 붙여 줄 때
+0. **한 번에 받는 방법**: 사용자가 브라우저에서 `https://rss.blog.naver.com/hym980610.xml`을 열어 전체 복사해 채팅에 붙이면(RSS 원문, `<item>` 포함) 파일로 저장해 `python scripts/sync_published.py --import 파일 --dry-run`으로 확인한 뒤 등록한다. 제목·주소·발행일(한국 시간)을 한꺼번에 읽는다. 최근 글 위주라 오래된 글이 빠지면 블로그 글 목록 화면 복사(제목 + 주소 줄)로 보충한다. 우리는 네이버에 접속하지 않는다(robots.txt)
 1. `python scripts/sync_published.py --add`로 등록한다. 자동 매칭이 틀리기 쉬우니(예: 노안수술이 교정 글에 붙음) 결과를 눈으로 확인하고 `index/published.csv`·`articles.csv`를 직접 고친다
 2. `python scripts/build_index.py` → 커밋한다
 3. 새 URL로 내부 링크를 보강할 글이 있으면 알려 준다(NEXT_STEPS 대기 목록 참고)
