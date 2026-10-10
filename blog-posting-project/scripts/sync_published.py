@@ -51,7 +51,7 @@ def parse_rss(text, default_date):
             except (TypeError, ValueError):
                 pass
         out.append({'log_no': m.group(1), 'url': f'https://blog.naver.com/{BLOG_ID}/{m.group(1)}',
-                    'title': html.unescape(t.group(1).strip()) if t else '', 'date': d, 'file': '', 'match': ''})
+                    'title': html.unescape(t.group(1).strip()) if t else '', 'date': d, 'file': '', 'match': '', 'rss': True})
     return out
 
 
@@ -107,6 +107,8 @@ def main():
     for p in new:
         if p['url'] in known:
             known[p['url']]['title'] = p['title'] or known[p['url']]['title']
+            if p.get('rss'):      # RSS는 발행일이 정확하므로 '11시간 전' 같은 값도 날짜로 바로잡는다
+                known[p['url']]['date'] = p['date']
         else:
             known[p['url']] = p
     print(f'입력 {len(new)}편 · 발행 목록 총 {len(known)}편')
@@ -161,7 +163,7 @@ def main():
     if a.dry_run:
         return
     with PUB.open('w', encoding='utf-8-sig', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=['log_no', 'url', 'title', 'date', 'file', 'match'])
+        w = csv.DictWriter(f, fieldnames=['log_no', 'url', 'title', 'date', 'file', 'match'], extrasaction='ignore')
         w.writeheader()
         w.writerows(posts_all)
     for p, r in auto:

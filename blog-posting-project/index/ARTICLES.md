@@ -28,9 +28,9 @@
 | 81 | 스마일라식 비용, 심평원 비급여 가격표에서는 라식 항목으로 찾아야 나옵니다 | `smile_lasik_cost_naver.txt` | 시력교정 시리즈 | 4 | Y | published |
 | 85 | 노안수술 비용, 심평원에서 검색하면 수술명이 아니라 렌즈 제품별 가격으로 나옵니다 | `presbyopia_surgery_cost_naver.txt` | 시력교정 시리즈 | 6 | Y | published |
 | 87 | 모발이식 비용, 심평원 공개 금액 기준으로 2,000모 이상은 평균 약 696만 원입니다 | `hair_transplant_cost_naver.txt` | 탈모 시리즈 | 2 | Y | published |
-| 90 | 라식 비용, 심평원 공개 금액 기준 전국 평균은 약 257만 원이고 라섹은 약 175만 원입니다 | `lasik_cost_naver.txt` | 시력교정 시리즈 | 4 | Y | written |
-| 92 | 독감 예방접종 비용, 무료 대상 밖 성인은 병원 평균 3만 원대이고 지역별로 30% 차이 납니다 | `flu_vaccine_cost_naver.txt` |  | 3 | Y | written |
-| 93 | 독감 증상, 감기와 다른 점과 타미플루 48시간 기준을 정리했습니다 | `flu_symptom_naver.txt` |  | 5 | Y | written |
+| 90 | 라식 비용, 심평원 공개 금액 기준 전국 평균은 약 257만 원이고 라섹은 약 175만 원입니다 | `lasik_cost_naver.txt` | 시력교정 시리즈 | 4 | Y | published |
+| 92 | 독감 예방접종 비용, 무료 대상 밖 성인은 병원 평균 3만 원대이고 지역별로 30% 차이 납니다 | `flu_vaccine_cost_naver.txt` |  | 3 | Y | published |
+| 93 | 독감 증상, 감기와 다른 점과 타미플루 48시간 기준을 정리했습니다 | `flu_symptom_naver.txt` |  | 5 | Y | published |
 
 ## 통증 (17편)
 
@@ -68,8 +68,8 @@
 | 77 | 수면 대장내시경 비용, 국가검진은 수면비만 내고 진료는 기준이 다릅니다 | `colonoscopy_sedation_cost_naver.txt` | 검진 비용 시리즈 | 6 | Y | published |
 | 79 | 치매검사 비용, 선별검사는 무료이고 정밀검사는 최대 26만 원까지 지원됩니다 | `dementia_test_cost_naver.txt` | 부모님 돌봄 시리즈 | 4 | Y | published |
 | 84 | 스케일링 보험, 연 1회는 1월부터 12월까지이고 7월 기준은 2018년에 바뀌었습니다 | `scaling_insurance_naver.txt` | 치과 비용 시리즈 | 3 | Y | published |
-| 86 | 요양병원 비용, 입원비는 20%지만 간병비는 따로 내고 내년 시범사업이 예정돼 있습니다 | `nursing_hospital_cost_naver.txt` | 부모님 돌봄 시리즈 | 6 | Y | written |
-| 89 | 자궁경부암검사, 국가검진은 공단이 전액 부담하고 HPV 검사 도입은 논의 단계입니다 | `cervical_cancer_screening_naver.txt` | 건강검진 시리즈 | 6 | Y | written |
+| 86 | 요양병원 비용, 입원비는 20%지만 간병비는 따로 내고 내년 시범사업이 예정돼 있습니다 | `nursing_hospital_cost_naver.txt` | 부모님 돌봄 시리즈 | 6 | Y | published |
+| 89 | 자궁경부암검사, 국가검진은 공단이 전액 부담하고 HPV 검사 도입은 논의 단계입니다 | `cervical_cancer_screening_naver.txt` | 건강검진 시리즈 | 6 | Y | published |
 
 ## 이슈·시즌·물가 (9편)
 
@@ -95,7 +95,7 @@
 | 53 | NMN 영양제, 한국에서는 아직 건강기능식품도 아닙니다 | `nmn_supplement_naver.txt` | 영양제 시리즈 | 1 | Y | published |
 | 54 | 식이섬유 영양제, 이 영양소들이랑 같이 못 먹습니다 | `dietary_fiber_supplement_naver.txt` | 영양제 시리즈 | 2 | Y | published |
 | 56 | 혈액순환 영양제 먹기 전 확인할 것, 항응고제 복용자 주의사항 | `blood_circulation_supplement_naver.txt` | 영양제 시리즈 | 2 | Y | published |
-| 80 | 비문증 영양제, 루테인을 먹으면 날파리증이 줄어들까 근거부터 확인하세요 | `floaters_supplement_naver.txt` | 영양제 시리즈 | 4 | Y | written |
+| 80 | 비문증 영양제, 루테인을 먹으면 날파리증이 줄어들까 근거부터 확인하세요 | `floaters_supplement_naver.txt` | 영양제 시리즈 | 4 | Y | published |
 | 83 | 여성 갱년기 영양제는 호르몬제가 아닙니다, 인정된 원료와 기능성 범위 정리 | `menopause_supplement_naver.txt` | 영양제 시리즈 | 5 | Y | published |
 
 ## 다이어트·체중 (6편)
@@ -107,7 +107,7 @@
 | 29 | 다이어트 도시락 매일 먹으면 오히려 살찔 수 있어요 | `diet_lunchbox_sodium_naver.txt` |  | 없음 | N | published |
 | 63 | 팔뚝살 운동해도 안 빠지는 이유, 사실 지방이 아니었어요 | `arm_fat_exercise_naver.txt` |  | 없음 | N | published |
 | 64 | 위고비 끊으면 한 달에 얼마나 다시 찔까, 평균 400g이지만 5kg 느는 사람도 있습니다 | `wegovy_stop_rebound_naver.txt` |  | 3 | Y | published |
-| 91 | 마운자로 가격, 출시 공급가는 2.5mg 약 28만 원부터이고 병원 판매가는 의료기관이 정합니다 | `mounjaro_price_naver.txt` |  | 7 | Y | written |
+| 91 | 마운자로 가격, 출시 공급가는 2.5mg 약 28만 원부터이고 병원 판매가는 의료기관이 정합니다 | `mounjaro_price_naver.txt` |  | 7 | Y | published |
 
 ## 탈모 (6편)
 
