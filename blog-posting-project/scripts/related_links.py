@@ -25,7 +25,8 @@ def grams(t):
     return {t[i:i + 2] for i in range(len(t) - 1)} - STOP
 
 
-SINCE = datetime.date(2026, 9, 13)   # 사용자 판단(2026-10-10): 이보다 이전 글은 품질이 낮아 내부 링크 대상에서 뺀다(RSS 50편 범위와 같다)
+SINCE = datetime.date(2026, 9, 13)   # 임시 기준(RSS 50편 범위). 사용자 추측(2026-10-10): 블로그 초창기 글은 지금보다 품질이 낮을 수 있다. 품질을 검증한 것은 아니므로 9월 월간 조회수 상위(18위 안) 글은 예외로 허용한다
+TOP_MONTHLY = 18
 
 
 def pdate(x):
@@ -40,6 +41,11 @@ def pick(path, n, since=SINCE):
         arts = {file_key(r['file']): r for r in csv.DictReader(f)}
     with PUB.open(encoding='utf-8-sig') as f:
         pubs = list(csv.DictReader(f))
+    top_old = set()
+    mp = ROOT / 'index' / 'views_monthly.csv'
+    if mp.exists():
+        with mp.open(encoding='utf-8-sig') as f:
+            top_old = {file_key(r['file']) for r in csv.DictReader(f) if int(r['rank']) <= TOP_MONTHLY}
     mine = arts.get(me, {})
     cat, ser = mine.get('category', ''), mine.get('series', '')
     tg = grams(d['title'] + ' ' + ' '.join(d['tags']))
@@ -49,7 +55,7 @@ def pick(path, n, since=SINCE):
         if not a or file_key(a['file']) == me or a.get('published_url') == mine.get('published_url', '-'):
             continue
         d = pdate(p.get('date'))
-        if since and (not d or d < since):
+        if since and (not d or d < since) and file_key(p.get('file', '')) not in top_old:
             continue
         if a.get('category') in NARROW and a.get('category') != cat:
             continue
