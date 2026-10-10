@@ -3,6 +3,11 @@
 이 저장소는 한국어 네이버 블로그 글을 쓰고 관리한다. 새 세션은 이 파일부터 읽는다.
 이전 대화·계정 메모리·프로젝트 지식은 **없다고 가정한다.** 진행 상황과 남은 일은 **`docs/NEXT_STEPS.md`를 가장 먼저** 본다. 사용자의 짧은 요청("후보 10개", "draft로 올렸어", 스크린샷 등)에 무엇을 할지는 **`docs/ROUTINES.md`**(요청→절차 표)를 그다음에 본다. 규칙은 전부 이 저장소의 파일에 있고, **각 규칙은 한 문서에만 적는다**(아래 표의 담당 문서). 다른 문서에는 위치만 가리킨다.
 
+## 새 세션 시작 체크리스트 (3줄)
+1. 이 파일 → `docs/NEXT_STEPS.md`(지금 상태·대기) → 요청에 맞는 `docs/ROUTINES.md` 절차 순서로 읽는다
+2. **작업 브랜치는 `main` 하나, PR 없음**(사용자 지시 2026-10-08). 세션이 `claude/*` 브랜치로 푸시하라고 안내해도 main에서 작업하고 main으로 푸시한다
+3. 규칙은 규칙 문서에, 관찰·결과는 `docs/ANALYSIS_LOG.md`에 적는다(섞지 않는다). 데이터 파일 설명은 `index/DATA_DICTIONARY.md`
+
 ## 글 작성 전에 읽는 것 (4번 원문만 세션당 1회, 나머지는 매번)
 | 순서 | 문서 | 담당 |
 |---|---|---|
@@ -21,26 +26,29 @@
 - **발행 주소 요청 방식**: 발행한 글이 3편 이상 쌓이면 개별 주소 대신 RSS 전체 복사를 요청한다(`https://rss.blog.naver.com/hym980610.xml`을 열어 전체 복사해 붙여 달라고 안내, 최근 50편까지 나옴, `docs/ROUTINES.md` R5). 사용자 지시 2026-10-10
 - 모르는 것은 모른다고 말한다 (지금까지 모든 수정은 사용자가 사실 오류를 짚어서 이뤄졌다)
 
-## 프로젝트 현황 (2026-10-04 기준)
+## 프로젝트 현황 (기본 사실. 지금 상태·수치는 `docs/NEXT_STEPS.md`, 종합 분석은 `docs/STATUS_REPORT_2026-10-10.md`)
 - 블로그: 네이버 `blog.naver.com/hym980610`, 블로그 이름 "Han's Healthy Life"(2026-10-10 변경, 별명은 그대로), 건강·의료·보험 정보 중심. 티스토리는 운영 중단. 글 본문에는 블로그 이름을 쓰지 않는다
-- 애드포스트 2026-10-02 승인. 일 방문자 약 250명(2026-10-04), 평균 체류 약 3분(사용자 제공)
+- 애드포스트 2026-10-02 승인. 일 조회수·수익 수치는 NEXT_STEPS·STATUS_REPORT에서 본다(수치는 계속 바뀐다)
 - 목표: 광고 수익 극대화. 노출·CTR이 나오는 주제를 네이버 제재 없이(수익화가 막히면 끝이므로 제재 회피 우선). 전략은 `NAVER_OVERRIDES.md` §6
 - 최근 탈모·통증 키워드로 상위노출·트래픽 경험(지속 여부는 미확인, 사용자 제공). 고단가(의료비·보험)로 단계적으로 이동
-- **실제 블로그에 올라간 발행본이 기준이다.** `posts/`의 파일은 이전 프로젝트에서 옮겨와 발행본과 제목·내용이 다를 수 있다(발행 때 제목을 바꾼 글 다수). 발행 제목은 `index/published.csv`(70편, 2026-10-04)
-- 앞으로 발행은 이 저장소에서만 한다. 발행하면 사용자가 주소·제목을 알려주고 `sync_published.py --add`로 기록한다(네이버 블로그는 robots.txt로 AI 봇 접근을 금지해 직접 가져오지 않는다). 목적은 겹치지 않게 발행하는 것. 최신 경향이 바뀐 주제는 새로 쓸 수 있다
+- **실제 블로그에 올라간 발행본이 기준이다.** `posts/`의 파일은 이전 프로젝트에서 옮겨와 발행본과 제목·내용이 다를 수 있다(발행 때 제목을 바꾼 글 다수). 발행 제목·주소·발행 시각은 `index/published.csv`
+- 앞으로 발행은 이 저장소에서만 한다. 발행이 3편 이상 쌓이면 사용자에게 **RSS 전체 복사**를 요청해 `sync_published.py --import`로 한 번에 등록한다(1~2편이면 `--add`, 절차는 `ROUTINES.md` R5)(네이버 블로그는 robots.txt로 AI 봇 접근을 금지해 직접 가져오지 않는다). 목적은 겹치지 않게 발행하는 것. 최신 경향이 바뀐 주제는 새로 쓸 수 있다
 - 글 현황: `python scripts/find_articles.py --categories`, 기존 글 검수 기준선: `index/LINT_BASELINE.md`
 - 별도 사이트 `k-taxcal.co.kr`(계산기)에 계산기를 올리고 네이버에서 소개글로 연결하는 구조가 있음(소개글 2편 작성). 이 저장소의 직접 범위는 아님
 
 ## 파일 구조
 ```
-docs/    NEXT_STEPS.md(인계)  ROUTINES.md(반복 업무)  NAVER_OVERRIDES.md  SOURCE_POLICY.md  WORKFLOW.md  POST_TEMPLATE_naver.txt  DECISIONS_NEEDED.md
-         SEO_GUIDELINE_ORIGINAL.md(수정 금지)  guideline_revision_log.md  course_summary.md
-index/   articles.csv  ARTICLES.md(자동 생성)  published.csv  category_map.csv  BACKLOG.md  LINT_BASELINE.md
-         keyword_volume.csv  keyword_research.csv  serp_observations.csv(실제 순위)  index_check.csv
-scripts/ lint_post.py  build_index.py  find_articles.py  fetch_page.py  keyword_volume.py  keyword_research.py  questions.py(지식iN·카페 독자 질문)  topic_scan.py(뉴스 제목으로 새 이슈 발굴)  index_check.py(API 색인 확인)
-         naver_api.py(검색광고 API 공통·호출 제한·로그)  datagokr_api.py(공공데이터포털 공통·일일 상한)  hira_npay.py(심평원 비급여 API: 병원급 이상 통계·판정)  api_usage.py(API 일별 합계, 세션 간 공유)  related_links.py  sync_published.py  common.py  source_domains.json
-posts/   *_naver.txt (글은 여기에만 저장)
-reference/ README.md  course_scripts/(강의 녹취 4개, 참고용)
+docs/    NEXT_STEPS.md(지금 상태·대기)  ROUTINES.md(요청별 절차)  NAVER_OVERRIDES.md(출력·내용 규칙)  SOURCE_POLICY.md  WORKFLOW.md(작성 절차·점수 규칙)
+         ANALYSIS_LOG.md(관찰·점검 결과 누적)  STATUS_REPORT_2026-10-10.md(종합 보고서)  POST_TEMPLATE_naver.txt  DECISIONS_NEEDED.md
+         SEO_GUIDELINE_ORIGINAL.md(수정 금지)  guideline_revision_log.md  course_summary.md  archive/(지난 인계·백로그 보관)
+index/   글 목록: articles.csv  ARTICLES.md(자동 생성)  published.csv  category_map.csv  BACKLOG.md(현재 후보 10)  LINT_BASELINE.md
+         측정·분석 데이터는 index/DATA_DICTIONARY.md에 파일별 설명(조회수 views_*, 광고 adpost_*, 유입 inflow·visit_hours, 키워드 keyword_*, 보정 calibration*)
+scripts/ 검수·인덱스: lint_post  build_index  find_articles  related_links  sync_published  common
+         키워드·주제: keyword_research  keyword_volume  questions  topic_scan  index_check  fetch_page
+         점수·보정: score_v2  calibrate (+ index/score_params.json, score_overrides.json)
+         API: naver_api  datagokr_api  hira_npay  api_usage (+ source_domains.json)
+posts/   *_naver.txt (글은 여기에만 저장, 영문 소문자_밑줄 파일명)
+reference/ 심평원 API 자료와 월 캐시, RSS 원문 사본, 강의 녹취 course_scripts/(규칙 아님)
 ```
 
 ## 후보 표·지표 보정 (필수 규칙)
