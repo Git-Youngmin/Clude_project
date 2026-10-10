@@ -8,8 +8,8 @@
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
-| 3 | 독감 예방접종 무료 대상 확인법 (50대는 해당 안 돼요!) | `독감예방접종_무료대상_네이버.txt` |  | 없음 | Y | published |
-| 7 | 사우나 운동 효과, 진짜였습니다 (근데 위험한 사람도 있어요) | `사우나_건강효과_네이버.txt` |  | 없음 | N | published |
+| 3 | 독감 예방접종 무료 대상 확인법 (50대는 해당 안 돼요!) | `flu_vaccine_free_eligibility_naver.txt` |  | 없음 | Y | published |
+| 7 | 사우나 운동 효과, 진짜였습니다 (근데 위험한 사람도 있어요) | `sauna_health_effects_naver.txt` |  | 없음 | N | published |
 | 12 | 감기인 줄 알았는데 알레르기 비염이었다? 구별법 정리 | `alleroy_cold_naver.txt` |  | 없음 | N | published |
 | 13 | 가을철 벌초·성묘 다녀왔다면 꼭 확인하세요 (3대 열성감염병) | `autumn_fever_disease_naver.txt` |  | 없음 | N | published |
 | 15 | 대상포진, 환절기에 유독 조심해야 하는 이유 | `shingles_naver.txt` |  | 없음 | N | published |
@@ -58,8 +58,8 @@
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
-| 4 | 정신건강 심리상담 바우처, 나도 신청될까? (2026년 대상·신청방법) | `심리상담바우처_네이버.txt` |  | 없음 | Y | published |
-| 6 | 상급종합병원 원격진료, 사실은 원칙적으로 안 됩니다 | `상급종합병원_원격진료_네이버.txt` |  | 없음 | Y | published |
+| 4 | 정신건강 심리상담 바우처, 나도 신청될까? (2026년 대상·신청방법) | `mental_health_counseling_voucher_naver.txt` |  | 없음 | Y | published |
+| 6 | 상급종합병원 원격진료, 사실은 원칙적으로 안 됩니다 | `tertiary_hospital_telemedicine_naver.txt` |  | 없음 | Y | published |
 | 16 | 민생회복 소비쿠폰 최대 60만원, 나는 얼마 받을까 | `consumer_coupon_naver.txt` |  | 2 | Y | published |
 | 21 | 건강보험료 오를까 동결될까, 9월 8일 결정됩니다 | `health_insurance_rate_naver.txt` |  | 2 | Y | published |
 | 42 | 건강보험 자격득실확인서, 납부확인서랑 헷갈리지 마세요 | `health_insurance_certificate_naver.txt` |  | 2 | N | published |
@@ -89,7 +89,7 @@
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
-| 10 | 이 영양제 같이 드시면 하나는 그냥 버리는 겁니다 | `영양제_나쁜궁합_네이버.txt` | 영양제 시리즈 | 없음 | N | published |
+| 10 | 이 영양제 같이 드시면 하나는 그냥 버리는 겁니다 | `supplement_bad_combinations_naver.txt` | 영양제 시리즈 | 없음 | N | published |
 | 43 | 잇몸영양제, 치료제 아니라는 거 알고 계셨나요 | `gum_health_supplement_naver.txt` | 영양제 시리즈 | 없음 | N | published |
 | 49 | 뇌영양제, 대규모 연구에서 효과 없다는 결과 나왔습니다 | `brain_supplement_naver.txt` | 영양제 시리즈 | 3 | N | published |
 | 53 | NMN 영양제, 한국에서는 아직 건강기능식품도 아닙니다 | `nmn_supplement_naver.txt` | 영양제 시리즈 | 1 | Y | published |
@@ -102,8 +102,8 @@
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
-| 2 | 저속노화 하는 법, 이거 하나만 바꿔도 확 달라져요 (2030 필수 습관) | `저속노화_네이버_핫한버전.txt` |  | 없음 | N | published |
-| 8 | 다이어트약 종류와 비용, 2026년 기준 정리 | `다이어트약_종류비용_네이버.txt` |  | 없음 | N | published |
+| 2 | 저속노화 하는 법, 이거 하나만 바꿔도 확 달라져요 (2030 필수 습관) | `slow_aging_hot_version_naver.txt` |  | 없음 | N | published |
+| 8 | 다이어트약 종류와 비용, 2026년 기준 정리 | `diet_pill_types_cost_naver.txt` |  | 없음 | N | published |
 | 29 | 다이어트 도시락 매일 먹으면 오히려 살찔 수 있어요 | `diet_lunchbox_sodium_naver.txt` |  | 없음 | N | published |
 | 63 | 팔뚝살 운동해도 안 빠지는 이유, 사실 지방이 아니었어요 | `arm_fat_exercise_naver.txt` |  | 없음 | N | published |
 | 64 | 위고비 끊으면 한 달에 얼마나 다시 찔까, 평균 400g이지만 5kg 느는 사람도 있습니다 | `wegovy_stop_rebound_naver.txt` |  | 3 | Y | published |
@@ -113,7 +113,7 @@
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
-| 9 | 탈모약 실비보험 청구, 되는 경우 vs 안 되는 경우 | `탈모약_실비보험청구_네이버.txt` | 탈모 시리즈 | 없음 | N | published |
+| 9 | 탈모약 실비보험 청구, 되는 경우 vs 안 되는 경우 | `hairloss_med_insurance_claim_naver.txt` | 탈모 시리즈 | 없음 | N | published |
 | 23 | 탈모 건강보험 적용, 결국 무산된 이유 | `hairloss_insurance_policy_naver.txt` | 탈모 시리즈 | 2 | Y | published |
 | 38 | 탈모약 오리지널 vs 제네릭, 가격 차이가 이 정도입니다 | `hairloss_med_price_naver.txt` | 탈모 시리즈 | 없음 | N | published |
 | 47 | 탈모 산정특례, 사실은 다른 제도였습니다 | `hairloss_special_program_naver.txt` | 탈모 시리즈 | 없음 | N | published |
@@ -124,7 +124,7 @@
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
-| 5 | 임플란트 가격 비교, 병원마다 다른 이유와 확인할 것 | `임플란트가격비교_네이버.txt` | 치과 비용 시리즈 | 없음 | Y | published |
+| 5 | 임플란트 가격 비교, 병원마다 다른 이유와 확인할 것 | `implant_price_comparison_naver.txt` | 치과 비용 시리즈 | 없음 | Y | published |
 | 46 | 치과 레진 비용, 앞니냐 어금니냐에 따라 갈립니다 | `dental_resin_cost_naver.txt` | 치과 비용 시리즈 | 없음 | N | published |
 | 59 | 치과 크라운 비용, 같은 지르코니아인데 50만원부터 100만원까지 차이 나는 이유 | `dental_crown_cost_naver.txt` | 치과 비용 시리즈 | 3 | Y | published |
 | 82 | 치아교정 비용, 소비자원 피해구제 사례에서는 70만 원부터 1,400만 원까지 갈렸습니다 | `orthodontic_cost_naver.txt` | 치과 비용 시리즈 | 8 | Y | written |
@@ -142,7 +142,7 @@
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
-| 27 | 양도세 얼마 나올지 5분 만에 확인하는 법 | `양도세계산기_소개_네이버.txt` |  | 없음 | N | published |
+| 27 | 양도세 얼마 나올지 5분 만에 확인하는 법 | `capital_gains_tax_calculator_intro_naver.txt` |  | 없음 | N | published |
 | 44 | 대출 이자, 상환방식마다 이렇게 차이 납니다 | `loan_calculator_intro_naver.txt` |  | 없음 | N | published |
 
 ## 러닝 (2편)
@@ -154,5 +154,5 @@
 
 ## 대체된 파일(참고용)
 
-- `저속노화_네이버용.txt` → 대체: `저속노화_네이버_핫한버전.txt`
-- `nutrient_combo.txt` → 대체: `영양제_나쁜궁합_네이버.txt`
+- `slow_aging_naver.txt` → 대체: `slow_aging_hot_version_naver.txt`
+- `nutrient_combo.txt` → 대체: `supplement_bad_combinations_naver.txt`
