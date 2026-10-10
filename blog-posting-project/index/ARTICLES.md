@@ -1,6 +1,6 @@
 # 글 목록 (자동 생성: python scripts/build_index.py)
 
-- 전체 파일 93개, 대체된 파일 제외 91편
+- 전체 파일 94개, 대체된 파일 제외 92편
 - status 값: written=작성완료(발행여부 미확인) / published=발행됨 / needs-fix=수정필요 / superseded=다른 글로 대체됨
 - 글을 쓰기 전에 반드시 이 목록에서 중복·유사 주제와 내부 링크 대상(실제 존재하는 글)을 확인한다
 
@@ -32,7 +32,7 @@
 | 92 | 독감 예방접종 비용, 무료 대상 밖 성인은 병원 평균 3만 원대이고 지역별로 30% 차이 납니다 | `flu_vaccine_cost_naver.txt` |  | 3 | Y | written |
 | 93 | 독감 증상, 감기와 다른 점과 타미플루 48시간 기준을 정리했습니다 | `flu_symptom_naver.txt` |  | 5 | Y | written |
 
-## 통증 (15편)
+## 통증 (16편)
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
@@ -51,6 +51,7 @@
 | 68 | 오른쪽 아랫배 통증, 맹장염은 처음엔 명치나 배꼽 주위에서 시작합니다 | `right_lower_abdomen_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
 | 69 | 오른쪽 갈비뼈 아래 통증, 둔한지 쥐어짜는지 숨 쉴 때 아픈지로 원인이 갈립니다 | `right_rib_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
 | 78 | 엘보우 통증, 팔꿈치 바깥쪽이면 테니스엘보 안쪽이면 골프엘보입니다 | `elbow_pain_naver.txt` | 통증 시리즈 | 3 | N | published |
+| 94 | 왼쪽 어깨 통증 원인, 어깨 문제가 대부분이지만 심장 신호가 섞인 경우가 있습니다 | `left_shoulder_pain_naver.txt` | 통증 시리즈 | 8 | Y | written |
 
 ## 제도·정책·서류 (12편)
 
