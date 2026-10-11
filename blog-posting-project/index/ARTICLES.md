@@ -51,8 +51,8 @@
 | 68 | 오른쪽 아랫배 통증, 맹장염은 처음엔 명치나 배꼽 주위에서 시작합니다 | `right_lower_abdomen_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
 | 69 | 오른쪽 갈비뼈 아래 통증, 둔한지 쥐어짜는지 숨 쉴 때 아픈지로 원인이 갈립니다 | `right_rib_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
 | 78 | 엘보우 통증, 팔꿈치 바깥쪽이면 테니스엘보 안쪽이면 골프엘보입니다 | `elbow_pain_naver.txt` | 통증 시리즈 | 3 | N | published |
-| 94 | 왼쪽 어깨 통증 원인, 어깨 문제가 대부분이지만 심장 신호가 섞인 경우가 있습니다 | `left_shoulder_pain_naver.txt` | 통증 시리즈 | 8 | Y | written |
-| 95 | 발목 통증, 삐끗한 뒤 체중을 못 싣거나 뼈를 누르면 아프다면 X-ray가 필요합니다 | `ankle_pain_naver.txt` | 통증 시리즈 | 5 | Y | written |
+| 94 | 왼쪽 어깨 통증 원인, 어깨 문제가 대부분이지만 심장 신호가 섞인 경우가 있습니다 | `left_shoulder_pain_naver.txt` | 통증 시리즈 | 8 | Y | published |
+| 95 | 발목 통증, 삐끗한 뒤 체중을 못 싣거나 뼈를 누르면 아프다면 X-ray가 필요합니다 | `ankle_pain_naver.txt` | 통증 시리즈 | 5 | Y | published |
 
 ## 제도·정책·서류 (12편)
 
@@ -64,7 +64,7 @@
 | 21 | 건강보험료 오를까 동결될까, 9월 8일 결정됩니다 | `health_insurance_rate_naver.txt` |  | 2 | Y | published |
 | 42 | 건강보험 자격득실확인서, 납부확인서랑 헷갈리지 마세요 | `health_insurance_certificate_naver.txt` |  | 2 | N | published |
 | 72 | 병원동행매니저 이용 요금 총정리, 서울시는 시간당 5천 원 민간은 얼마나 다를까 | `hospital_companion_manager_naver.txt` |  | 4 | Y | published |
-| 75 | 2026년 건강검진 대상자, 짝수년생이면 12월 31일 전에 받으세요 | `national_health_checkup_2026_naver.txt` |  | 7 | Y | written |
+| 75 | 2026년 건강검진 대상자, 짝수년생이면 12월 31일 전에 받으세요 | `national_health_checkup_2026_naver.txt` |  | 7 | Y | published |
 | 77 | 수면 대장내시경 비용, 국가검진은 수면비만 내고 진료는 기준이 다릅니다 | `colonoscopy_sedation_cost_naver.txt` | 검진 비용 시리즈 | 6 | Y | published |
 | 79 | 치매검사 비용, 선별검사는 무료이고 정밀검사는 최대 26만 원까지 지원됩니다 | `dementia_test_cost_naver.txt` | 부모님 돌봄 시리즈 | 4 | Y | published |
 | 84 | 스케일링 보험, 연 1회는 1월부터 12월까지이고 7월 기준은 2018년에 바뀌었습니다 | `scaling_insurance_naver.txt` | 치과 비용 시리즈 | 3 | Y | published |
