@@ -32,6 +32,7 @@
 | `inflow.csv` | 유입 채널·검색어(블로그 전체는 file 열이 비어 있고, 글별 지표는 file이 채워져 분모가 그 글 방문수) | level(채널/검색어), 비중(%), 추정 방문, file(연결), note(분모) | (수동 분석) |
 | `visit_hours.csv` | 시간대별 방문 비중(막대 눈대중) | hour 0~23, share_pct | (수동 분석) |
 | `publish_time_test.csv` | 발행 시각 짝 실험 기록(보류) | pair, arm, planned_time | (수동 분석) |
+| `calendar_flags.csv` | 달력 태그(2026-09-01~10-31): 요일, 평일·주말·공휴일, 연휴 묶음(몇 번째 날), 확인 정도. 대체공휴일은 추정이라 확인 필요 | date, weekday, day_type, holiday_block, note, confidence | (수동 분석: 일별 조회수·유입·애드포스트를 요일·연휴로 나눠 볼 때) |
 
 ## 4. 점수 보정·점검 결과 (분석 산출물)
 | 파일 | 내용 | 갱신 | 읽는 스크립트 |
