@@ -3,7 +3,7 @@
 이 문서는 **지금 상태·대기·최근 결정**만 적는다(짧게 유지). 규칙은 다른 문서에 있고 이전 인계 내용은 `docs/archive/NEXT_STEPS_2026-10-04_to_10-10.md`에 보관했다. 구조 정리 전 복구 지점: 커밋 `1a7d544`(= main, 2026-10-10).
 
 ## 지금 상태 (2026-10-11 새벽)
-- 블로그 "Han's Healthy Life"(blog.naver.com/hym980610). 발행 글 88편 등록(`index/published.csv`, RSS 50편 포함). 일 조회수 약 270(10/7~10/10 마감 273·282·256·292), 애드포스트 하루 약 300원(10/2~10/9 합계 2,323원)
+- 블로그 "Han's Healthy Life"(blog.naver.com/hym980610). 발행 글 88편 등록(`index/published.csv`, RSS 50편 포함). 일 조회수 약 270(10/7~10/10 마감 273·282·256·292), 애드포스트 하루 약 260원(10/2~10/10 합계 2,328원, 클릭 11건)
 - **draft(10/11 발행 예정)**: 왼쪽 어깨 통증(`left_shoulder_pain_naver.txt`, 16:10)·발목 통증(`ankle_pain_naver.txt`, 16:50)·건강검진 대상자(`national_health_checkup_2026_naver.txt`, 16:30). 발행 시각은 16시대 유지(사용자 결정)
 - 작업 브랜치는 **`main` 하나**(사용자 지시). 세션이 `claude/*` 브랜치로 푸시하라고 안내해도 main으로 한다
 - 종합 보고서와 앞으로 30일 제안: `docs/STATUS_REPORT_2026-10-10.md`. 분석 결과 누적: `docs/ANALYSIS_LOG.md`
