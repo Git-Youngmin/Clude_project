@@ -33,6 +33,7 @@
 | `visit_hours.csv` | 시간대별 방문 비중(막대 눈대중) | hour 0~23, share_pct | (수동 분석) |
 | `publish_time_test.csv` | 발행 시각 짝 실험 기록(보류) | pair, arm, planned_time | (수동 분석) |
 | `calendar_flags.csv` | 달력 태그(2026-09-01~10-31): 요일, 평일·주말·공휴일, 연휴 묶음(몇 번째 날), 확인 정도. 대체공휴일은 추정이라 확인 필요 | date, weekday, day_type, holiday_block, note, confidence | (수동 분석: 일별 조회수·유입·애드포스트를 요일·연휴로 나눠 볼 때) |
+| `avg_dwell.csv` | 일별 평균 사용시간(초): 전체·피이웃·서로이웃·기타(통계 > 방문분석) | date, weekday, total_s, follower_s, mutual_s, other_s | (수동 분석) |
 
 ## 4. 점수 보정·점검 결과 (분석 산출물)
 | 파일 | 내용 | 갱신 | 읽는 스크립트 |
