@@ -53,8 +53,8 @@
 | 78 | 엘보우 통증, 팔꿈치 바깥쪽이면 테니스엘보 안쪽이면 골프엘보입니다 | `elbow_pain_naver.txt` | 통증 시리즈 | 3 | N | published |
 | 94 | 왼쪽 어깨 통증 원인, 어깨 문제가 대부분이지만 심장 신호가 섞인 경우가 있습니다 | `left_shoulder_pain_naver.txt` | 통증 시리즈 | 8 | Y | published |
 | 95 | 발목 통증, 삐끗한 뒤 체중을 못 싣거나 뼈를 누르면 아프다면 X-ray가 필요합니다 | `ankle_pain_naver.txt` | 통증 시리즈 | 5 | Y | published |
-| 96 | 종아리 통증, 한쪽만 붓고 아프다면 근육통으로 넘기지 말고 혈전부터 확인하세요 | `calf_pain_naver.txt` | 통증 시리즈 | 9 | Y | written |
-| 97 | 오른쪽 어깨 통증, 어깨 문제가 아닐 수도 있습니다, 담낭 신호부터 구분하세요 | `right_shoulder_pain_naver.txt` | 통증 시리즈 | 7 | Y | written |
+| 96 | 종아리 통증, 한쪽만 붓고 아프다면 근육통으로 넘기지 말고 혈전부터 확인하세요 | `calf_pain_naver.txt` | 통증 시리즈 | 9 | Y | published |
+| 97 | 오른쪽 어깨 통증, 어깨 문제가 아닐 수도 있습니다, 담낭 신호부터 구분하세요 | `right_shoulder_pain_naver.txt` | 통증 시리즈 | 7 | Y | published |
 
 ## 제도·정책·서류 (12편)
 
@@ -110,7 +110,7 @@
 | 47 | 탈모 산정특례, 사실은 다른 제도였습니다 | `hairloss_special_program_naver.txt` | 탈모 시리즈 | 없음 | N | published |
 | 52 | 탈모약 해외직구, 싸다고 좋아할 일이 아닙니다 | `hairloss_import_risk_naver.txt` | 탈모 시리즈 | 2 | N | published |
 | 66 | 탈모약 먹은 지 한 달인데 머리가 더 빠져요, 언제까지 지켜봐야 할까 | `hairloss_shedding_naver.txt` | 탈모 시리즈 | 4 | Y | published |
-| 98 | 여성 미녹시딜, 같은 5%라도 액제는 쓰면 안 되고 폼은 여성 용법이 따로 있습니다 | `women_minoxidil_naver.txt` | 탈모 시리즈 | 5 | Y | written |
+| 98 | 여성 미녹시딜, 같은 5%라도 액제는 쓰면 안 되고 폼은 여성 용법이 따로 있습니다 | `women_minoxidil_naver.txt` | 탈모 시리즈 | 5 | Y | published |
 
 ## 다이어트·체중 (6편)
 
