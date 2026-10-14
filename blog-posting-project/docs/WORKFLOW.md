@@ -49,7 +49,7 @@ python scripts/lint_post.py posts/파일명_naver.txt --check-variety [--time-se
 python scripts/build_index.py
 ```
 - 새 글의 분류는 `index/category_map.csv`에 `파일명,분류,시리즈,` 한 줄을 추가하고 다시 실행한다
-- 함께 보면 좋은 글은 사용자가 발행 때 직접 넣는다. 보고에 추천 목록을 줄 때만 `python scripts/related_links.py posts/파일명_naver.txt`
+- 함께 읽어보면 좋은 글은 글 파일에 2편 넣는다(아래 '복사용 글 전달 형식'). 후보는 `python scripts/related_links.py posts/파일명_naver.txt`로 보고 고른다
 - 사용자가 발행 주소를 알려주면: `python scripts/sync_published.py --add URL "발행 제목"` → `python scripts/build_index.py` (여러 편이면 목록을 파일로 받아 `--import`). 네이버에는 접속하지 않는다
 - 쓴 주제는 `index/BACKLOG.md`에서 지운다
 
