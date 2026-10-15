@@ -135,7 +135,7 @@
 | 59 | 치과 크라운 비용, 같은 지르코니아인데 50만원부터 100만원까지 차이 나는 이유 | `dental_crown_cost_naver.txt` | 치과 비용 시리즈 | 3 | Y | published |
 | 82 | 치아교정 비용, 소비자원 피해구제 사례에서는 70만 원부터 1,400만 원까지 갈렸습니다 | `orthodontic_cost_naver.txt` | 치과 비용 시리즈 | 8 | Y | written |
 | 88 | 충치치료 비용, 레진 충전은 약 10만 원대, 인레이는 30만~47만 원대로 신고돼 있습니다 | `cavity_treatment_cost_naver.txt` | 치과 비용 시리즈 | 2 | Y | published |
-| 100 | 사랑니 발치 비용 얼마, 심평원 2025년 통계로 본 매복 정도별 평균 행위료 | `wisdom_tooth_extraction_cost_naver.txt` | 치과 비용 시리즈 | 4 | Y | written |
+| 100 | 사랑니 발치 비용 얼마, 심평원 2025년 통계로 본 매복 정도별 평균 행위료 | `wisdom_tooth_extraction_cost_naver.txt` | 치과 비용 시리즈 | 4 | Y | published |
 
 ## 실손·보험 (3편)
 
