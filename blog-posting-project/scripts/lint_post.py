@@ -53,6 +53,50 @@ def load_index(path):
     return rows
 
 
+# FAQ가 본문에서 이미 답한 내용을 되풀이하는지 점검한다(규칙: NAVER_OVERRIDES §4-16). 사람이 판단하는 WARN 용이다.
+# 기준 값은 최근 9편 FAQ 31개를 사람이 '새 내용/일부 겹침/많이 겹침'으로 나눈 것에 맞춰 잡았다(docs/ANALYSIS_LOG.md 2026-10-15).
+FAQ_STOP = set('있나요 하나요 되나요 어떻게 무엇 어느 경우 때문 그리고 하지만 또는 한다 합니다 있습니다 입니다 됩니다 같은 이런 그런 이미 따로 정리 다만 수도 수는 것을 것은 것이 하는 되는 있는 있고 대한 통해 관련 여부 확인'.split())
+FAQ_JOSA = re.compile(r'(으로|에서|에게|까지|부터|입니다|합니다|됩니다|있습니다|습니다|인가요|하나요|되나요|나요|세요|하고|하며|해서|이며|이고|으며|에는|에도|이나|거나|은|는|이|가|을|를|의|에|로|과|와|도|만)$')
+FAQ_PARA_WARN = 0.35    # 답변 핵심어 중 본문 한 문단에 들어 있는 비율
+FAQ_HEAD_WARN = 0.60    # 질문 핵심어 중 본문 소제목 하나에 들어 있는 비율
+
+
+def _toks(s):
+    s = re.sub(r'[^\w가-힣]', ' ', s)
+    out = []
+    for w in s.split():
+        w = FAQ_JOSA.sub('', w)
+        if len(w) >= 2 and w not in FAQ_STOP:
+            out.append(w)
+    return out
+
+
+def faq_overlap(d):
+    """FAQ 질문·답변이 본문과 겹치는 항목을 [(번호, 질문, 이유)]로 돌려준다."""
+    if not d['faq']:
+        return []
+    body_secs = [s for s in d['sections'] if s is not d['faq'] and s is not d['refs'] and s is not d['related']]
+    heads = [s['heading'] for s in body_secs]
+    heads += [ln[2:].strip() for ln in d['body'].split('\n') if ln.startswith('▷ ')]
+    intro = d['body'].split('\n▶')[0]
+    full = '\n'.join([intro] + ['\n'.join(s['lines']) for s in body_secs])
+    paras = [p for p in re.split(r'\n\s*\n', full) if len(p.strip()) > 30]
+    faq = '\n'.join(d['faq']['lines']).strip() + '\n'
+    out = []
+    for i, (q, a) in enumerate(re.findall(r'Q\.\s*(.+?)\nA\.\s*(.+?)(?=\nQ\.|\Z)', faq, re.S), 1):
+        qt, at = set(_toks(q)), set(_toks(a))
+        hq = max((len(qt & set(_toks(h))) / max(1, len(qt)) for h in heads), default=0)
+        pc = max((len(at & set(_toks(p))) / max(1, len(at)) for p in paras), default=0)
+        why = []
+        if hq >= FAQ_HEAD_WARN:
+            why.append(f'질문이 본문 소제목과 {hq:.0%} 겹침')
+        if pc >= FAQ_PARA_WARN:
+            why.append(f'답변 핵심어의 {pc:.0%}가 본문 한 문단에 이미 있음')
+        if why:
+            out.append((i, q.strip(), ', '.join(why)))
+    return out
+
+
 def lint(path, a, index_rows):
     res = []
     p = pathlib.Path(path)
@@ -102,6 +146,8 @@ def lint(path, a, index_rows):
             E(f'FAQ의 Q({q})와 A({ans}) 개수가 다름')
         if not 2 <= q <= 4:
             E(f'FAQ 개수가 2~4개 범위를 벗어남 ({q}개)')
+        for i, qq, why in faq_overlap(d):
+            W(f"FAQ {i}번 '{qq[:30]}'이 본문과 겹칠 수 있음({why}). 본문에 없는 예외·후속 행동으로 바꾸거나 의도라면 보고에 이유를 적는다(NAVER_OVERRIDES §4-16)")
 
     # 참고 자료
     urls = ref_urls(d)

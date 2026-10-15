@@ -34,12 +34,14 @@
 
 ## 3. 작성
 - `docs/POST_TEMPLATE_naver.txt` 뼈대에 `NAVER_OVERRIDES.md` 규칙을 적용한다. 도입·FAQ 개수·면책 문장은 `find_articles.py --recent 5` 결과와 겹치지 않게
+- **FAQ는 본문을 다 쓴 뒤에 설계한다**: 본문 H3 목록 → FAQ 후보 5~6개(유형·금지 기준은 `NAVER_OVERRIDES.md` §4-16) → 후보마다 본문에서 핵심어를 검색해 겹치는 것 제외 → 2~4개. 본문에 답이 있는 진료과·검사·시기·기간 질문은 쓰지 않는다
 
 ## 4. 검수 (필수)
 ```
 python scripts/lint_post.py posts/파일명_naver.txt --check-variety [--time-sensitive] [--no-refs]
 ```
 - ERROR는 모두 고친다. WARN은 하나씩 읽고 타당한 이유가 있으면 두되, 보고에 적는다
+- FAQ 겹침 WARN('FAQ n번 … 본문과 겹칠 수 있음')은 질문을 본문에 없는 예외·후속 행동으로 바꾸는 것이 기본이다. 남기려면 어디가 새로운지 보고에 한 줄 적는다
 - INFO "내부 참조 확인 필요"는 `find_articles.py`로 그 글이 실제로 있는지 확인한다
 - 미분류 도메인이 나오면 등급을 정해 `scripts/source_domains.json`에 등록한다
 - 검수 도구가 못 보는 것(직접 확인): 참고 링크를 실제로 열었는가, 약한 출처를 단독 근거로 쓰지 않았는가, 경험·후기를 지어내지 않았는가, 가입·해지·복용 중단을 권유하지 않았는가
