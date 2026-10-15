@@ -111,7 +111,7 @@
 | 63 | 팔뚝살 운동해도 안 빠지는 이유, 사실 지방이 아니었어요 | `arm_fat_exercise_naver.txt` |  | 없음 | N | published |
 | 64 | 위고비 끊으면 한 달에 얼마나 다시 찔까, 평균 400g이지만 5kg 느는 사람도 있습니다 | `wegovy_stop_rebound_naver.txt` |  | 3 | Y | published |
 | 91 | 마운자로 가격, 출시 공급가는 2.5mg 약 28만 원부터이고 병원 판매가는 의료기관이 정합니다 | `mounjaro_price_naver.txt` |  | 7 | Y | published |
-| 101 | 한미약품 에페 가격, 첫 4주 공급가 12만 9,800원이고 환자 부담은 병원마다 다릅니다 | `hanmi_efae_price_naver.txt` | 다이어트·체중 시리즈 | 4 | Y | written |
+| 101 | 한미약품 에페 가격, 첫 4주 공급가 12만 9,800원이고 환자 부담은 병원마다 다릅니다 | `hanmi_efae_price_naver.txt` | 다이어트·체중 시리즈 | 4 | Y | published |
 
 ## 탈모 (7편)
 
