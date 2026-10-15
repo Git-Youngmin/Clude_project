@@ -1,6 +1,6 @@
 # 글 목록 (자동 생성: python scripts/build_index.py)
 
-- 전체 파일 101개, 대체된 파일 제외 99편
+- 전체 파일 102개, 대체된 파일 제외 100편
 - status 값: written=작성완료(발행여부 미확인) / published=발행됨 / needs-fix=수정필요 / superseded=다른 글로 대체됨
 - 글을 쓰기 전에 반드시 이 목록에서 중복·유사 주제와 내부 링크 대상(실제 존재하는 글)을 확인한다
 
@@ -101,6 +101,19 @@
 | 80 | 비문증 영양제, 루테인을 먹으면 날파리증이 줄어들까 근거부터 확인하세요 | `floaters_supplement_naver.txt` | 영양제 시리즈 | 4 | Y | published |
 | 83 | 여성 갱년기 영양제는 호르몬제가 아닙니다, 인정된 원료와 기능성 범위 정리 | `menopause_supplement_naver.txt` | 영양제 시리즈 | 5 | Y | published |
 
+## 탈모 (8편)
+
+| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
+|---|---|---|---|---|---|---|
+| 9 | 탈모약 실비보험 청구, 되는 경우 vs 안 되는 경우 | `hairloss_med_insurance_claim_naver.txt` | 탈모 시리즈 | 없음 | N | published |
+| 23 | 탈모 건강보험 적용, 결국 무산된 이유 | `hairloss_insurance_policy_naver.txt` | 탈모 시리즈 | 2 | Y | published |
+| 38 | 탈모약 오리지널 vs 제네릭, 가격 차이가 이 정도입니다 | `hairloss_med_price_naver.txt` | 탈모 시리즈 | 없음 | N | published |
+| 47 | 탈모 산정특례, 사실은 다른 제도였습니다 | `hairloss_special_program_naver.txt` | 탈모 시리즈 | 없음 | N | published |
+| 52 | 탈모약 해외직구, 싸다고 좋아할 일이 아닙니다 | `hairloss_import_risk_naver.txt` | 탈모 시리즈 | 2 | N | published |
+| 66 | 탈모약 먹은 지 한 달인데 머리가 더 빠져요, 언제까지 지켜봐야 할까 | `hairloss_shedding_naver.txt` | 탈모 시리즈 | 4 | Y | published |
+| 98 | 여성 미녹시딜, 같은 5%라도 액제는 쓰면 안 되고 폼은 여성 용법이 따로 있습니다 | `women_minoxidil_naver.txt` | 탈모 시리즈 | 5 | Y | published |
+| 102 | 정수리 탈모 원인, 이마선이 뒤로 밀리는지에 따라 남성형·여성형으로 먼저 나뉩니다 | `crown_hair_loss_naver.txt` | 탈모 시리즈 | 5 | Y | written |
+
 ## 다이어트·체중 (7편)
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
@@ -112,18 +125,6 @@
 | 64 | 위고비 끊으면 한 달에 얼마나 다시 찔까, 평균 400g이지만 5kg 느는 사람도 있습니다 | `wegovy_stop_rebound_naver.txt` |  | 3 | Y | published |
 | 91 | 마운자로 가격, 출시 공급가는 2.5mg 약 28만 원부터이고 병원 판매가는 의료기관이 정합니다 | `mounjaro_price_naver.txt` |  | 7 | Y | published |
 | 101 | 한미약품 에페 가격, 첫 4주 공급가 12만 9,800원이고 환자 부담은 병원마다 다릅니다 | `hanmi_efae_price_naver.txt` | 다이어트·체중 시리즈 | 4 | Y | published |
-
-## 탈모 (7편)
-
-| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
-|---|---|---|---|---|---|---|
-| 9 | 탈모약 실비보험 청구, 되는 경우 vs 안 되는 경우 | `hairloss_med_insurance_claim_naver.txt` | 탈모 시리즈 | 없음 | N | published |
-| 23 | 탈모 건강보험 적용, 결국 무산된 이유 | `hairloss_insurance_policy_naver.txt` | 탈모 시리즈 | 2 | Y | published |
-| 38 | 탈모약 오리지널 vs 제네릭, 가격 차이가 이 정도입니다 | `hairloss_med_price_naver.txt` | 탈모 시리즈 | 없음 | N | published |
-| 47 | 탈모 산정특례, 사실은 다른 제도였습니다 | `hairloss_special_program_naver.txt` | 탈모 시리즈 | 없음 | N | published |
-| 52 | 탈모약 해외직구, 싸다고 좋아할 일이 아닙니다 | `hairloss_import_risk_naver.txt` | 탈모 시리즈 | 2 | N | published |
-| 66 | 탈모약 먹은 지 한 달인데 머리가 더 빠져요, 언제까지 지켜봐야 할까 | `hairloss_shedding_naver.txt` | 탈모 시리즈 | 4 | Y | published |
-| 98 | 여성 미녹시딜, 같은 5%라도 액제는 쓰면 안 되고 폼은 여성 용법이 따로 있습니다 | `women_minoxidil_naver.txt` | 탈모 시리즈 | 5 | Y | published |
 
 ## 치과 (6편)
 
