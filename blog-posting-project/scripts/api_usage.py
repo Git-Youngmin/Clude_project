@@ -39,11 +39,6 @@ def bump(provider, service, n=1, note=''):
         w.writerows(rs)
 
 
-def used(provider, service, day=None):
-    d = day or today()
-    return sum(int(r['calls']) for r in rows() if r['date'] == d and r['provider'] == provider and r['service'] == service)
-
-
 if __name__ == '__main__':
     since = (datetime.datetime.now(KST) - datetime.timedelta(days=6)).strftime('%Y-%m-%d')
     print(f'API 일별 호출 합계(최근 7일, {USAGE.relative_to(ROOT)})')

@@ -10,7 +10,7 @@
   python scripts/score_v2.py --fit              발행한 글(calibration.csv)에 점수를 적용해 조회수와 순위상관 확인(기존 지표와 비교)
 입력: index/keyword_research.csv(키워드별 최신 행), index/score_params.json, index/score_overrides.json
 """
-import argparse, csv, datetime, json, pathlib, math
+import argparse, csv, datetime, json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 

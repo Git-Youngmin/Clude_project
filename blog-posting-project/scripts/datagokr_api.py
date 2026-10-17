@@ -31,18 +31,6 @@ def _today():
     return datetime.datetime.now(KST).strftime('%Y-%m-%d')
 
 
-def _rows():
-    if not LOG.exists():
-        return []
-    out = []
-    for line in LOG.read_text(encoding='utf-8').splitlines():
-        try:
-            out.append(json.loads(line))
-        except ValueError:
-            pass
-    return out
-
-
 def _usage_rows():
     import csv
     if not USAGE.exists():
