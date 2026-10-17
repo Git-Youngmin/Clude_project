@@ -21,7 +21,7 @@
 ## R2. "○○로 가자 / ○○ 써줘"
 1. 필요한 자료를 먼저 판단한다. 비급여 비용이면 R3(심평원 자료)를, 제도·검진이면 공식 사이트 조사를 한다(WORKFLOW 1~2단계, SOURCE_POLICY)
 2. **쓰기 전에** `index/calibration.csv`에 키워드 지표 행을 추가한다(발행 전 점수 기록이 보정의 핵심)
-3. `posts/<영문>_naver.txt`로 작성한다(POST_TEMPLATE, NAVER_OVERRIDES). FAQ는 본문을 다 쓴 뒤 NAVER_OVERRIDES §4-16 방식으로 설계한다. **마크다운 표 금지**: 줄글 목록(`- 항목: 값 / 값`)으로 쓴다
+3. 작성 전에 사용자가 직접 줄 수 있는 값·경험이 있을 법한 주제면 0~2개 짧게 묻는다(`NAVER_OVERRIDES.md` §4-19, 선택 질문, 안 주면 그대로 진행). `posts/<영문>_naver.txt`로 작성한다(POST_TEMPLATE, NAVER_OVERRIDES: 첫 문단 독자 상황 §4-17, 비교형 상황별 확인 소제목 §4-18). FAQ는 본문을 다 쓴 뒤 NAVER_OVERRIDES §4-16 방식으로 설계한다. **마크다운 표 금지**: 줄글 목록(`- 항목: 값 / 값`)으로 쓴다
 4. `▶ 함께 읽어보면 좋은 글`은 Q&A 바로 아래, 면책 문구 앞에 **2편**만 넣는다. URL은 `index/published.csv`에서 가져오고 미발행 글은 걸지 않는다
 5. 검수: `python scripts/lint_post.py posts/<파일> --check-variety`가 통과할 때까지 고친다
 6. 인덱스: `index/category_map.csv` 행 추가 → BACKLOG '작성함'에 추가 → `python scripts/build_index.py` → 커밋·푸시
