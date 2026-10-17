@@ -1,10 +1,10 @@
 # 글 목록 (자동 생성: python scripts/build_index.py)
 
-- 전체 파일 102개, 대체된 파일 제외 100편
+- 전체 파일 98개, 대체된 파일 제외 98편
 - status 값: written=작성완료(발행여부 미확인) / published=발행됨 / needs-fix=수정필요 / superseded=다른 글로 대체됨
 - 글을 쓰기 전에 반드시 이 목록에서 중복·유사 주제와 내부 링크 대상(실제 존재하는 글)을 확인한다
 
-## 질환·증상·생활건강 (23편)
+## 질환·증상·생활건강 (22편)
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,6 @@
 | 12 | 감기인 줄 알았는데 알레르기 비염이었다? 구별법 정리 | `alleroy_cold_naver.txt` |  | 없음 | N | published |
 | 13 | 가을철 벌초·성묘 다녀왔다면 꼭 확인하세요 (3대 열성감염병) | `autumn_fever_disease_naver.txt` |  | 없음 | N | published |
 | 15 | 대상포진, 환절기에 유독 조심해야 하는 이유 | `shingles_naver.txt` |  | 없음 | N | published |
-| 17 | 비데가 오히려 질염·방광염 유발한다? 물줄기 방향의 함정 | `bidet_health_naver.txt` |  | 없음 | N | written |
 | 18 | 수건 몇 번까지 써도 될까? 전문가는 "2번"이라고 했습니다 | `towel_hygiene_naver.txt` |  | 없음 | N | published |
 | 22 | 스마트폰 보면 노안 빨리 온다? 안과학회 답은 달랐다 | `presbyopia_smartphone_naver.txt` |  | 없음 | N | published |
 | 24 | 가을 등산, 무릎 지키려면 내려올 때가 중요합니다 | `autumn_hiking_knee_naver.txt` |  | 없음 | N | published |
@@ -126,14 +125,13 @@
 | 91 | 마운자로 가격, 출시 공급가는 2.5mg 약 28만 원부터이고 병원 판매가는 의료기관이 정합니다 | `mounjaro_price_naver.txt` |  | 7 | Y | published |
 | 101 | 한미약품 에페 가격, 첫 4주 공급가 12만 9,800원이고 환자 부담은 병원마다 다릅니다 | `hanmi_efae_price_naver.txt` | 다이어트·체중 시리즈 | 4 | Y | published |
 
-## 치과 (6편)
+## 치과 (5편)
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
 |---|---|---|---|---|---|---|
 | 5 | 임플란트 가격 비교, 병원마다 다른 이유와 확인할 것 | `implant_price_comparison_naver.txt` | 치과 비용 시리즈 | 없음 | Y | published |
 | 46 | 치과 레진 비용, 앞니냐 어금니냐에 따라 갈립니다 | `dental_resin_cost_naver.txt` | 치과 비용 시리즈 | 없음 | N | published |
 | 59 | 치과 크라운 비용, 같은 지르코니아인데 50만원부터 100만원까지 차이 나는 이유 | `dental_crown_cost_naver.txt` | 치과 비용 시리즈 | 3 | Y | published |
-| 82 | 치아교정 비용, 소비자원 피해구제 사례에서는 70만 원부터 1,400만 원까지 갈렸습니다 | `orthodontic_cost_naver.txt` | 치과 비용 시리즈 | 8 | Y | written |
 | 88 | 충치치료 비용, 레진 충전은 약 10만 원대, 인레이는 30만~47만 원대로 신고돼 있습니다 | `cavity_treatment_cost_naver.txt` | 치과 비용 시리즈 | 2 | Y | published |
 | 100 | 사랑니 발치 비용 얼마, 심평원 2025년 통계로 본 매복 정도별 평균 행위료 | `wisdom_tooth_extraction_cost_naver.txt` | 치과 비용 시리즈 | 4 | Y | published |
 
@@ -159,7 +157,3 @@
 | 67 | 러닝 후 무릎 안쪽·바깥쪽·앞쪽 통증, 위치마다 원인이 다릅니다 | `running_knee_pain_naver.txt` | 러닝 시리즈 | 2 | Y | published |
 | 70 | 러닝 후 발바닥이 아프다면 러닝화부터 확인하세요, 족저근막염에 맞는 신발 조건 4가지 | `running_shoe_plantar_naver.txt` | 러닝 시리즈 | 3 | Y | published |
 
-## 대체된 파일(참고용)
-
-- `slow_aging_naver.txt` → 대체: `slow_aging_hot_version_naver.txt`
-- `nutrient_combo.txt` → 대체: `supplement_bad_combinations_naver.txt`

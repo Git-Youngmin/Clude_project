@@ -48,5 +48,5 @@
 ## 5. 주의
 - **`score_v2.py`는 `calibration_retro2.csv`(열 이름이 한글)와 `category_map.csv`, `adpost_content.csv`, `published.csv`를 읽는다.** 열 이름이나 파일 위치를 바꾸면 점수가 조용히 틀어질 수 있으니, 바꾼 뒤 `python scripts/score_v2.py 치아미백비용`으로 출력 확인
 - `api_usage.csv`·`keyword_*.csv`는 호출할 때마다 바뀌므로 바뀐 턴에 커밋한다
-- 같은 글을 가리키는 열은 대부분 `file`(영문 파일명)이다. 파일명을 바꿀 때는 `articles.csv`·`category_map.csv`·`published.csv`·`adpost_content.csv`·`views_monthly.csv`·`inflow.csv`·`publish_time_test.csv`·`calibration_retro2.csv`를 함께 고친다
+- 같은 글을 가리키는 열은 대부분 `file`(영문 파일명)이다. 파일명을 바꿀 때는 `articles.csv`·`category_map.csv`·`published.csv`·`adpost_content.csv`·`views_monthly.csv`·`inflow.csv`·`archive/publish_time_test.csv`·`calibration_retro2.csv`를 함께 고친다
 - 분석 결과의 해석은 `docs/ANALYSIS_LOG.md`, 종합은 `docs/STATUS_REPORT_2026-10-10.md`

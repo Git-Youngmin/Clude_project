@@ -282,6 +282,15 @@
 - Good/Bad 이미지 5장을 모두 `reference/` 파일에 요약했다. 반영할 것 5가지와 이미 반영된 것 목록은 채팅 보고에 있다
 - **결정(사용자, 10/17)**: 제안 2·3 반영, 4는 '가능한 글이면 사용자에게 질문하고 사용자가 값을 주는 방식'으로 반영(`NAVER_OVERRIDES.md` §4-17·18·19, `WORKFLOW.md`, `ROUTINES.md` R2, `POST_TEMPLATE_naver.txt`). 보고 셀프 체크 한 줄과 이미지 권고 한 줄은 미결
 
+## 2026-10-17 구조 정리(사용자 승인: A1~A5, B1~B3, C3 확인, C4 폐기, C5 보관)
+- A1 `docs/TOPIC_SCORING.md` 신설: `NAVER_OVERRIDES.md` 옛 §6-1·6-2(주제 선정 원칙·축 배분)와 `WORKFLOW.md`의 후보 표 표기 규칙·지표 보정 루프·점수 v2 로드맵·주간 루틴을 내용 그대로 옮겼다. 글쓰기 관련 줄(제목 맨 앞 키워드, 표현 고르기, 본문에 검색량 금지)은 `NAVER_OVERRIDES.md` 새 §6-1에 남겼다. **글 1편마다 읽는 규칙 문서(NAVER_OVERRIDES+WORKFLOW+SOURCE_POLICY) 약 22,600자 → 13,700자(-40%)**. 심평원 API 메모는 `ROUTINES.md` R3 7번으로 옮겼다. 참조(CLAUDE.md, ROUTINES R1, BACKLOG, DATA_DICTIONARY, keyword_research 주석)를 갱신했다
+- A2 `NEXT_STEPS.md`를 현재 상태로 다시 썼다(이전본은 `docs/archive/NEXT_STEPS_2026-10-10_to_10-17.md`). A3 `DECISIONS_NEEDED.md`를 미결 5개·확정 7개로 나눴다. A4 `STATUS_REPORT_2026-10-10.md` → `docs/archive/`. A5 `course_summary.md` → `reference/`
+- B1 `reference/hira_npay_openapi_guide_2019.docx`(약 850KB) 삭제, 같은 내용의 txt 유지. B2 쓰이지 않는 코드 제거: `score_v2.py`의 `math` import, `keyword_research.py`의 `file_key` import, `api_usage.py`의 `used()`, `datagokr_api.py`의 `_rows()`. B3 `calibration_retro.csv`(2차로 대체)·`publish_time_test.csv`(실험 보류) → `index/archive/`
+- **C3 확인(`index_check.py --recent 3`, 블로그 검색 API 3회)**: 에페(213개 중 2번째)·사랑니(2개 중 1번째)·손가락 마디(216개 중 1번째) 모두 **API 검색 대상에 들어 있음(색인)**. API 결과 위치는 실제 검색 화면 순위와 다르고 색인이 노출을 보장하지 않으므로, 10/16 사용자 우려(검색 누락)는 유입분석 화면으로 따로 확인한다. 도구는 호출이 적고(글당 1~10회) 이 질문에 바로 쓸 수 있어 유지한다
+- C4 미발행 글 2편(`bidet_health_naver.txt`, `orthodontic_cost_naver.txt`) 삭제(사용자 결정 '버려'). C5 대체된 글 2편(`slow_aging_naver.txt`, `nutrient_combo.txt`) → `posts/archive/`. `category_map.csv`에서 4행 삭제(줄 끝 형식 보존), `build_index.py`로 목록 갱신(98편 = 발행 97 + 정수리 탈모)
+- **데이터 정정**: `adpost_content.csv` 10/08 노출 5위 '노안수술 비용'이 `orthodontic_cost_naver.txt`로 잘못 연결돼 있어 `presbyopia_surgery_cost_naver.txt`(10/07 발행)로 고쳤다. 노출 행이라 클릭 항 K 계산에는 영향이 없다
+- 점검: 98편 전체 검수 실행에서 오류로 멈춘 파일 없음(ERROR 45·WARN 223·INFO 41은 기존 글의 기준선 수준), `find_articles`·`related_links`·`copy_ready`·`score_v2`·`calibrate`·`keyword_research --help`·`api_usage` 정상. 구조 정리 전 복구 지점: `bb8a5ee`
+
 ## 2026-10-16 스레드(Threads) 확장 검토 자료 저장(사용자 제공 영상 스크립트)
 - 사용자가 준 유튜브 영상 스크립트(스레드 → 블로그 외부 유입 사례)를 `reference/threads_expansion_video_notes_2026-10-16.md`로 정리했다. 출처 등급 C(강의·전자책 홍보 영상)라 수치는 미검증이고, 원본 스크립트·쿠폰·수강생 닉네임은 저장하지 않았다
 - 방법 중 채택 후보(프로필 링크, 링크 없는 글과 섞기, 블로그 요약 + 연결, 벤치마킹)와 채택하지 않는 것(다중 계정, 정지 후 재생성, 가입 제한 우회, 허구 페르소나·AI 얼굴 사진)을 구분했다
