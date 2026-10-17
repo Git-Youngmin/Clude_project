@@ -19,7 +19,7 @@
 | `keyword_research.csv` | 키워드 종합 분석(검색량·입찰가·포화도·월발행·추세·성수기·의도·시즌·기회점수·뉴스 7일) 날짜별 기록 | `keyword_research.py` | score_v2(최신 행) |
 | `serp_observations.csv` | 사용자가 준 실제 검색 순위 관찰 | 수동 | index_check, keyword_research |
 | `index_check.csv` | API 색인 여부 참고 기록 | `index_check.py` | index_check |
-| `score_params.json`, `score_overrides.json` | 점수 가중치·후보별 보정·분류(click_group) | 수동(규칙 변경은 WORKFLOW 기록) | score_v2 |
+| `score_params.json`, `score_overrides.json` | 점수 가중치·후보별 보정·분류(click_group) | 수동(규칙 변경은 TOPIC_SCORING 기록) | score_v2 |
 
 ## 3. 측정 데이터 (사용자가 주는 화면을 옮겨 적음)
 | 파일 | 내용 | 열 의미 | 읽는 스크립트 |

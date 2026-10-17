@@ -48,7 +48,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'index' / 'keyword_research.csv'
 RANK = ROOT / 'index' / 'serp_observations.csv'
 BLOG_ID = 'hym980610'
-# 내 블로그 수준(저·중·고) 추정. 근거는 NAVER_OVERRIDES.md §6-1 '내 블로그 수준'. 성과가 쌓이면 갱신한다
+# 내 블로그 수준(저·중·고) 추정. 근거는 docs/TOPIC_SCORING.md §1-1 '내 블로그 수준'. 성과가 쌓이면 갱신한다
 MY_LEVEL = '중'
 LEVELS = ['저', '중', '고']
 COLS = ['date', 'keyword', 'total', 'bid', 'value', 'docs', 'saturation', 'recent7', 'my_rank', 'my_url',
@@ -122,7 +122,7 @@ def grade(sat):
 def band(total, sat=None):
     """필요한 블로그 수준을 검색량 구간으로 정한다(마피아넷 가이드의 구간: 저 ~1,000 · 중 ~5,000 · 고 그 이상).
     포화도는 쓰지 않는다: API 문서수가 부분 일치 글까지 세서 여러 단어 키워드에서 크게 부풀고,
-    실제로 포화도 150인 키워드에서 2위를 했다(2026-10-04 보정, NAVER_OVERRIDES.md §6-1)."""
+    실제로 포화도 150인 키워드에서 2위를 했다(2026-10-04 보정, docs/TOPIC_SCORING.md §1-1)."""
     if total < 100:
         return '수요↓'
     return '저' if total <= 1000 else '중' if total <= 5000 else '고'
