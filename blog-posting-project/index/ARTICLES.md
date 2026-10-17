@@ -1,6 +1,6 @@
 # 글 목록 (자동 생성: python scripts/build_index.py)
 
-- 전체 파일 98개, 대체된 파일 제외 98편
+- 전체 파일 99개, 대체된 파일 제외 99편
 - status 값: written=작성완료(발행여부 미확인) / published=발행됨 / needs-fix=수정필요 / superseded=다른 글로 대체됨
 - 글을 쓰기 전에 반드시 이 목록에서 중복·유사 주제와 내부 링크 대상(실제 존재하는 글)을 확인한다
 
@@ -135,6 +135,14 @@
 | 88 | 충치치료 비용, 레진 충전은 약 10만 원대, 인레이는 30만~47만 원대로 신고돼 있습니다 | `cavity_treatment_cost_naver.txt` | 치과 비용 시리즈 | 2 | Y | published |
 | 100 | 사랑니 발치 비용 얼마, 심평원 2025년 통계로 본 매복 정도별 평균 행위료 | `wisdom_tooth_extraction_cost_naver.txt` | 치과 비용 시리즈 | 4 | Y | published |
 
+## 계산기 소개글 (3편)
+
+| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
+|---|---|---|---|---|---|---|
+| 27 | 양도세 얼마 나올지 5분 만에 확인하는 법 | `capital_gains_tax_calculator_intro_naver.txt` |  | 없음 | N | published |
+| 44 | 대출 이자, 상환방식마다 이렇게 차이 납니다 | `loan_calculator_intro_naver.txt` |  | 없음 | N | published |
+| 103 | 세금 계산기 7개 직접 만들었습니다, 퇴직금·취득세·양도세·중개수수료 한곳에서 확인하세요 | `k_taxcal_calculators_intro_naver.txt` |  | 5 | Y | written |
+
 ## 실손·보험 (3편)
 
 | seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
@@ -142,13 +150,6 @@
 | 71 | 도수치료 실비 청구, 2026년 7월부터 얼마나 돌려받을까 | `manual_therapy_insurance_naver.txt` | 실손 시리즈 | 5 | Y | published |
 | 73 | 실손보험 갱신 보험료 오를 때 해지하기 전에 확인할 것, 해지하면 되돌릴 수 없습니다 | `silson_renewal_cancel_naver.txt` | 실손 시리즈 | 6 | Y | published |
 | 74 | 실손24 청구 방법, 10월 7일부터 네이버·토스에서 바로 됩니다 | `silson24_claim_naver.txt` | 실손 시리즈 | 4 | Y | published |
-
-## 계산기 소개글 (2편)
-
-| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
-|---|---|---|---|---|---|---|
-| 27 | 양도세 얼마 나올지 5분 만에 확인하는 법 | `capital_gains_tax_calculator_intro_naver.txt` |  | 없음 | N | published |
-| 44 | 대출 이자, 상환방식마다 이렇게 차이 납니다 | `loan_calculator_intro_naver.txt` |  | 없음 | N | published |
 
 ## 러닝 (2편)
 
