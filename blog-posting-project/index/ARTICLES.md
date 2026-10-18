@@ -111,7 +111,7 @@
 | 52 | 탈모약 해외직구, 싸다고 좋아할 일이 아닙니다 | `hairloss_import_risk_naver.txt` | 탈모 시리즈 | 2 | N | published |
 | 66 | 탈모약 먹은 지 한 달인데 머리가 더 빠져요, 언제까지 지켜봐야 할까 | `hairloss_shedding_naver.txt` | 탈모 시리즈 | 4 | Y | published |
 | 98 | 여성 미녹시딜, 같은 5%라도 액제는 쓰면 안 되고 폼은 여성 용법이 따로 있습니다 | `women_minoxidil_naver.txt` | 탈모 시리즈 | 5 | Y | published |
-| 102 | 정수리 탈모 원인, 이마선이 뒤로 밀리는지에 따라 남성형·여성형으로 먼저 나뉩니다 | `crown_hair_loss_naver.txt` | 탈모 시리즈 | 5 | Y | written |
+| 102 | 정수리 탈모 원인, 이마선이 뒤로 밀리는지에 따라 남성형·여성형으로 먼저 나뉩니다 | `crown_hair_loss_naver.txt` | 탈모 시리즈 | 5 | Y | published |
 
 ## 다이어트·체중 (7편)
 
