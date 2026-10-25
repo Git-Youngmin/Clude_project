@@ -30,7 +30,7 @@
 | 90 | 라식 비용, 심평원 공개 금액 기준 전국 평균은 약 257만 원이고 라섹은 약 175만 원입니다 | `lasik_cost_naver.txt` | 시력교정 시리즈 | 4 | Y | published |
 | 92 | 독감 예방접종 비용, 무료 대상 밖 성인은 병원 평균 3만 원대이고 지역별로 30% 차이 납니다 | `flu_vaccine_cost_naver.txt` |  | 3 | Y | published |
 | 93 | 독감 증상, 감기와 다른 점과 타미플루 48시간 기준을 정리했습니다 | `flu_symptom_naver.txt` |  | 5 | Y | published |
-| 104 | 이석증 증상, 눕거나 돌아누울 때 1분 안에 멈추는 어지럼이면 의심하고 뇌졸중 신호와 구분하세요 | `vertigo_bppv_otolith_naver.txt` |  | 3 | Y | written |
+| 104 | 이석증 증상, 눕거나 돌아누울 때 1분 안에 멈추는 어지럼이면 의심하고 뇌졸중 신호와 구분하세요 | `vertigo_bppv_otolith_naver.txt` |  | 3 | Y | published |
 
 ## 통증 (20편)
 
@@ -142,7 +142,7 @@
 |---|---|---|---|---|---|---|
 | 27 | 양도세 얼마 나올지 5분 만에 확인하는 법 | `capital_gains_tax_calculator_intro_naver.txt` |  | 없음 | N | published |
 | 44 | 대출 이자, 상환방식마다 이렇게 차이 납니다 | `loan_calculator_intro_naver.txt` |  | 없음 | N | published |
-| 103 | 세금 계산기 7개 직접 만들었습니다, 퇴직금·취득세·양도세·중개수수료 한곳에서 확인하세요 | `k_taxcal_calculators_intro_naver.txt` |  | 5 | Y | written |
+| 103 | 세금 계산기 7개 직접 만들었습니다, 퇴직금·취득세·양도세·중개수수료 한곳에서 확인하세요 | `k_taxcal_calculators_intro_naver.txt` |  | 5 | Y | published |
 
 ## 실손·보험 (3편)
 
