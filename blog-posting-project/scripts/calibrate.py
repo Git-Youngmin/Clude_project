@@ -12,7 +12,7 @@
 import argparse, csv, datetime, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-METRICS = ['opportunity', 'golden', 'total', 'bid', 'monthly_posts']
+METRICS = ['golden', 'total', 'bid', 'monthly_posts']
 
 
 def read(p):
@@ -64,9 +64,9 @@ def main():
             continue                          # 아직 발행 전인 글은 제외
         rows.append((c, int(hit[0]['views']), days))
     print(f'스냅샷 {date} {tm} · 매칭 {len(rows)}편 (조회수는 순위 화면에 보인 글만)')
-    print(f"{'글':<12}{'조회수':>6}{'경과일':>6}{'검색량':>8}{'입찰가':>8}{'월발행':>7}{'기회':>7}{'황금':>6}  의도")
+    print(f"{'글':<12}{'조회수':>6}{'경과일':>6}{'검색량':>8}{'입찰가':>8}{'월발행':>7}{'황금':>6}  의도")
     for c, v, d in sorted(rows, key=lambda x: -x[1]):
-        print(f"{c['views_key'][:11]:<12}{v:>6}{d:>6}{c['total']:>8}{c['bid']:>8}{c['monthly_posts']:>7}{c['opportunity']:>7}{c['golden']:>6}  {c['intent']}")
+        print(f"{c['views_key'][:11]:<12}{v:>6}{d:>6}{c['total']:>8}{c['bid']:>8}{c['monthly_posts']:>7}{c['golden']:>6}  {c['intent']}")
     if len(rows) >= 5:
         views = [v for _, v, _ in rows]
         print('\n순위상관(조회수와): ' + ' · '.join(f"{m} {spearman([float(c[m]) for c, _, _ in rows], views)}" for m in METRICS))

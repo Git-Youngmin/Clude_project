@@ -185,12 +185,12 @@ def main():
     if CLASS:
         ms = ' / '.join(f"{g} {CLASS['m'][g]:.2f}배(n={CLASS['cnt'][g]})" for g in sorted(CLASS['m'], key=lambda x: -CLASS['m'][x]))
         print(f"  분류 계수 C: 반영 지수 {CLASS['w']} (9월 발행 글 {CLASS['n']}편의 일평균 조회수, 수축 후 배수): {ms}. 그 외 분류 1.00배. 수요 지수 {P['exp_demand']}(보정 전 {P.get('exp_demand_prev')})")
-    print(f"{'키워드':<14}{'신':>5} {'구':>7} {'수요':>5}{'단가':>5}{'검색':>5}{'유형':>5}{'시즌':>5}{'추세':>5}{'시리즈':>6}{'난이도':>6}{'겹침':>5}{'클릭':>6}{'분류':>6}{'보정전':>6}  입찰가/검색량/월발행")
+    print(f"{'키워드':<14}{'신':>5} {'수요':>5}{'단가':>5}{'검색':>5}{'유형':>5}{'시즌':>5}{'추세':>5}{'시리즈':>6}{'난이도':>6}{'겹침':>5}{'클릭':>6}{'분류':>6}{'보정전':>6}  입찰가/검색량/월발행")
     if CLICK:
         ms = ' / '.join(f"{g} {CLICK['m'][g]:.2f}배" for g in sorted(CLICK['m'], key=lambda x: -CLICK['m'][x]) if CLICK['clicks'].get(g))
         print(f"  클릭 항 K: 반영 비중 w={CLICK['w']:.3f} (클릭 {CLICK['n']}건 관측, {CLICK['start']}~{CLICK['end']}). 분류별 클릭률 배수(수축 후): {ms}. 그 외 분류 1.00배")
     for k, r, c in sorted(res, key=lambda x: -x[2]['score']):
-        print(f"{k:<14}{100*c['score']/top:>5.0f} {num(r['opportunity']):>7.1f} {c['D']:>5.2f}{c['P']:>5.2f}{c['V']:>5.2f}{c['T']:>5.1f}{c['Se']:>5.2f}{c['Tr']:>5.2f}{c['S']:>6.2f}{c['E']:>6.2f}{c['O']:>5.2f}{c['K']:>6.3f}{c['C']:>6.2f}{100*c['old']/top_old:>6.0f}  {num(r['bid']):,.0f}/{num(r['total']):,.0f}/{num(r.get('naver_month')):,.0f}")
+        print(f"{k:<14}{100*c['score']/top:>5.0f} {c['D']:>5.2f}{c['P']:>5.2f}{c['V']:>5.2f}{c['T']:>5.1f}{c['Se']:>5.2f}{c['Tr']:>5.2f}{c['S']:>6.2f}{c['E']:>6.2f}{c['O']:>5.2f}{c['K']:>6.3f}{c['C']:>6.2f}{100*c['old']/top_old:>6.0f}  {num(r['bid']):,.0f}/{num(r['total']):,.0f}/{num(r.get('naver_month')):,.0f}")
 
 
 def fit(P, ov, a, now_month):
@@ -213,9 +213,8 @@ def fit(P, ov, a, now_month):
     if len(rows) < 5:
         print('표본이 5편 미만이라 계산하지 않음'); return
     views = [v for _, v, _, _ in rows]
-    print('순위상관(조회수와): v0 %s · 기회점수 %s · 입찰가 %s · 월발행 %s' % (
+    print('순위상관(조회수와): v0 %s · 입찰가 %s · 월발행 %s' % (
         spearman([s for *_, s in rows], views),
-        spearman([float(c['opportunity']) for c, *_ in rows], views),
         spearman([float(c['bid']) for c, *_ in rows], views),
         spearman([float(c['monthly_posts']) for c, *_ in rows], views)))
     print('주의: v0는 사전지식 가중치이고 이 표본은 20편 미만이라 방향만 본다. 경과일이 다른 글이 섞여 있다.')
@@ -246,7 +245,6 @@ def log_all(P, ov, now_month):
         def sp(f, y):
             return spearman([f(x) for x in rows], y)
         out.append(dict(date=date, time=tm, n=len(rows),
-                        opp_old=sp(lambda x: float(x[0]['opportunity']), v), opp_old_perday=sp(lambda x: float(x[0]['opportunity']), vd),
                         v0=sp(lambda x: x[3], v), v0_perday=sp(lambda x: x[3], vd),
                         bid=sp(lambda x: float(x[0]['bid']), v), monthly=sp(lambda x: float(x[0]['monthly_posts']), v),
                         total=sp(lambda x: float(x[0]['total']), v), golden=sp(lambda x: float(x[0]['golden']), v)))
@@ -254,10 +252,10 @@ def log_all(P, ov, now_month):
     path = ROOT / 'index/calibration_log.csv'
     with open(path, 'w', encoding='utf-8-sig', newline='') as f:
         w = _csv.DictWriter(f, fieldnames=list(out[0].keys())); w.writeheader(); w.writerows(out)
-    print('스냅샷별 순위상관(n>=5). opp_old=기존 기회점수, v0=새 점수, *_perday=경과일 보정(조회수/(경과일+1))')
-    print(f"{'스냅샷':<18}{'n':>3}{'opp_old':>8}{'opp/일':>7}{'v0':>6}{'v0/일':>7}{'입찰가':>7}{'월발행':>7}{'검색량':>7}")
+    print('스냅샷별 순위상관(n>=5). v0=기회점수(신), *_perday=경과일 보정(조회수/(경과일+1))')
+    print(f"{'스냅샷':<18}{'n':>3}{'v0':>6}{'v0/일':>7}{'입찰가':>7}{'월발행':>7}{'검색량':>7}")
     for o in out:
-        print(f"{o['date']+' '+o['time']:<18}{o['n']:>3}{o['opp_old']:>8}{o['opp_old_perday']:>7}{o['v0']:>6}{o['v0_perday']:>7}{o['bid']:>7}{o['monthly']:>7}{o['total']:>7}")
+        print(f"{o['date']+' '+o['time']:<18}{o['n']:>3}{o['v0']:>6}{o['v0_perday']:>7}{o['bid']:>7}{o['monthly']:>7}{o['total']:>7}")
     print('저장: index/calibration_log.csv (표본 20편 전에는 방향만 본다)')
 
 

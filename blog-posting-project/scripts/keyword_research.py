@@ -35,10 +35,9 @@
              발행 글 제목 그대로 검색해도 대부분 안 나옴).** CSV에만 남기고 화면에는 출력하지 않는다
   추세     : 최근 3개월 평균 ÷ 그 전 3개월 평균 - 1 (검색어 트렌드, 월 단위 13개월)
   성수기   : 최근 13개월 중 검색 비율이 가장 높았던 달
-  기회지수 : 가치지수 ÷ √포화도. 단가가 높고 경쟁이 덜한 키워드를 위로 올리는 보조 정렬값
-  정렬     : 내 수준으로 공략 가능한 것 먼저, 그 안에서 기회지수 순
+  정렬     : 내 수준으로 공략 가능한 것 먼저, 그 안에서 가치지수 순
 """
-import argparse, csv, datetime, math, pathlib, re, sys
+import argparse, csv, datetime, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import naver_api
 import keyword_volume as kv
@@ -51,7 +50,7 @@ BLOG_ID = 'hym980610'
 MY_LEVEL = '중'
 LEVELS = ['저', '중', '고']
 COLS = ['date', 'keyword', 'total', 'bid', 'value', 'docs', 'saturation', 'recent7', 'my_rank', 'my_url',
-        'trend_pct', 'peak_month', 'ages', 'opportunity',
+        'trend_pct', 'peak_month', 'ages',
         'grade', 'naver_month', 'golden', 'band', 'intent', 'season', 'news7', 'peak_vol', 'clicks']
 INTENTS = [('비용', ('비용', '가격', '금액', '수술비', '보험', '실비', '실손', '급여', '본인부담')),
            ('비교', ('추천', '비교', '차이', '순위', '종류', 'vs')),
@@ -247,11 +246,10 @@ def main():
         r = rows[k]
         docs, recent, rank, url, month = comp[k]
         sat = round(docs / r['total'], 2) if r['total'] else ''
-        opp = round(r['value'] / math.sqrt(sat), 1) if r['value'] and sat else 0
         pct, peak, season, ratio = tr.get(k, ('', '', '', ''))
         out.append({'date': c['today'], 'keyword': k, 'total': r['total'], 'bid': r['bid'], 'value': r['value'],
                     'docs': docs, 'saturation': sat, 'recent7': recent, 'my_rank': rank, 'my_url': url,
-                    'trend_pct': pct, 'peak_month': peak, 'ages': ages, 'opportunity': opp,
+                    'trend_pct': pct, 'peak_month': peak, 'ages': ages,
                     'grade': grade(sat), 'naver_month': month, 'golden': round(r['total'] / (month + 1), 1),
                     'band': band(r['total'], sat), 'intent': intent(k), 'season': season,
                     'news7': news[k], 'peak_vol': round(r['total'] * ratio) if ratio else '',
@@ -266,12 +264,12 @@ def main():
 
     reach = LEVELS.index(a.level)
     ok = lambda r: r['band'] in LEVELS and LEVELS.index(r['band']) <= reach
-    out.sort(key=lambda r: (not ok(r), -float(r['opportunity'] or 0)))
+    out.sort(key=lambda r: (not ok(r), -float(r['value'] or 0)))
     print(f"\n[{c['today']}] 키워드 종합 분석 {len(out)}개 (새로 분석 {len(todo)} · 오늘 분석분 재사용 {len(out) - len(todo)})"
           + (f" · 트렌드 연령 {ages}세 이상" if ages else ''))
     print(f"내 수준: {a.level} (✕ = 이 수준으로는 어려움, 추정 기준)")
     print(f"{'':2}{'키워드':<14}{'검색량':>8}{'입찰가':>8}{'가치':>7}{'포화도':>7}{'등급':>3}{'월발행':>7}{'황금':>7}"
-          f"{'공략':>4}{'의도':>4}{'추세':>6}{'성수기':>5}{'시즌':>5}{'성수기량':>7}{'광고클릭':>6}{'뉴스7일':>6}{'기회':>7}")
+          f"{'공략':>4}{'의도':>4}{'추세':>6}{'성수기':>5}{'시즌':>5}{'성수기량':>7}{'광고클릭':>6}{'뉴스7일':>6}")
     for r in out:
         pct = f"{int(r['trend_pct']):+d}%" if str(r['trend_pct']).lstrip('-').isdigit() else '-'
         bid = int(r['bid']) if str(r['bid']).isdigit() else 0
@@ -279,10 +277,9 @@ def main():
               f"{str(r['saturation']):>7}{r['grade']:>3}{str(r['naver_month']):>7}{str(r['golden']):>7}"
               f"{r['band']:>4}{r['intent']:>4}{pct:>6}{r['peak_month'] or '-':>5}{str(r['season'] or '-'):>5}"
               f"{str(r.get('peak_vol') or '-'):>8}{str(r.get('clicks') if r.get('clicks') not in (None, '') else '-'):>7}"
-              f"{str(r.get('news7') or 0):>6}"
-              f"{float(r['opportunity'] or 0):>7}")
+              f"{str(r.get('news7') or 0):>6}")
     print('\n해석: 등급 S·A와 황금점수↑ = 수요 대비 글이 적음 · 공략 = 필요한 블로그 수준 · 시즌 2 이상 = 시기 집중'
-          ' · 성수기량 = 성수기 예상 월 검색량 · 광고클릭↑ = 상업성 · 뉴스7일↑ = 지금 이슈 · 기회 = 가치÷√포화도(단가 반영)'
+          ' · 성수기량 = 성수기 예상 월 검색량 · 광고클릭↑ = 상업성 · 뉴스7일↑ = 지금 이슈'
           '\n저장: index/keyword_research.csv, 검색량은 index/keyword_volume.csv. 호출 현황: python scripts/naver_api.py --status')
 
 
