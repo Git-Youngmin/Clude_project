@@ -26,6 +26,7 @@
 |---|---|---|---|
 | `views_snapshots.csv` | 조회수 순위 화면 | date, time(`최종`=그날 마감), rank, 제목 앞부분, 조회수, 메모(일 총 조회수 등) | calibrate, score_v2 |
 | `views_cumulative.csv` | 글 목록 누적 조회수 스냅샷 | snapshot, 제목, 누적 조회수 | (수동 분석) |
+| `views_weekly.csv` | 순위 화면 '주간' 조회수(상위 40, 사용자 요청 2026-10-26: 일간 대신 주간으로 받음) | period, captured, rank, title_head, views, note | (수동 분석, 일평균은 ÷7로 계산) |
 | `views_monthly.csv` | 월간 순위(2026-09, 59편) | rank, 제목, file, 월 조회수, 일평균 | related_links(내부 링크 예외) |
 | `adpost_daily.csv` | 애드포스트 일별 노출·클릭·수익 | date, impressions, clicks, revenue | score_v2(클릭 항 K) |
 | `adpost_content.csv` | 수익 기여 콘텐츠(노출 기여도 막대 눈대중, 클릭 기여는 정확) | kind(노출/클릭), rank, file | score_v2(클릭 항 K) |
