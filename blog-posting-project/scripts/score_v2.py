@@ -181,11 +181,11 @@ def main():
         return
     top = max(c['score'] for _, _, c in res)
     top_old = max(c['old'] for _, _, c in res)
-    print(f"기회점수(신)(2026-10-10 보정판, 미검증, 상대값. 최고=100) · 기준월 {now_month}월")
+    print(f"기회점수(2026-10-10 보정판, 미검증, 상대값. 최고=100) · 기준월 {now_month}월")
     if CLASS:
         ms = ' / '.join(f"{g} {CLASS['m'][g]:.2f}배(n={CLASS['cnt'][g]})" for g in sorted(CLASS['m'], key=lambda x: -CLASS['m'][x]))
         print(f"  분류 계수 C: 반영 지수 {CLASS['w']} (9월 발행 글 {CLASS['n']}편의 일평균 조회수, 수축 후 배수): {ms}. 그 외 분류 1.00배. 수요 지수 {P['exp_demand']}(보정 전 {P.get('exp_demand_prev')})")
-    print(f"{'키워드':<14}{'신':>5} {'수요':>5}{'단가':>5}{'검색':>5}{'유형':>5}{'시즌':>5}{'추세':>5}{'시리즈':>6}{'난이도':>6}{'겹침':>5}{'클릭':>6}{'분류':>6}{'보정전':>6}  입찰가/검색량/월발행")
+    print(f"{'키워드':<14}{'점수':>4} {'수요':>5}{'단가':>5}{'검색':>5}{'유형':>5}{'시즌':>5}{'추세':>5}{'시리즈':>6}{'난이도':>6}{'겹침':>5}{'클릭':>6}{'분류':>6}{'보정전':>6}  입찰가/검색량/월발행")
     if CLICK:
         ms = ' / '.join(f"{g} {CLICK['m'][g]:.2f}배" for g in sorted(CLICK['m'], key=lambda x: -CLICK['m'][x]) if CLICK['clicks'].get(g))
         print(f"  클릭 항 K: 반영 비중 w={CLICK['w']:.3f} (클릭 {CLICK['n']}건 관측, {CLICK['start']}~{CLICK['end']}). 분류별 클릭률 배수(수축 후): {ms}. 그 외 분류 1.00배")
@@ -252,7 +252,7 @@ def log_all(P, ov, now_month):
     path = ROOT / 'index/calibration_log.csv'
     with open(path, 'w', encoding='utf-8-sig', newline='') as f:
         w = _csv.DictWriter(f, fieldnames=list(out[0].keys())); w.writeheader(); w.writerows(out)
-    print('스냅샷별 순위상관(n>=5). v0=기회점수(신), *_perday=경과일 보정(조회수/(경과일+1))')
+    print('스냅샷별 순위상관(n>=5). v0=기회점수, *_perday=경과일 보정(조회수/(경과일+1))')
     print(f"{'스냅샷':<18}{'n':>3}{'v0':>6}{'v0/일':>7}{'입찰가':>7}{'월발행':>7}{'검색량':>7}")
     for o in out:
         print(f"{o['date']+' '+o['time']:<18}{o['n']:>3}{o['v0']:>6}{o['v0_perday']:>7}{o['bid']:>7}{o['monthly']:>7}{o['total']:>7}")
