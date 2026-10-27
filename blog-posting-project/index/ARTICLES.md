@@ -57,7 +57,7 @@
 | 97 | 오른쪽 어깨 통증, 어깨 문제가 아닐 수도 있습니다, 담낭 신호부터 구분하세요 | `right_shoulder_pain_naver.txt` | 통증 시리즈 | 7 | Y | published |
 | 99 | 손가락 마디 통증, 아침에 1시간 넘게 뻣뻣하고 양손이 대칭으로 붓는다면 류마티스를 확인하세요 | `finger_joint_pain_naver.txt` | 통증 시리즈 | 9 | Y | published |
 | 105 | 오십견 증상, 내 힘으로도 남이 도와도 팔이 올라가지 않으면 회전근개 문제와 구분하세요 | `frozen_shoulder_naver.txt` | 통증 시리즈 | 3 | Y | published |
-| 106 | 고관절 통증 원인, 걸을 때 사타구니가 아프고 절뚝거리거나 양반다리가 안 되면 관절 문제부터 확인하세요 | `hip_joint_pain_naver.txt` | 통증 시리즈 | 6 | Y | written |
+| 106 | 고관절 통증 원인, 걸을 때 사타구니가 아프고 절뚝거리거나 양반다리가 안 되면 관절 문제부터 확인하세요 | `hip_joint_pain_naver.txt` | 통증 시리즈 | 6 | Y | published |
 
 ## 제도·정책·서류 (12편)
 
