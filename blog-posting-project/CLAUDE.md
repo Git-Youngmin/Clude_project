@@ -33,6 +33,7 @@
 - 최근 탈모·통증 키워드로 상위노출·트래픽 경험(지속 여부는 미확인, 사용자 제공). 고단가(의료비·보험)로 단계적으로 이동
 - **실제 블로그에 올라간 발행본이 기준이다.** `posts/`의 파일은 이전 프로젝트에서 옮겨와 발행본과 제목·내용이 다를 수 있다(발행 때 제목을 바꾼 글 다수). 발행 제목·주소·발행 시각은 `index/published.csv`
 - 앞으로 발행은 이 저장소에서만 한다. 발행이 3편 이상 쌓이면 사용자에게 **RSS 전체 복사**를 요청해 `sync_published.py --import`로 한 번에 등록한다(1~2편이면 `--add`, 절차는 `ROUTINES.md` R5)(네이버 블로그는 robots.txt로 AI 봇 접근을 금지해 직접 가져오지 않는다). 목적은 겹치지 않게 발행하는 것. 최신 경향이 바뀐 주제는 새로 쓸 수 있다
+- 저장소 루트 `README.md`는 **규칙 위치 안내(사람용)** 이고 규칙 본문을 적지 않는다. 문서를 추가·이동·삭제하면 README의 표를 고치고 `python scripts/check_readme.py`로 경로를 확인한다
 - 글 현황: `python scripts/find_articles.py --categories`, 기존 글 검수 기준선: `index/LINT_BASELINE.md`
 - 별도 사이트 `k-taxcal.co.kr`(계산기)에 계산기를 올리고 네이버에서 소개글로 연결하는 구조가 있음(소개글 2편 작성). 이 저장소의 직접 범위는 아님
 
@@ -43,7 +44,7 @@ docs/    NEXT_STEPS.md(지금 상태·대기)  ROUTINES.md(요청별 절차)  NA
          SEO_GUIDELINE_ORIGINAL.md(수정 금지)  guideline_revision_log.md  archive/(지난 인계·백로그·10/10 종합 보고서 보관)
 index/   글 목록: articles.csv  ARTICLES.md(자동 생성)  published.csv  category_map.csv  BACKLOG.md(현재 후보 10)  LINT_BASELINE.md
          측정·분석 데이터는 index/DATA_DICTIONARY.md에 파일별 설명(조회수 views_*, 광고 adpost_*, 유입 inflow·visit_hours, 키워드 keyword_*, 보정 calibration*)
-scripts/ 검수·인덱스: lint_post  build_index  find_articles  related_links  sync_published  common  copy_ready(복사용 전달본)
+scripts/ 검수·인덱스: lint_post  build_index  find_articles  related_links  sync_published  common  copy_ready(복사용 전달본)  check_readme(README 경로 확인)
          키워드·주제: keyword_research  keyword_volume  questions  topic_scan  index_check  fetch_page
          점수·보정: score_v2  calibrate (+ index/score_params.json, score_overrides.json)
          API: naver_api  datagokr_api  hira_npay  api_usage (+ source_domains.json)
