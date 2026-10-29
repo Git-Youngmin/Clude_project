@@ -35,6 +35,7 @@
 - 복사용 전달본: `python scripts/copy_ready.py posts/<파일>`
 - 후보 키워드 조회: `python scripts/keyword_research.py 키워드1 키워드2`
 - 기회점수 계산: `python scripts/score_v2.py 키워드1 키워드2`
+- 발행 주소 등록(공식 검색 API): `python scripts/find_published.py` (`--dry-run`으로 미리 보기)
 
 ## 작업 원칙
 작업 브랜치는 `main` 하나이고 PR은 쓰지 않습니다. 비밀값(API 키)은 저장소에 넣지 않고 환경 변수로만 씁니다. 자세한 내용은 `blog-posting-project/CLAUDE.md`를 봅니다.

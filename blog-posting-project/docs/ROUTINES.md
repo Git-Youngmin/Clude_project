@@ -44,6 +44,7 @@
 3. "우선순위/추천해줘"라고 하면 날짜×시각 표 하나와 이유 한 줄씩으로 답한다
 
 ## R5. RSS·발행 주소를 붙여 줄 때
+00. **주소만 필요하면(RSS 없이)**: 사용자가 "발행했다"고만 알리면 `python scripts/find_published.py`(공식 블로그 검색 API, 호출 글당 1~10회)로 장부에 없는 최근 글의 주소를 찾아 등록하고 `build_index.py`를 돌린다(`--dry-run`으로 먼저 확인 가능). 발행 시각은 안 나오므로(날짜만) 정확한 시각이 필요하면 아래 RSS 방식으로 보정한다. 못 찾으면 '색인 대기'라 다음 날 다시 한다(2026-10-29 관찰: 고관절·오십견은 하루 안, 겨드랑이 멍울은 발행 1시간 안에 잡힘). 제목이 바뀌어 발행된 글은 유사 후보로만 나오니 눈으로 확인한 뒤 `sync_published.py --add`로 등록한다
 0. **한 번에 받는 방법**: 사용자가 브라우저에서 `https://rss.blog.naver.com/hym980610.xml`을 열어 전체 복사해 채팅에 붙이면(RSS 원문, `<item>` 포함) 파일로 저장해 `python scripts/sync_published.py --import 파일 --dry-run`으로 확인한 뒤 등록한다. 제목·주소·발행일(한국 시간)을 한꺼번에 읽는다. 최근 글 위주라 오래된 글이 빠지면 블로그 글 목록 화면 복사(제목 + 주소 줄)로 보충한다. 우리는 네이버에 접속하지 않는다(robots.txt). **RSS는 최근 50편까지만 나온다**(2026-10-10 확인: 가장 오래된 글 9/13). 사용자가 발행한 글이 3편 이상 쌓이면 개별 주소 대신 이 RSS 복사를 요청한다(사용자 지시). 붙여 받은 원문은 `reference/blog_rss_<날짜>.xml`에 제목·주소·발행일만 추려 저장해 `--import`한다(본문 요약은 저장하지 않는다). 자동 매칭이 안 된 글(발행 때 제목을 바꾼 글)은 `published.csv`의 file과 `articles.csv`의 status·published_url을 직접 채운다
 1. `python scripts/sync_published.py --add`로 등록한다. 자동 매칭이 틀리기 쉬우니(예: 노안수술이 교정 글에 붙음) 결과를 눈으로 확인하고 `index/published.csv`·`articles.csv`를 직접 고친다
 2. `python scripts/build_index.py` → 커밋한다

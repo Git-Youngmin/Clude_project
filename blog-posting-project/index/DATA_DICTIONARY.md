@@ -7,7 +7,7 @@
 |---|---|---|---|
 | `articles.csv` | 저장소 글 95개의 제목·분류·글자수·FAQ 수·상태(status)·발행 주소(published_url) | `build_index.py`가 `posts/`에서 재생성, 상태·주소는 `sync_published.py` 또는 수동 | find_articles, related_links, lint_post, keyword_research, sync_published |
 | `ARTICLES.md` | 위 목록의 사람이 읽는 판(자동 생성, 직접 수정 금지) | `build_index.py` | (사람) |
-| `published.csv` | 실제 발행된 글(88편)의 주소·제목·발행일·**발행 시각(time)**·저장소 파일 연결(file, match) | `sync_published.py --import`(RSS) 또는 `--add` | related_links, find_articles, index_check, lint_post, score_v2, keyword_research |
+| `published.csv` | 실제 발행된 글(88편)의 주소·제목·발행일·**발행 시각(time)**·저장소 파일 연결(file, match) | `sync_published.py --import`(RSS) 또는 `--add`, `find_published.py`(검색 API, match 열 `api`, 시각 비움) | related_links, find_articles, index_check, lint_post, score_v2, keyword_research |
 | `category_map.csv` | 파일→분류·시리즈 | 글을 쓸 때 한 줄 추가(수동) | build_index, score_v2(분류 계수) |
 | `BACKLOG.md` | **현재 후보 10**·작성함·예비·제외·시즌 | R1 때 교체(수동) | (사람) |
 | `LINT_BASELINE.md` | 기존 글 검수 기준선(2026-10-04) | 수동 | (사람) |
