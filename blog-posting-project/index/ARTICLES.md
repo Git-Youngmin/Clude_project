@@ -1,8 +1,38 @@
 # 글 목록 (자동 생성: python scripts/build_index.py)
 
-- 전체 파일 105개, 대체된 파일 제외 105편
+- 전체 파일 106개, 대체된 파일 제외 106편
 - status 값: written=작성완료(발행여부 미확인) / published=발행됨 / needs-fix=수정필요 / superseded=다른 글로 대체됨
 - 글을 쓰기 전에 반드시 이 목록에서 중복·유사 주제와 내부 링크 대상(실제 존재하는 글)을 확인한다
+
+## 통증 (25편)
+
+| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
+|---|---|---|---|---|---|---|
+| 34 | 오른쪽 가슴통증, 심장 아닐 확률이 높은 이유 | `right_chest_pain_naver.txt` | 통증 시리즈 | 1 | N | published |
+| 36 | 왼쪽 가슴통증, 이 신호 있으면 바로 응급실 가세요 | `left_chest_pain_naver.txt` | 통증 시리즈 | 없음 | N | published |
+| 37 | 왼쪽 갈비뼈 통증, 80%는 이것 때문입니다 | `left_rib_pain_naver.txt` | 통증 시리즈 | 없음 | N | published |
+| 40 | 위 통증, 그냥 소화불량 아닐 수 있습니다 | `stomach_pain_naver.txt` | 통증 시리즈 | 없음 | N | published |
+| 45 | 가운데 가슴통증, 협심증과 똑같이 느껴지는 이 병 때문일 수도 | `center_chest_pain_naver.txt` | 통증 시리즈 | 없음 | N | published |
+| 48 | 오른쪽 옆구리 통증, 파도처럼 심해진다면 이것부터 | `right_flank_pain_naver.txt` | 통증 시리즈 | 없음 | N | published |
+| 51 | 등 가운데 통증, 그냥 담이라고 넘기면 안 되는 이유 | `mid_back_pain_naver.txt` | 통증 시리즈 | 2 | N | published |
+| 55 | 왼쪽 아랫배 통증, 한국인에게는 오히려 드문 유형입니다 | `left_lower_abdomen_pain_naver.txt` | 통증 시리즈 | 2 | Y | published |
+| 58 | 오른쪽 골반 통증, 아픈 곳이 골반이 아닐 수도 있습니다 | `right_pelvic_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
+| 60 | 왼쪽 옆구리 통증, 이 자세에서 심해진다면 췌장을 의심하세요 | `left_flank_pain_naver.txt` | 통증 시리즈 | 2 | Y | published |
+| 61 | 오른쪽 등 통증, 날개뼈 아래로 번지고 밤에 심하다면 담낭을 의심하세요 | `right_back_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
+| 62 | 왼쪽 등 통증, 근육통이라고 넘기기 전에 심장부터 확인해야 하는 경우 | `left_back_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
+| 68 | 오른쪽 아랫배 통증, 맹장염은 처음엔 명치나 배꼽 주위에서 시작합니다 | `right_lower_abdomen_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
+| 69 | 오른쪽 갈비뼈 아래 통증, 둔한지 쥐어짜는지 숨 쉴 때 아픈지로 원인이 갈립니다 | `right_rib_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
+| 78 | 엘보우 통증, 팔꿈치 바깥쪽이면 테니스엘보 안쪽이면 골프엘보입니다 | `elbow_pain_naver.txt` | 통증 시리즈 | 3 | N | published |
+| 94 | 왼쪽 어깨 통증 원인, 어깨 문제가 대부분이지만 심장 신호가 섞인 경우가 있습니다 | `left_shoulder_pain_naver.txt` | 통증 시리즈 | 8 | Y | published |
+| 95 | 발목 통증, 삐끗한 뒤 체중을 못 싣거나 뼈를 누르면 아프다면 X-ray가 필요합니다 | `ankle_pain_naver.txt` | 통증 시리즈 | 5 | Y | published |
+| 96 | 종아리 통증, 한쪽만 붓고 아프다면 근육통으로 넘기지 말고 혈전부터 확인하세요 | `calf_pain_naver.txt` | 통증 시리즈 | 9 | Y | published |
+| 97 | 오른쪽 어깨 통증, 어깨 문제가 아닐 수도 있습니다, 담낭 신호부터 구분하세요 | `right_shoulder_pain_naver.txt` | 통증 시리즈 | 7 | Y | published |
+| 99 | 손가락 마디 통증, 아침에 1시간 넘게 뻣뻣하고 양손이 대칭으로 붓는다면 류마티스를 확인하세요 | `finger_joint_pain_naver.txt` | 통증 시리즈 | 9 | Y | published |
+| 105 | 오십견 증상, 내 힘으로도 남이 도와도 팔이 올라가지 않으면 회전근개 문제와 구분하세요 | `frozen_shoulder_naver.txt` | 통증 시리즈 | 3 | Y | published |
+| 106 | 고관절 통증 원인, 걸을 때 사타구니가 아프고 절뚝거리거나 양반다리가 안 되면 관절 문제부터 확인하세요 | `hip_joint_pain_naver.txt` | 통증 시리즈 | 6 | Y | published |
+| 108 | 아킬레스건염, 뒤꿈치 뒤쪽 힘줄이 아침에 뻣뻣하고 활동할수록 아프면 의심하고 파열과 족저근막염을 구분하세요 | `achilles_tendinitis_naver.txt` | 통증 시리즈 | 6 | Y | written |
+| 109 | 무지외반증, 변형이 심하다고 모두 수술하는 것은 아니고 통증과 불편 정도가 치료 방향을 정합니다 | `hallux_valgus_naver.txt` | 통증 시리즈 | 4 | Y | written |
+| 110 | 손목터널증후군, 밤에 엄지부터 넷째 손가락 일부가 저려 깨고 새끼손가락은 괜찮다면 의심하세요 | `carpal_tunnel_syndrome_naver.txt` | 통증 시리즈 | 6 | Y | written |
 
 ## 질환·증상·생활건강 (24편)
 
@@ -32,35 +62,6 @@
 | 93 | 독감 증상, 감기와 다른 점과 타미플루 48시간 기준을 정리했습니다 | `flu_symptom_naver.txt` |  | 5 | Y | published |
 | 104 | 이석증 증상, 눕거나 돌아누울 때 1분 안에 멈추는 어지럼이면 의심하고 뇌졸중 신호와 구분하세요 | `vertigo_bppv_otolith_naver.txt` |  | 3 | Y | published |
 | 107 | 겨드랑이 멍울, 아프고 붉으면 감염 쪽이고 지름 2cm가 넘거나 단단해 안 움직이면 진료를 받으세요 | `armpit_lump_naver.txt` |  | 6 | Y | written |
-
-## 통증 (24편)
-
-| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
-|---|---|---|---|---|---|---|
-| 34 | 오른쪽 가슴통증, 심장 아닐 확률이 높은 이유 | `right_chest_pain_naver.txt` | 통증 시리즈 | 1 | N | published |
-| 36 | 왼쪽 가슴통증, 이 신호 있으면 바로 응급실 가세요 | `left_chest_pain_naver.txt` | 통증 시리즈 | 없음 | N | published |
-| 37 | 왼쪽 갈비뼈 통증, 80%는 이것 때문입니다 | `left_rib_pain_naver.txt` | 통증 시리즈 | 없음 | N | published |
-| 40 | 위 통증, 그냥 소화불량 아닐 수 있습니다 | `stomach_pain_naver.txt` | 통증 시리즈 | 없음 | N | published |
-| 45 | 가운데 가슴통증, 협심증과 똑같이 느껴지는 이 병 때문일 수도 | `center_chest_pain_naver.txt` | 통증 시리즈 | 없음 | N | published |
-| 48 | 오른쪽 옆구리 통증, 파도처럼 심해진다면 이것부터 | `right_flank_pain_naver.txt` | 통증 시리즈 | 없음 | N | published |
-| 51 | 등 가운데 통증, 그냥 담이라고 넘기면 안 되는 이유 | `mid_back_pain_naver.txt` | 통증 시리즈 | 2 | N | published |
-| 55 | 왼쪽 아랫배 통증, 한국인에게는 오히려 드문 유형입니다 | `left_lower_abdomen_pain_naver.txt` | 통증 시리즈 | 2 | Y | published |
-| 58 | 오른쪽 골반 통증, 아픈 곳이 골반이 아닐 수도 있습니다 | `right_pelvic_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
-| 60 | 왼쪽 옆구리 통증, 이 자세에서 심해진다면 췌장을 의심하세요 | `left_flank_pain_naver.txt` | 통증 시리즈 | 2 | Y | published |
-| 61 | 오른쪽 등 통증, 날개뼈 아래로 번지고 밤에 심하다면 담낭을 의심하세요 | `right_back_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
-| 62 | 왼쪽 등 통증, 근육통이라고 넘기기 전에 심장부터 확인해야 하는 경우 | `left_back_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
-| 68 | 오른쪽 아랫배 통증, 맹장염은 처음엔 명치나 배꼽 주위에서 시작합니다 | `right_lower_abdomen_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
-| 69 | 오른쪽 갈비뼈 아래 통증, 둔한지 쥐어짜는지 숨 쉴 때 아픈지로 원인이 갈립니다 | `right_rib_pain_naver.txt` | 통증 시리즈 | 3 | Y | published |
-| 78 | 엘보우 통증, 팔꿈치 바깥쪽이면 테니스엘보 안쪽이면 골프엘보입니다 | `elbow_pain_naver.txt` | 통증 시리즈 | 3 | N | published |
-| 94 | 왼쪽 어깨 통증 원인, 어깨 문제가 대부분이지만 심장 신호가 섞인 경우가 있습니다 | `left_shoulder_pain_naver.txt` | 통증 시리즈 | 8 | Y | published |
-| 95 | 발목 통증, 삐끗한 뒤 체중을 못 싣거나 뼈를 누르면 아프다면 X-ray가 필요합니다 | `ankle_pain_naver.txt` | 통증 시리즈 | 5 | Y | published |
-| 96 | 종아리 통증, 한쪽만 붓고 아프다면 근육통으로 넘기지 말고 혈전부터 확인하세요 | `calf_pain_naver.txt` | 통증 시리즈 | 9 | Y | published |
-| 97 | 오른쪽 어깨 통증, 어깨 문제가 아닐 수도 있습니다, 담낭 신호부터 구분하세요 | `right_shoulder_pain_naver.txt` | 통증 시리즈 | 7 | Y | published |
-| 99 | 손가락 마디 통증, 아침에 1시간 넘게 뻣뻣하고 양손이 대칭으로 붓는다면 류마티스를 확인하세요 | `finger_joint_pain_naver.txt` | 통증 시리즈 | 9 | Y | published |
-| 105 | 오십견 증상, 내 힘으로도 남이 도와도 팔이 올라가지 않으면 회전근개 문제와 구분하세요 | `frozen_shoulder_naver.txt` | 통증 시리즈 | 3 | Y | published |
-| 106 | 고관절 통증 원인, 걸을 때 사타구니가 아프고 절뚝거리거나 양반다리가 안 되면 관절 문제부터 확인하세요 | `hip_joint_pain_naver.txt` | 통증 시리즈 | 6 | Y | published |
-| 108 | 아킬레스건염, 뒤꿈치 뒤쪽 힘줄이 아침에 뻣뻣하고 활동할수록 아프면 의심하고 파열과 족저근막염을 구분하세요 | `achilles_tendinitis_naver.txt` | 통증 시리즈 | 6 | Y | written |
-| 109 | 무지외반증, 변형이 심하다고 모두 수술하는 것은 아니고 통증과 불편 정도가 치료 방향을 정합니다 | `hallux_valgus_naver.txt` | 통증 시리즈 | 4 | Y | written |
 
 ## 제도·정책·서류 (12편)
 
