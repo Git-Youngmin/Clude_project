@@ -13,6 +13,8 @@
 import argparse, csv, datetime, json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+CLICK = CLASS = None
+SAT_ON = True
 
 
 def read(p):
@@ -48,7 +50,8 @@ def _pdate(x):
 
 def click_model(P):
     """분류별 클릭률 배수 m(수축)과 반영 비중 w를 돌려준다. 클릭 관측이 없으면 None."""
-    ads = [r for r in read('index/adpost_daily.csv') if num(r.get('impressions')) > 0]
+    # 구간 끝은 노출수가 있는 날뿐 아니라 수익이 기록된 날까지 본다(노출수 화면을 못 받은 날에도 광고는 게재됐다. 2026-11-01 보정)
+    ads = [r for r in read('index/adpost_daily.csv') if num(r.get('impressions')) > 0 or num(r.get('revenue')) > 0]
     if not ads:
         return None
     start, end = min(r['date'] for r in ads), max(r['date'] for r in ads)
@@ -117,9 +120,14 @@ def components(r, P, ov, kw, now_month):
     if CLASS:
         g2 = ov.get('click_group', {}).get(kw)
         C = CLASS['m'].get(g2, 1.0) ** CLASS['w'] if g2 else 1.0
-    score = D * Pr * V * T * Se * tr * S * E * O * K * C
-    old = score / C * (d ** P.get('exp_demand_prev', P['exp_demand'])) / D if D else score
-    return dict(D=D, P=Pr, V=V, T=T, Se=Se, Tr=tr, S=S, E=E, O=O, K=K, C=C, score=score, old=old)
+    Q = 1.0
+    sat = num(r.get('saturation'), 0.0)
+    if SAT_ON and sat > 0 and P.get('exp_saturation'):
+        s = min(max(sat, P.get('sat_floor', 2)), P.get('sat_cap', 200))
+        Q = (P.get('sat_ref', 10) / s) ** P['exp_saturation']
+    score = D * Pr * V * T * Se * tr * S * E * O * K * C * Q
+    old = score / (C * Q) * (d ** P.get('exp_demand_prev', P['exp_demand'])) / D if D else score
+    return dict(D=D, P=Pr, V=V, T=T, Se=Se, Tr=tr, S=S, E=E, O=O, K=K, C=C, Q=Q, score=score, old=old)
 
 
 def latest_rows():
@@ -155,6 +163,7 @@ def main():
     ap.add_argument('--fit', action='store_true')
     ap.add_argument('--log', action='store_true', help='모든 스냅샷에 대해 지표별 순위상관을 계산해 index/calibration_log.csv에 저장')
     ap.add_argument('--no-click', action='store_true', help='클릭 가능성 항 K를 끄고 계산')
+    ap.add_argument('--no-sat', action='store_true', help='경쟁(포화도) 항 Q를 끄고 계산')
     ap.add_argument('--no-class', action='store_true', help='분류 계수 C와 보정판 수요 지수를 끄지는 않고 C만 끈다(수요 지수는 score_params.json)')
     ap.add_argument('--month', type=int)
     ap.add_argument('--date'); ap.add_argument('--time')
@@ -166,7 +175,8 @@ def main():
         return log_all(P, ov, now_month)
     if a.fit:
         return fit(P, ov, a, now_month)
-    global CLICK, CLASS
+    global CLICK, CLASS, SAT_ON
+    SAT_ON = not a.no_sat
     CLICK = None if a.no_click else click_model(P)
     CLASS = None if a.no_class else class_model(P)
     kws = a.keywords or ov['candidates']
@@ -185,12 +195,12 @@ def main():
     if CLASS:
         ms = ' / '.join(f"{g} {CLASS['m'][g]:.2f}배(n={CLASS['cnt'][g]})" for g in sorted(CLASS['m'], key=lambda x: -CLASS['m'][x]))
         print(f"  분류 계수 C: 반영 지수 {CLASS['w']} (9월 발행 글 {CLASS['n']}편의 일평균 조회수, 수축 후 배수): {ms}. 그 외 분류 1.00배. 수요 지수 {P['exp_demand']}(보정 전 {P.get('exp_demand_prev')})")
-    print(f"{'키워드':<14}{'점수':>4} {'수요':>5}{'단가':>5}{'검색':>5}{'유형':>5}{'시즌':>5}{'추세':>5}{'시리즈':>6}{'난이도':>6}{'겹침':>5}{'클릭':>6}{'분류':>6}{'보정전':>6}  입찰가/검색량/월발행")
+    print(f"{'키워드':<14}{'점수':>4} {'수요':>5}{'단가':>5}{'검색':>5}{'유형':>5}{'시즌':>5}{'추세':>5}{'시리즈':>6}{'난이도':>6}{'겹침':>5}{'클릭':>6}{'분류':>6}{'경쟁':>6}{'보정전':>6}  포화도/입찰가/검색량/월발행")
     if CLICK:
         ms = ' / '.join(f"{g} {CLICK['m'][g]:.2f}배" for g in sorted(CLICK['m'], key=lambda x: -CLICK['m'][x]) if CLICK['clicks'].get(g))
         print(f"  클릭 항 K: 반영 비중 w={CLICK['w']:.3f} (클릭 {CLICK['n']}건 관측, {CLICK['start']}~{CLICK['end']}). 분류별 클릭률 배수(수축 후): {ms}. 그 외 분류 1.00배")
     for k, r, c in sorted(res, key=lambda x: -x[2]['score']):
-        print(f"{k:<14}{100*c['score']/top:>5.0f} {c['D']:>5.2f}{c['P']:>5.2f}{c['V']:>5.2f}{c['T']:>5.1f}{c['Se']:>5.2f}{c['Tr']:>5.2f}{c['S']:>6.2f}{c['E']:>6.2f}{c['O']:>5.2f}{c['K']:>6.3f}{c['C']:>6.2f}{100*c['old']/top_old:>6.0f}  {num(r['bid']):,.0f}/{num(r['total']):,.0f}/{num(r.get('naver_month')):,.0f}")
+        print(f"{k:<14}{100*c['score']/top:>5.0f} {c['D']:>5.2f}{c['P']:>5.2f}{c['V']:>5.2f}{c['T']:>5.1f}{c['Se']:>5.2f}{c['Tr']:>5.2f}{c['S']:>6.2f}{c['E']:>6.2f}{c['O']:>5.2f}{c['K']:>6.3f}{c['C']:>6.2f}{c['Q']:>6.2f}{100*c['old']/top_old:>6.0f}  {num(r.get('saturation')):.1f}/{num(r['bid']):,.0f}/{num(r['total']):,.0f}/{num(r.get('naver_month')):,.0f}")
 
 
 def fit(P, ov, a, now_month):
