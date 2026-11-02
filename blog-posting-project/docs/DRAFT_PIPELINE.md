@@ -9,7 +9,7 @@
 | 주제 선택 | 사용자 | 후보 중 하나 | (없음) |
 | 글 작성·검수 | Claude | `posts/<파일>_naver.txt`, `lint_post.py` 통과 | (없음) |
 | 꾸러미 생성 | Claude | `python scripts/make_draft_package.py posts/<파일>` → `drafts/<slug>/` | `ready_for_codex` |
-| 사진 만들기·넣기, 임시저장 | Codex(사용자 PC) | `drafts/<slug>/images/`, 네이버 임시저장 글 | `images_done` → `draft_saved` |
+| 사진 만들기·넣기, 임시저장 | Codex(사용자 PC) | PC의 `images/`(git에는 안 올림), 네이버 임시저장 글 | `images_done` → `draft_saved` |
 | 최종 확인·발행 | 사용자 | 발행 | `published` |
 | 주소 등록·추적 | Claude | `find_published.py`, 3일·7일 조회수 | `tracked` |
 
@@ -29,7 +29,7 @@ drafts/
     tags.txt       태그 5개 한 줄
     meta.json      제목 후보, 소제목 목록(level 2·3, kind), 내부 링크, 참고 자료, 원본 파일
     image_brief.md 사진 개수·위치·스타일·금지 사항
-    images/        Codex가 만든 사진(thumb.png, img1.png ...)
+    images/        Codex가 만든 사진(PC에만 둠, git에 올리지 않음. PROMPTS.md만 올림)
     status.json    진행 상태와 단계별 기록
 ```
 - `title.txt`·`body.txt`·`tags.txt`·`meta.json`·`image_brief.md`는 **자동 생성물**이다. 글을 고치려면 `posts/` 파일을 고치고 같은 명령을 `--force`로 다시 돌린다(`images/`는 그대로 두고 status는 `ready_for_codex`로 돌아간다)
@@ -55,4 +55,4 @@ drafts/
 2. 본문 문장이 `body.txt`와 같다(줄바꿈과 소제목 서식 외 변경 없음)
 3. 사진이 `image_brief.md`의 위치에 들어가 있다
 4. 태그는 에디터가 임시저장에 태그를 받으면 넣고, 아니면 `codex.tags_entered`를 `false`로 둔다(사용자가 발행 때 `tags.txt`를 넣는다)
-5. `status.json`에 임시저장 시각을 적고 `images/`와 함께 커밋·푸시했다
+5. `status.json`에 임시저장 시각을 적고 커밋·푸시했다(사진 파일은 git에 올리지 않는다, 파일 이름·sha256은 `codex.images`에 기록)

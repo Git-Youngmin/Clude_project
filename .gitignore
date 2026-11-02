@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .DS_Store
 .cache/
+# Codex가 만든 사진 파일은 PC에만 둔다(규칙: blog-posting-project/docs/DRAFT_PIPELINE.md)
+blog-posting-project/drafts/*/images/*
+!blog-posting-project/drafts/*/images/.gitkeep
+!blog-posting-project/drafts/*/images/PROMPTS.md

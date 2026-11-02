@@ -19,7 +19,7 @@
 - `image_brief.md`를 읽고 세로형 인포그래픽 5장(img1.png~img5.png)을 만든다. 각 구간의 내용을 3~4개 설명 상자에 충분히 요약한다.
 - 기존 발행 글의 하늘색·남색 의료 인포그래픽 스타일을 따른다. 한글 설명과 수치는 본문 및 출처와 대조하고 오탈자를 확인한다. 실제 사람 얼굴·실제 병원·브랜드·제품 로고, 확인되지 않은 주장·수치·가짜 차트·전후 비교, 자극적인 부위 묘사는 금지한다.
 - 사진을 직접 만들 수 없으면 `images/PROMPTS.md`에 사진별 프롬프트만 적고 state를 `blocked`로 두고 멈춘다.
-- 다 만들면 status.json의 `codex.images_done`을 true, state를 `images_done`으로 바꾸고 history에 시각을 추가한다(KST).
+- 다 만들면 status.json의 `codex.images_done`을 true, state를 `images_done`으로 바꾸고 history에 시각을 추가한다(KST). 만든 사진의 파일 이름과 sha256은 status.json의 `codex.images`에 목록으로 적는다(사진 파일은 git에 올리지 않는다).
 
 [2단계: 네이버 임시저장]
 - 내 PC 브라우저에 이미 로그인된 네이버 블로그(blog.naver.com/hym980610) 글쓰기 화면을 연다. 로그인 정보는 입력하지 않는다.
@@ -40,7 +40,7 @@
 [끝낼 때]
 1. 임시저장 글을 열어 제목이 title.txt와 같은지, 본문이 body.txt와 같은지, 사진 위치가 맞는지 확인한다.
 2. status.json: state를 `draft_saved`, `codex.draft_saved`를 true, history에 시각(KST)과 by `codex`를 추가한다. queue.csv의 해당 행 state와 updated(KST)를 같이 고친다.
-3. `drafts/<slug>/images/`, `drafts/<slug>/status.json`, `drafts/queue.csv`만 커밋하고 푸시한다. 커밋 메시지: `draft: <slug> 사진 추가·임시저장`
+3. `drafts/<slug>/status.json`, `drafts/queue.csv`(있으면 `images/PROMPTS.md`)만 커밋하고 푸시한다. 사진 파일(png·jpg)은 `.gitignore`가 막으므로 올리지 않는다(`git add -f`로 강제로 올리지 않는다). 커밋 메시지: `draft: <slug> 사진 추가·임시저장`
 4. 나에게 보고한다: 만든 사진 파일 이름, 임시저장 시각, 태그를 넣었는지, 막힌 점.
-- 저장본에서 이미지가 정상 표시되는지 확인한 뒤 로컬 이미지 파일은 삭제해 용량을 관리할 수 있다. 프롬프트와 상태 기록은 남긴다.
+- 저장본에서 이미지가 정상 표시되는지 확인한 뒤 사진은 git에 올리지 않으니 PC에서 보관하거나 삭제해도 된다. 프롬프트와 상태 기록은 남긴다.
 ```
