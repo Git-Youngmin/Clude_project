@@ -1,0 +1,146 @@
+{
+ "slug": "lumbar_spinal_stenosis",
+ "source_post": "posts/lumbar_spinal_stenosis_naver.txt",
+ "title": "척추관협착증, 걷다 쉬면 다리 저림이 풀리고 허리를 숙이면 편해지는 것이 특징입니다",
+ "title_candidates": [
+  "척추관협착증, 걷다 쉬면 다리 저림이 풀리고 허리를 숙이면 편해지는 것이 특징입니다",
+  "척추관협착증 증상, 오래 서거나 걸으면 다리가 터질 듯 무겁고 쪼그려 앉아 쉬면 사라지는 이유",
+  "척추관협착증과 허리디스크, 원인은 황색인대와 디스크로 다르지만 신경을 누르는 방식은 같습니다",
+  "척추관협착증 치료, 운동과 약물부터 하고 주사와 시술을 거쳐 수술은 마지막에 고려합니다",
+  "척추관협착증 수술, 보존 치료가 듣지 않거나 마비와 대소변 장애가 있을 때 고려하는 기준"
+ ],
+ "tags": [
+  "#척추관협착증",
+  "#척추관협착증증상",
+  "#간헐적파행",
+  "#다리저림",
+  "#척추관협착증치료"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "척추관협착증은 걷다 쉬면 풀리는 다리 저림이 특징입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "오래 서거나 걸으면 다리가 저리고 무거워지고 쉬면 풀립니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "허리를 숙이거나 앉으면 편해지고 허리를 펴면 심해집니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "허리 통증은 있을 수도 있고 엉덩이부터 종아리까지 증상이 퍼질 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "척추관협착증은 퇴행성 변화로 신경이 지나는 통로가 좁아진 것입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "척추관이 좁아지면서 그 안의 신경이 눌립니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "가장 흔한 원인은 퇴행성 변화이고 타고난 좁은 척추관도 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "허리디스크와는 원인이 다르지만 신경을 누르는 방식은 같습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "다른 원인과 구분하고 위험 신호는 바로 진료받습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "다리 저림이 허리에서 오는지는 진찰과 영상 검사로 확인합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "방광과 장 조절이 안 되거나 다리에 힘이 빠지면 바로 진료합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "걸을 때만 아픈 다리 통증에는 다른 원인도 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "치료는 운동·약물로 시작하고 주사와 수술은 단계적으로 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "안정과 운동, 약물이 먼저입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "주사와 시술은 약물과 운동으로 부족할 때 고려합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "수술은 마비나 대소변 장애가 있거나 보존 치료가 듣지 않을 때 고려합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "종아리 통증 원인, 근육·정맥·혈관·신경을 구분하는 순서",
+   "url": "https://blog.naver.com/hym980610/224438432364"
+  },
+  {
+   "title": "고관절 통증 원인, 걸을 때 사타구니가 아프고 절뚝거리거나 양반다리가 안 되면 관절 문제부터 확인하세요",
+   "url": "https://blog.naver.com/hym980610/224454647070"
+  }
+ ],
+ "references": [
+  {
+   "title": "척추관 협착증 - 서울대학교병원 의학정보",
+   "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AA000149"
+  },
+  {
+   "title": "요추관 협착증(Lumbar spinal stenosis) - 서울아산병원 질환백과",
+   "url": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=31571"
+  },
+  {
+   "title": "허리 디스크와 척추관 협착증 수술해야 할까요? - 서울아산병원 뉴스룸 건강이야기",
+   "url": "https://news.amc.seoul.kr/news/con/detail.do?cntId=10037"
+  },
+  {
+   "title": "허리 척추 협착 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%EB%BC%88-%EA%B4%80%EC%A0%88-%EA%B7%BC%EC%9C%A1-%EC%9E%A5%EC%95%A0/%ED%97%88%EB%A6%AC-%EB%B0%8F-%EB%AA%A9-%ED%86%B5%EC%A6%9D/%ED%97%88%EB%A6%AC-%EC%B2%99%EC%B6%94-%ED%98%91%EC%B0%A9"
+  }
+ ],
+ "generated": "2026-11-02 12:16"
+}
