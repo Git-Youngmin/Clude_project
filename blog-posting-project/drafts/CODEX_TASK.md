@@ -13,6 +13,7 @@
 
 [고를 글]
 - `drafts/queue.csv`에서 state가 `ready_for_codex`인 행 중 가장 오래된 1건의 slug만 처리한다. 없으면 "대기 글 없음"이라고 알리고 끝낸다.
+- history에 `blocked`가 있었는데 `ready_for_codex`로 돌아온 글은 막힌 원인이 해결된 것으로 보고 그대로 진행한다(원인은 history의 note에 있다). 사용자에게 다시 확인해 달라고 알리거나 멈추지 않는다. 같은 원인으로 또 막히면 그때 `blocked`로 둔다.
 - 처리할 폴더: `drafts/<slug>/` (title.txt, body.txt, tags.txt, meta.json, image_brief.md, status.json, images/)
 
 [1단계: 사진]
