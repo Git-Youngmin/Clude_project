@@ -39,15 +39,16 @@
 
 ## 파일 구조
 ```
-docs/    NEXT_STEPS.md(지금 상태·대기)  ROUTINES.md(요청별 절차)  NAVER_OVERRIDES.md(출력·내용 규칙)  SOURCE_POLICY.md  WORKFLOW.md(작성 절차)  TOPIC_SCORING.md(주제 선정·후보 표·점수)
+docs/    DRAFT_PIPELINE.md(draft 인계 구조)  NEXT_STEPS.md(지금 상태·대기)  ROUTINES.md(요청별 절차)  NAVER_OVERRIDES.md(출력·내용 규칙)  SOURCE_POLICY.md  WORKFLOW.md(작성 절차)  TOPIC_SCORING.md(주제 선정·후보 표·점수)
          ANALYSIS_LOG.md(관찰·점검 결과 누적)  POST_TEMPLATE_naver.txt  DECISIONS_NEEDED.md
          SEO_GUIDELINE_ORIGINAL.md(수정 금지)  guideline_revision_log.md  archive/(지난 인계·백로그·10/10 종합 보고서 보관)
 index/   글 목록: articles.csv  ARTICLES.md(자동 생성)  published.csv  category_map.csv  BACKLOG.md(현재 후보 10)  LINT_BASELINE.md
          측정·분석 데이터는 index/DATA_DICTIONARY.md에 파일별 설명(조회수 views_*, 광고 adpost_*, 유입 inflow·visit_hours, 키워드 keyword_*, 보정 calibration*)
-scripts/ 검수·인덱스: lint_post  build_index  find_articles  related_links  sync_published  find_published(검색 API로 발행 주소 등록)  common  copy_ready(복사용 전달본)  check_readme(README 경로 확인)
+scripts/ 검수·인덱스: lint_post  build_index  find_articles  related_links  sync_published  find_published(검색 API로 발행 주소 등록)  common  copy_ready(복사용 전달본)  make_draft_package(Codex 인계 꾸러미)  check_readme(README 경로 확인)
          키워드·주제: keyword_research  keyword_volume  questions  topic_scan  index_check  fetch_page
          점수·보정: score_v2  calibrate (+ index/score_params.json, score_overrides.json)
          API: naver_api  datagokr_api  hira_npay  api_usage (+ source_domains.json)
+drafts/   Codex 인계 대기 공간(규칙은 docs/DRAFT_PIPELINE.md, Codex 작업 지시 drafts/CODEX_TASK.md)
 posts/   *_naver.txt (글은 여기에만 저장, 영문 소문자_밑줄 파일명)
 reference/ 심평원 API 자료와 월 캐시, RSS 원문 사본, 강의 녹취 course_scripts/와 강의 요약 course_summary.md, 외부 공지·영상 요약(규칙 아님)
 ```
