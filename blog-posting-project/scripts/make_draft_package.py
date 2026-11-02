@@ -9,7 +9,7 @@
   body.txt         본문(첫 문단부터 참고 자료까지. 제목 후보·태그 제외, 소제목 기호 ▶▷ 제거)
   tags.txt         태그 줄(#태그 #태그)
   meta.json        제목 후보 5개, 태그, 소제목 목록(단계·종류), 내부 링크, 참고 자료, 원본 파일
-  image_brief.md   썸네일 1장과 본문 사진 n장의 위치·주제·대체 텍스트·금지 사항
+  image_brief.md   본문 사진 n장의 위치·주제·대체 텍스트·금지 사항
   status.json      진행 상태(처음은 ready_for_codex)
 drafts/queue.csv 에 한 줄을 넣거나 갱신한다. 검수(lint_post.py)에 ERROR가 있으면 만들지 않는다.
 """
@@ -92,7 +92,7 @@ def brief(slug, title, heads, n):
     for p in picks:
         if p not in seen:
             seen.add(p); uniq.append(p)
-    rows = '\n'.join(f'| {i} | `img{i}.png` | ' + (f'"{uniq[i-1]}" 소제목 아래 첫 문단이 끝난 뒤 | {uniq[i-1][:40]} | {uniq[i-1][:60]} |' if i <= len(uniq) else '본문의 관련 문단 뒤에 중복되지 않게 배치(수동 지정) | 본문 내용에 맞는 주제 | 실제 이미지에 맞게 작성 |') for i in range(1, n + 1))
+    rows = '\n'.join(f'| {i} | `img{i}.png` | ' + (f'"{uniq[i-1]}" 구간 설명을 모두 마친 뒤, 다음 대제목 앞 | {uniq[i-1][:40]} | {uniq[i-1][:60]} |' if i <= len(uniq) else '본문의 관련 문단 뒤에 중복되지 않게 배치(수동 지정) | 본문 내용에 맞는 주제 | 실제 이미지에 맞게 작성 |') for i in range(1, n + 1))
     return f"""# 사진 지시서: {slug}
 
 이 파일은 자동 생성물이다(`scripts/make_draft_package.py`). 규칙은 `docs/DRAFT_PIPELINE.md`.
@@ -103,12 +103,11 @@ def brief(slug, title, heads, n):
 ## 만들 사진
 | 번호 | 파일 이름 | 넣는 위치 | 주제 힌트 | 대체 텍스트 제안 |
 |---|---|---|---|---|
-| 0 | `thumb.png` | 맨 위(대표 이미지, 제목 아래 본문 시작 전) | 글 전체 주제를 상징하는 장면 | {title[:60]} |
 {rows}
 
 ## 스타일
-- 기존 발행 글처럼 흰색·연한 파랑 바탕에 남색 제목, 청록 번호 상자, 관련 의료 일러스트와 짧은 한글 설명을 넣은 인포그래픽으로 만든다. 이미지 내용은 본문의 공식 출처로 확인된 내용만 쓴다.
-- 가로로 긴 비율(권장 16:9 안팎), 파일은 PNG 또는 JPG, 한 장 5MB 이하
+- 기존 발행 글처럼 흰색·연한 파랑 바탕에 남색 제목, 청록 번호 상자, 큰 신체 그림과 3~4개의 번호별 설명 상자, 여러 핵심 단서와 작은 삽화을 넣은 인포그래픽으로 만든다. 이미지 내용은 본문의 공식 출처로 확인된 내용만 쓴다.
+- 세로로 긴 비율, 본문 폭에 맞게 표시하고 첫 이미지를 대표로 설정, 파일은 PNG 또는 JPG, 한 장 5MB 이하
 
 ## 금지
 - 실제 사람 얼굴, 실제 병원·약국·브랜드·제품 로고, 연예인·유명인
@@ -137,7 +136,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('post')
     ap.add_argument('--slug')
-    ap.add_argument('--images', type=int, default=4, choices=[4])
+    ap.add_argument('--images', type=int, default=5, choices=[5])
     ap.add_argument('--force', action='store_true')
     a = ap.parse_args()
     src = pathlib.Path(a.post)
