@@ -1,17 +1,22 @@
 {
  "slug": "lumbar_spinal_stenosis",
- "state": "ready_for_codex",
+ "state": "blocked",
  "history": [
   {
    "state": "ready_for_codex",
    "at": "2026-11-02 12:16",
    "by": "claude"
+  },
+  {
+   "state": "blocked",
+   "at": "2026-11-02 12:29",
+   "by": "codex"
   }
  ],
  "codex": {
   "images_done": false,
   "draft_saved": false,
   "tags_entered": null,
-  "notes": ""
+  "notes": "네이버 편집기에 11:57 작성 중이던 글 복구 확인창이 표시되어 기존 글과 구분할 수 없음. 사용자가 기존 작성 내용을 확인하고 정리해야 함."
  }
 }
