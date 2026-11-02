@@ -13,6 +13,7 @@
 | 최종 확인·발행 | 사용자 | 발행 | `published` |
 | 주소 등록·추적 | Claude | `find_published.py`, 3일·7일 조회수 | `tracked` |
 
+- Codex를 1시간 간격으로 돌릴 때의 점검 지시는 `drafts/CODEX_SCHEDULE.md`(대기 글이 없으면 아무것도 바꾸지 않고 끝낸다)
 - 막혔을 때 Codex는 state를 `blocked`로 두고 `status.json`의 `codex.notes`에 이유를 적고 멈춘다(자동으로 다시 시도하지 않는다)
 - 사용자가 "발행했다"고 알리면 Claude가 `status.json`을 `published`로 바꾸고 `queue.csv`를 갱신한 뒤 `ROUTINES.md` R5(주소 등록)를 한다
 
