@@ -2,7 +2,7 @@
 """글 파일(posts/*_naver.txt)로 Codex 인계용 draft 꾸러미(drafts/<slug>/)를 만든다. 규칙은 docs/DRAFT_PIPELINE.md.
 
 사용:
-  python scripts/make_draft_package.py posts/파일명_naver.txt [--slug 이름] [--images 3] [--force]
+  python scripts/make_draft_package.py posts/파일명_naver.txt [--slug 이름] [--force]
 
 만드는 것(모두 자동 생성물이라 손으로 고치지 않는다. 글을 고치려면 posts/ 파일을 고치고 다시 실행한다)
   title.txt        올릴 제목([제목] 줄)
@@ -82,7 +82,7 @@ def link_blocks(body, head):
 
 
 def brief(slug, title, heads, n):
-    h2 = [h['text'] for h in heads if h['level'] == 2 and h['kind'] == 'content']
+    h2 = [h['text'] for h in heads if h['level'] == 2 and h['kind'] in ('content', 'faq')]
     picks = []
     if h2:
         step = max(1, len(h2) / max(1, n))
@@ -92,7 +92,7 @@ def brief(slug, title, heads, n):
     for p in picks:
         if p not in seen:
             seen.add(p); uniq.append(p)
-    rows = '\n'.join(f'| {i} | `img{i}.png` | "{p}" 소제목 아래 첫 문단이 끝난 뒤 | {p[:40]} | {p[:60]} |' for i, p in enumerate(uniq, 1))
+    rows = '\n'.join(f'| {i} | `img{i}.png` | ' + (f'"{uniq[i-1]}" 소제목 아래 첫 문단이 끝난 뒤 | {uniq[i-1][:40]} | {uniq[i-1][:60]} |' if i <= len(uniq) else '본문의 관련 문단 뒤에 중복되지 않게 배치(수동 지정) | 본문 내용에 맞는 주제 | 실제 이미지에 맞게 작성 |') for i in range(1, n + 1))
     return f"""# 사진 지시서: {slug}
 
 이 파일은 자동 생성물이다(`scripts/make_draft_package.py`). 규칙은 `docs/DRAFT_PIPELINE.md`.
@@ -107,12 +107,12 @@ def brief(slug, title, heads, n):
 {rows}
 
 ## 스타일
-- 기존 발행 글의 썸네일과 같은 분위기로 맞춘다(사용자 PC의 블로그에서 최근 글 썸네일을 보고 톤을 맞추고, 모르겠으면 단순하고 밝은 일러스트풍으로 한다)
+- 기존 발행 글처럼 흰색·연한 파랑 바탕에 남색 제목, 청록 번호 상자, 관련 의료 일러스트와 짧은 한글 설명을 넣은 인포그래픽으로 만든다. 이미지 내용은 본문의 공식 출처로 확인된 내용만 쓴다.
 - 가로로 긴 비율(권장 16:9 안팎), 파일은 PNG 또는 JPG, 한 장 5MB 이하
 
 ## 금지
 - 실제 사람 얼굴, 실제 병원·약국·브랜드·제품 로고, 연예인·유명인
-- 사진 안에 문구를 넣는 것(특히 의학적 주장, 수치, 가짜 차트, 전후 비교)
+- 확인되지 않은 의학적 주장·수치, 가짜 차트, 전후 비교. 이미지의 한글과 수치는 해당 본문 및 근거와 대조하고 오탈자를 검수한다.
 - 질환 부위를 자극적으로 묘사한 이미지(상처·피 등). 설명용 단순 도식이나 중립적인 장면만 쓴다
 - 글 본문·제목·태그를 고치는 것(문제가 있으면 `status.json`의 notes에 적고 멈춘다)
 """
@@ -137,7 +137,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('post')
     ap.add_argument('--slug')
-    ap.add_argument('--images', type=int, default=3)
+    ap.add_argument('--images', type=int, default=4, choices=[4])
     ap.add_argument('--force', action='store_true')
     a = ap.parse_args()
     src = pathlib.Path(a.post)

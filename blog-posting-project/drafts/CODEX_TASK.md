@@ -16,8 +16,8 @@
 - 처리할 폴더: `drafts/<slug>/` (title.txt, body.txt, tags.txt, meta.json, image_brief.md, status.json, images/)
 
 [1단계: 사진]
-- `image_brief.md`를 읽고 지시한 개수·파일 이름대로 `drafts/<slug>/images/`에 저장한다(thumb.png, img1.png ...).
-- 스타일과 금지 사항을 지킨다: 실제 사람 얼굴·실제 병원·브랜드·제품 로고 금지, 사진 안에 문구·의학적 주장·수치·가짜 차트·전후 비교 금지, 자극적인 부위 묘사 금지.
+- `image_brief.md`를 읽고 이미지 총 5장(thumb.png, img1.png~img4.png)을 만든다. 기존 발행 글처럼 본문의 각 주제를 설명하는 이미지로 구성한다.
+- 기존 발행 글의 하늘색·남색 의료 인포그래픽 스타일을 따른다. 한글 설명과 수치는 본문 및 출처와 대조하고 오탈자를 확인한다. 실제 사람 얼굴·실제 병원·브랜드·제품 로고, 확인되지 않은 주장·수치·가짜 차트·전후 비교, 자극적인 부위 묘사는 금지한다.
 - 사진을 직접 만들 수 없으면 `images/PROMPTS.md`에 사진별 프롬프트만 적고 state를 `blocked`로 두고 멈춘다.
 - 다 만들면 status.json의 `codex.images_done`을 true, state를 `images_done`으로 바꾸고 history에 시각을 추가한다(KST).
 
@@ -27,6 +27,7 @@
 - 제목에 `title.txt`를 넣는다.
 - 본문에 `body.txt`를 넣는다. 문장은 한 글자도 고치지 않는다. 소제목은 `meta.json`의 headings를 따른다: level 2는 에디터의 소제목 서식, level 3은 굵게. 소제목이 아닌 줄은 본문 서식으로 둔다. 빈 줄 구분은 유지한다.
 - `body.txt`의 URL은 링크가 되게 두되 문구를 바꾸지 않는다.
+- 관련 글 2개는 네이버 링크 미리보기 블록으로 넣고, 참고 자료 URL은 원문 그대로 유지한다.
 - 사진은 `image_brief.md`가 정한 위치(해당 소제목 아래 첫 문단이 끝난 뒤)에 넣고, 대체 텍스트를 제안대로 넣는다. thumb.png는 대표 이미지로 맨 위에 둔다.
 - 태그는 에디터가 임시저장에 태그를 받으면 `tags.txt`대로 넣고, 아니면 `codex.tags_entered`를 false로 둔다.
 - 카테고리는 건드리지 않는다(내가 발행 때 고른다).
@@ -41,4 +42,5 @@
 2. status.json: state를 `draft_saved`, `codex.draft_saved`를 true, history에 시각(KST)과 by `codex`를 추가한다. queue.csv의 해당 행 state와 updated(KST)를 같이 고친다.
 3. `drafts/<slug>/images/`, `drafts/<slug>/status.json`, `drafts/queue.csv`만 커밋하고 푸시한다. 커밋 메시지: `draft: <slug> 사진 추가·임시저장`
 4. 나에게 보고한다: 만든 사진 파일 이름, 임시저장 시각, 태그를 넣었는지, 막힌 점.
+- 저장본에서 이미지가 정상 표시되는지 확인한 뒤 로컬 이미지 파일은 삭제해 용량을 관리할 수 있다. 프롬프트와 상태 기록은 남긴다.
 ```
