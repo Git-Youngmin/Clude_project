@@ -1,29 +1,35 @@
 {
- "slug": "lumbar_spinal_stenosis",
- "state": "ready_for_codex",
- "history": [
-  {
-   "state": "ready_for_codex",
-   "at": "2026-11-02 12:16",
-   "by": "claude"
-  },
-  {
-   "state": "blocked",
-   "at": "2026-11-02 12:29",
-   "by": "codex",
-   "note": "네이버 편집기에 11:57 작성 중이던 글 복구 확인창이 표시되어 기존 글과 구분할 수 없음. 사용자가 기존 작성 내용을 확인하고 정리해야 함."
-  },
-  {
-   "state": "ready_for_codex",
-   "at": "2026-11-02 12:32",
-   "by": "claude",
-   "note": "차단 원인(복구 확인창)은 CODEX_TASK 규칙(취소하고 진행)으로 해결된 것으로 처리. 사용자 확인이 따로 필요 없음"
+  "slug": "lumbar_spinal_stenosis",
+  "state": "blocked",
+  "history": [
+    {
+      "state": "ready_for_codex",
+      "at": "2026-11-02 12:16",
+      "by": "claude"
+    },
+    {
+      "state": "blocked",
+      "at": "2026-11-02 12:29",
+      "by": "codex",
+      "note": "네이버 편집기에 11:57 작성 중이던 글 복구 확인창이 표시되어 기존 글과 구분할 수 없음. 사용자가 기존 작성 내용을 확인하고 정리해야 함."
+    },
+    {
+      "state": "ready_for_codex",
+      "at": "2026-11-02 12:32",
+      "by": "claude",
+      "note": "차단 원인(복구 확인창)은 CODEX_TASK 규칙(취소하고 진행)으로 해결된 것으로 처리. 사용자 확인이 따로 필요 없음"
+    },
+    {
+      "state": "blocked",
+      "at": "2026-11-02 18:38",
+      "by": "codex",
+      "note": "이미지 검수: img2의 척추 단면 및 신경 압박 해부학적 묘사를 원고와 근거만으로 정확하게 검증할 수 없어 검토 또는 교체 필요. 네이버 임시저장 미진행."
+    }
+  ],
+  "codex": {
+    "images_done": false,
+    "draft_saved": false,
+    "tags_entered": null,
+    "notes": "이미지 검수: img2의 척추 단면 및 신경 압박 해부학적 묘사를 원고와 근거만으로 정확하게 검증할 수 없어 검토 또는 교체 필요. 네이버 임시저장 미진행."
   }
- ],
- "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
- }
 }
