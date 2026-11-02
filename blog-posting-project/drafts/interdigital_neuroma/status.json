@@ -1,17 +1,29 @@
 {
- "slug": "interdigital_neuroma",
- "state": "ready_for_codex",
- "history": [
-  {
-   "state": "ready_for_codex",
-   "at": "2026-11-02 11:22",
-   "by": "claude"
+  "slug": "interdigital_neuroma",
+  "state": "draft_saved",
+  "history": [
+    {
+      "state": "ready_for_codex",
+      "at": "2026-11-02 11:22",
+      "by": "claude"
+    },
+    {
+      "state": "images_done",
+      "at": "2026-11-02T11:30:46+09:00",
+      "by": "codex"
+    },
+    {
+      "state": "draft_saved",
+      "at": "2026-11-02T11:35:00+09:00",
+      "by": "codex"
+    }
+  ],
+  "codex": {
+    "images_done": true,
+    "draft_saved": true,
+    "tags_entered": false,
+    "notes": "제목·본문·태그 문장 수정 없음. 에디터 소제목 7개·굵게 11개 적용. 이미지 4장 지정 위치에 삽입, thumb.png 대표 설정 및 4장 AI 활용 표시. 별도 ALT 입력란은 확인하지 못해 제안 문구를 각 사진 설명에 입력했으며 ALT 속성 연동은 미확인. 발행 화면은 열지 않아 태그는 입력하지 않음. 저장본을 재열어 제목·본문 50개 비어 있지 않은 줄·사진 위치를 확인함. NBSP와 빈 줄을 정규화한 본문 FNV-1a 값 15328dcc가 body.txt와 일치. 임시저장 시각은 목록에 표시된 분 단위 기록.",
+    "draft_saved_at": "2026-11-02T11:35:00+09:00",
+    "verified_at": "2026-11-02T11:37:07+09:00"
   }
- ],
- "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
- }
 }
