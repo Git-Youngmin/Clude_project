@@ -1,0 +1,144 @@
+{
+ "slug": "cataract_surgery_cost",
+ "source_post": "posts/cataract_surgery_cost_naver.txt",
+ "title": "백내장 수술 비용 2026년 기준, 단초점 렌즈는 건강보험이 되고 다초점 렌즈는 병원마다 값이 다릅니다",
+ "title_candidates": [
+  "백내장 수술 비용 2026년 기준, 단초점 렌즈는 건강보험이 되고 다초점 렌즈는 병원마다 값이 다릅니다",
+  "백내장 수술 비용, 건강보험 통계의 건당 진료비는 131만 원이지만 다초점 렌즈는 따로 계산됩니다",
+  "백내장 수술 비용 상담 전에 확인할 것, 렌즈 종류와 병원 종류별 본인부담",
+  "백내장 수술 비용 실비 될까, 단초점과 다초점 렌즈에서 갈리는 지급 기준 (2026년 기준)",
+  "백내장 수술 다초점 렌즈 가격, 심평원 조회에서 70만 원대부터 600만 원까지 갈렸습니다"
+ ],
+ "tags": [
+  "#백내장수술비용",
+  "#백내장수술",
+  "#다초점렌즈",
+  "#백내장실비",
+  "#인공수정체"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "백내장 수술 비용에서 건강보험이 되는 부분과 안 되는 부분은 어디일까",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "단초점 렌즈는 건강보험이 적용되고 다초점 렌즈는 비급여입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "건강보험 통계의 건당 진료비는 131만 원으로 보도됐습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "건강보험이 되는 수술의 본인부담은 병원 종류별로 얼마나 다를까",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "입원은 총액의 20%, 외래는 의원 30%에서 상급종합병원 60%까지입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "비율과 별개로 식대와 비급여는 따로 계산됩니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "다초점 렌즈 값은 병원마다 얼마나 다를까",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "심평원 조회에서 다초점 계열 렌즈 한 항목은 70만 원대부터 600만 원까지였습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "다초점 렌즈가 모든 면에서 단초점보다 낫다고 평가되지는 않았습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "백내장 수술비는 실손보험으로 얼마나 돌려받을 수 있을까",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "2023년 정비방안은 단초점 렌즈 수술의 증빙 부담을 줄이기로 했습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "입원보험금은 입원 필요성 증빙이 필요하고 다초점 렌즈는 위 완화 조건에 없습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "상황별로 무엇을 확인할지",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "내가 어느 경우인지에 따라 확인할 항목이 달라집니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "노안수술 비용 서울 안과 의원 20곳, 렌즈 가격이 70만 원부터 580만 원까지 갈렸습니다",
+   "url": "https://blog.naver.com/hym980610/224434201145"
+  },
+  {
+   "title": "실손보험 청구 서류 없이 하는 법, 참여 병원 확인부터 하세요",
+   "url": "https://blog.naver.com/hym980610/224430650219"
+  }
+ ],
+ "references": [
+  {
+   "title": "백내장 - 눈 장애 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%EB%88%88-%EC%9E%A5%EC%95%A0/%EB%B0%B1%EB%82%B4%EC%9E%A5/%EB%B0%B1%EB%82%B4%EC%9E%A5"
+  },
+  {
+   "title": "본인일부부담금(입원·외래 본인부담률) - 국민건강보험공단",
+   "url": "https://www.nhis.or.kr/static/html/wbma/c/wbmac0103.html"
+  },
+  {
+   "title": "백내장 실손보험금 지급기준 정비 추진(2023.12.28) - 금융위원회 보도참고",
+   "url": "https://www.fsc.go.kr/no010101/81357?curPage=2"
+  },
+  {
+   "title": "지난해 가장 많이 받은 수술은 '백내장'…제왕절개 10% 증가(2026.8.31) - SBS Biz",
+   "url": "https://biz.sbs.co.kr/amp/article/20000331738"
+  },
+  {
+   "title": "NECA \"백내장 수술시 다초점 인공수정체 단초점과 큰 차이 없어\"(2023.11.9) - 의학신문",
+   "url": "http://www.bosa.co.kr/news/articleView.html?idxno=2209597"
+  },
+  {
+   "title": "비급여 진료비용 정보 - 건강보험심사평가원 (2026년 10월 7일 조회, 항목 목록은 11월 3일 확인)",
+   "url": "https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000"
+  }
+ ],
+ "generated": "2026-11-03 13:18"
+}
