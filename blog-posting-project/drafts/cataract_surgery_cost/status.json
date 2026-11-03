@@ -1,17 +1,72 @@
 {
- "slug": "cataract_surgery_cost",
- "state": "ready_for_codex",
- "history": [
-  {
-   "state": "ready_for_codex",
-   "at": "2026-11-03 13:18",
-   "by": "claude"
+  "slug": "cataract_surgery_cost",
+  "state": "draft_saved",
+  "history": [
+    {
+      "state": "ready_for_codex",
+      "at": "2026-11-03 13:18",
+      "by": "claude"
+    },
+    {
+      "state": "images_done",
+      "at": "2026-11-03 13:45",
+      "by": "codex"
+    },
+    {
+      "state": "draft_saved",
+      "at": "2026-11-03 13:53",
+      "by": "codex",
+      "note": "2026-11-03 13:53 KST 임시저장 1건 저장 완료. 편집기 새로고침 후 동일 제목·13:51 저장본을 불러와 검증하고 13:53에 최종 저장. 본문 문구는 공백과 카드로 변환한 관련 글 URL만 제외한 4210자 FNV-1a 3713241123 원고 일치. 본문 각 주제 끝 인포그래픽5장, img1 대표, 네이버 소제목8개·하위 소제목 굵게, 원문 문단간격, 서로 다른 관련 글 카드2개 세로배치. 재열람 후 이미지5장 로딩·위치·AI활용 체크 전부 확인. img2 의원 30% 모든지역 표기 교정, img4 전후비교를 중립 문서 그림으로 교체. 태그 입력 영역이 임시저장 편집기에 없어 미입력(tags.txt 그대로 발행 시 입력 필요). 별도 대체텍스트 UI 확인 불가. 사용자 최종 검토: 본문의 다초점 렌즈가 완화 조건에 들어 있지 않다는 표현이 고령자·종합병원 조건과 어떻게 관계되는지 확인 필요. 가격 조회 시점·보험 적용 현황·의학적 설명은 발행 전 사용자 최종 검토 대상. 본문·제목·태그 문구 변경 안 함. 발행·예약·공개설정 변경 안 함. 복구 확인창 없이 빈 편집기에서 시작. 브라우저 클립보드 접근 요청을 거절하고 관련 글 URL을 수동 입력하여 카드 생성."
+    }
+  ],
+  "codex": {
+    "images_done": true,
+    "draft_saved": true,
+    "tags_entered": false,
+    "notes": "2026-11-03 13:53 KST 임시저장 1건 저장 완료. 편집기 새로고침 후 동일 제목·13:51 저장본을 불러와 검증하고 13:53에 최종 저장. 본문 문구는 공백과 카드로 변환한 관련 글 URL만 제외한 4210자 FNV-1a 3713241123 원고 일치. 본문 각 주제 끝 인포그래픽5장, img1 대표, 네이버 소제목8개·하위 소제목 굵게, 원문 문단간격, 서로 다른 관련 글 카드2개 세로배치. 재열람 후 이미지5장 로딩·위치·AI활용 체크 전부 확인. img2 의원 30% 모든지역 표기 교정, img4 전후비교를 중립 문서 그림으로 교체. 태그 입력 영역이 임시저장 편집기에 없어 미입력(tags.txt 그대로 발행 시 입력 필요). 별도 대체텍스트 UI 확인 불가. 사용자 최종 검토: 본문의 다초점 렌즈가 완화 조건에 들어 있지 않다는 표현이 고령자·종합병원 조건과 어떻게 관계되는지 확인 필요. 가격 조회 시점·보험 적용 현황·의학적 설명은 발행 전 사용자 최종 검토 대상. 본문·제목·태그 문구 변경 안 함. 발행·예약·공개설정 변경 안 함. 복구 확인창 없이 빈 편집기에서 시작. 브라우저 클립보드 접근 요청을 거절하고 관련 글 URL을 수동 입력하여 카드 생성.",
+    "images": [
+      {
+        "file": "img1.png",
+        "sha256": "1b6c059980e954ab00e0f2c3bc057b4189dbdaaa0f8b2425383b75cc640ca3d7"
+      },
+      {
+        "file": "img2.png",
+        "sha256": "5353f044ad3a853607d94b10b6a700605f4cd26ab0857234f0c5ee49b083c6e0"
+      },
+      {
+        "file": "img3.png",
+        "sha256": "f3289b3ac2673cc0b78ce7be53657de62499d97d31d9b7af96331503f4c64413"
+      },
+      {
+        "file": "img4.png",
+        "sha256": "4511fb40f936630903f684eeaa534583868f7760c783c89d75efc1c5461ff28f"
+      },
+      {
+        "file": "img5.png",
+        "sha256": "b7fe2ffa09761a52d3a6d33969df7d2295c8f30f4c1c4886e88459966ca5e4ab"
+      }
+    ],
+    "verification": {
+      "reopened": true,
+      "title_matches": true,
+      "body_matches": true,
+      "body_comparison": "공백과 카드로 변환한 관련 글 URL만 제외한 4210자 FNV-1a 3713241123 일치",
+      "image_count": 5,
+      "images_loaded": true,
+      "image_positions_verified": true,
+      "ai_usage_checked_all": true,
+      "representative": "img1.png",
+      "section_heading_count": 8,
+      "related_card_count": 2,
+      "related_cards_no_duplicate_text": true
+    },
+    "ai_usage_checked": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "naver_draft_identifier": "제목 일치, 임시저장 1건, 2026-11-03 13:53 KST"
   }
- ],
- "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
- }
 }
