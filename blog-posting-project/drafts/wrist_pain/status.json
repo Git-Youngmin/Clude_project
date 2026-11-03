@@ -1,17 +1,67 @@
 {
- "slug": "wrist_pain",
- "state": "ready_for_codex",
- "history": [
-  {
-   "state": "ready_for_codex",
-   "at": "2026-11-03 19:36",
-   "by": "claude"
+  "slug": "wrist_pain",
+  "state": "blocked",
+  "history": [
+    {
+      "state": "ready_for_codex",
+      "at": "2026-11-03 19:36",
+      "by": "claude"
+    },
+    {
+      "state": "images_done",
+      "at": "2026-11-03 21:07",
+      "by": "codex",
+      "note": "세로형 인포그래픽 img1~img5 생성, 한글·본문 일치 및 손 그림 육안 검수. 로컬 이미지 보관."
+    },
+    {
+      "state": "blocked",
+      "at": "2026-11-03 21:07",
+      "by": "codex",
+      "note": "Mac 잠금 상태이며 자동 잠금 해제 실패로 Chrome/네이버 편집기에 접근할 수 없음. 사용자가 Mac을 직접 잠금 해제한 뒤 재개 필요. 이미지 5장 제작·육안 검수 완료; 네이버 업로드·임시저장·대표 이미지·소제목·카드·태그·AI 활용 체크·참고 자료 크기 13 및 저장본 재열람 검증은 미완료. 브라우저 탭은 열지 않았음. 기존 원고 및 사용자 글 변경 없음."
+    }
+  ],
+  "codex": {
+    "images_done": true,
+    "draft_saved": false,
+    "tags_entered": false,
+    "notes": "Mac 잠금 상태이며 자동 잠금 해제 실패로 Chrome/네이버 편집기에 접근할 수 없음. 사용자가 Mac을 직접 잠금 해제한 뒤 재개 필요. 이미지 5장 제작·육안 검수 완료; 네이버 업로드·임시저장·대표 이미지·소제목·카드·태그·AI 활용 체크·참고 자료 크기 13 및 저장본 재열람 검증은 미완료. 브라우저 탭은 열지 않았음. 기존 원고 및 사용자 글 변경 없음.",
+    "images": [
+      {
+        "filename": "img1.png",
+        "path": "/Users/youngminhan/GitHub_connect_project/blog-posting-project/drafts/wrist_pain/images/img1.png",
+        "sha256": "841fb08d64057711c87f0b54a30b4b975145e392d34419216ee1e9d345473f76",
+        "bytes": 1641505,
+        "placement_after": "아픈 위치와 느낌으로 원인을 먼저 나눕니다"
+      },
+      {
+        "filename": "img2.png",
+        "path": "/Users/youngminhan/GitHub_connect_project/blog-posting-project/drafts/wrist_pain/images/img2.png",
+        "sha256": "0b71ac216d497d444fe1900b56f7840314659d38990bf7faa7005422a544ffe8",
+        "bytes": 1576154,
+        "placement_after": "넘어지거나 손을 짚은 뒤 아픈 손목은 골절부터 확인합니다"
+      },
+      {
+        "filename": "img3.png",
+        "path": "/Users/youngminhan/GitHub_connect_project/blog-posting-project/drafts/wrist_pain/images/img3.png",
+        "sha256": "212f49c4b10037c13fde471994003b34437b1ce817f0cb44a8538ee887882306",
+        "bytes": 1620132,
+        "placement_after": "이런 신호가 있으면 기다리지 말고 진료를 받습니다"
+      },
+      {
+        "filename": "img4.png",
+        "path": "/Users/youngminhan/GitHub_connect_project/blog-posting-project/drafts/wrist_pain/images/img4.png",
+        "sha256": "bd0d587d69d571bf289ceda097dc45777240c4276c8be65356e197c7c48f9f43",
+        "bytes": 1726545,
+        "placement_after": "상황별로 무엇을 확인할지"
+      },
+      {
+        "filename": "img5.png",
+        "path": "/Users/youngminhan/GitHub_connect_project/blog-posting-project/drafts/wrist_pain/images/img5.png",
+        "sha256": "19c57587e6f52bdb7dc7b10868f7651224d610c6c2cae59e6e589c3ea1ebace4",
+        "bytes": 1619627,
+        "placement_after": "자주 묻는 질문"
+      }
+    ],
+    "ai_usage_checked_all": false
   }
- ],
- "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
- }
 }
