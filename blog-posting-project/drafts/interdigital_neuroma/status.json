@@ -1,41 +1,47 @@
 {
-  "slug": "interdigital_neuroma",
-  "state": "draft_saved",
-  "history": [
-    {
-      "state": "ready_for_codex",
-      "at": "2026-11-02 11:22",
-      "by": "claude"
-    },
-    {
-      "state": "images_done",
-      "at": "2026-11-02T11:30:46+09:00",
-      "by": "codex"
-    },
-    {
-      "state": "draft_saved",
-      "at": "2026-11-02T11:35:00+09:00",
-      "by": "codex"
-    },
-    {
-      "state": "draft_saved",
-      "at": "2026-11-02T11:44:46+09:00",
-      "by": "codex",
-      "note": "이미지 5장과 관련 글 미리보기 수정"
-    },
-    {
-      "state": "draft_saved",
-      "at": "2026-11-02T11:56:24+09:00",
-      "by": "codex",
-      "note": "사용자 피드백 반영, 5장 이미지 재제작 및 구간 끝 배치"
-    }
-  ],
-  "codex": {
-    "images_done": true,
-    "draft_saved": true,
-    "tags_entered": false,
-    "notes": "세로형 상세 인포그래픽 5장을 증상·원인·구분·치료·FAQ 구간의 설명 뒤에 배치했고 첫 이미지를 대표로 지정. 사용자가 수정한 관련 글 카드 2개 유지. 태그 미입력. 각 이미지 별도 대체 텍스트는 미입력. 이미지 파일은 저장소에 보관하지 않고 프롬프트 기록 유지.",
-    "draft_saved_at": "2026-11-02T11:56:24+09:00",
-    "verified_at": "2026-11-02T11:37:07+09:00"
+ "slug": "interdigital_neuroma",
+ "state": "published",
+ "history": [
+  {
+   "state": "ready_for_codex",
+   "at": "2026-11-02 11:22",
+   "by": "claude"
+  },
+  {
+   "state": "images_done",
+   "at": "2026-11-02T11:30:46+09:00",
+   "by": "codex"
+  },
+  {
+   "state": "draft_saved",
+   "at": "2026-11-02T11:35:00+09:00",
+   "by": "codex"
+  },
+  {
+   "state": "draft_saved",
+   "at": "2026-11-02T11:44:46+09:00",
+   "by": "codex",
+   "note": "이미지 5장과 관련 글 미리보기 수정"
+  },
+  {
+   "state": "draft_saved",
+   "at": "2026-11-02T11:56:24+09:00",
+   "by": "codex",
+   "note": "사용자 피드백 반영, 5장 이미지 재제작 및 구간 끝 배치"
+  },
+  {
+   "state": "published",
+   "at": "2026-11-03 18:30",
+   "by": "claude",
+   "note": "글 목록 캡처(11/3 18:25)와 find_published 검색으로 발행 확인"
   }
+ ],
+ "codex": {
+  "images_done": true,
+  "draft_saved": true,
+  "tags_entered": false,
+  "notes": "세로형 상세 인포그래픽 5장을 증상·원인·구분·치료·FAQ 구간의 설명 뒤에 배치했고 첫 이미지를 대표로 지정. 사용자가 수정한 관련 글 카드 2개 유지. 태그 미입력. 각 이미지 별도 대체 텍스트는 미입력. 이미지 파일은 저장소에 보관하지 않고 프롬프트 기록 유지.",
+  "draft_saved_at": "2026-11-02T11:56:24+09:00",
+  "verified_at": "2026-11-02T11:37:07+09:00"
+ }
 }
