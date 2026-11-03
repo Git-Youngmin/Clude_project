@@ -1,6 +1,6 @@
 {
   "slug": "wrist_pain",
-  "state": "blocked",
+  "state": "draft_saved",
   "history": [
     {
       "state": "ready_for_codex",
@@ -18,13 +18,19 @@
       "at": "2026-11-03 21:07",
       "by": "codex",
       "note": "Mac 잠금 상태이며 자동 잠금 해제 실패로 Chrome/네이버 편집기에 접근할 수 없음. 사용자가 Mac을 직접 잠금 해제한 뒤 재개 필요. 이미지 5장 제작·육안 검수 완료; 네이버 업로드·임시저장·대표 이미지·소제목·카드·태그·AI 활용 체크·참고 자료 크기 13 및 저장본 재열람 검증은 미완료. 브라우저 탭은 열지 않았음. 기존 원고 및 사용자 글 변경 없음."
+    },
+    {
+      "state": "draft_saved",
+      "at": "2026-11-03 21:32",
+      "by": "codex",
+      "note": "Mac 접근 오류 해소 후 사용자 지시에 따라 재개. 기존 이미지 5장 재사용. 제목·본문 원문 행 일치, 주제 끝 이미지 배치·img1 대표·소제목 7개·하위 소제목 굵기·관련 글 카드 2개 세로 배치·이미지별 AI 체크·참고 자료 본문 서식 크기 13을 저장본 재열람 검증. 태그는 임시저장 화면에서 제공되지 않아 미입력; 사용자 발행 시 입력 필요. 발행·예약·공개 설정 변경 없음."
     }
   ],
   "codex": {
     "images_done": true,
-    "draft_saved": false,
+    "draft_saved": true,
     "tags_entered": false,
-    "notes": "Mac 잠금 상태이며 자동 잠금 해제 실패로 Chrome/네이버 편집기에 접근할 수 없음. 사용자가 Mac을 직접 잠금 해제한 뒤 재개 필요. 이미지 5장 제작·육안 검수 완료; 네이버 업로드·임시저장·대표 이미지·소제목·카드·태그·AI 활용 체크·참고 자료 크기 13 및 저장본 재열람 검증은 미완료. 브라우저 탭은 열지 않았음. 기존 원고 및 사용자 글 변경 없음.",
+    "notes": "Mac 접근 오류 해소 후 사용자 지시에 따라 재개. 기존 이미지 5장 재사용. 제목·본문 원문 행 일치, 주제 끝 이미지 배치·img1 대표·소제목 7개·하위 소제목 굵기·관련 글 카드 2개 세로 배치·이미지별 AI 체크·참고 자료 본문 서식 크기 13을 저장본 재열람 검증. 태그는 임시저장 화면에서 제공되지 않아 미입력; 사용자 발행 시 입력 필요. 발행·예약·공개 설정 변경 없음.",
     "images": [
       {
         "filename": "img1.png",
@@ -62,6 +68,26 @@
         "placement_after": "자주 묻는 질문"
       }
     ],
-    "ai_usage_checked_all": false
+    "ai_usage_checked_all": true,
+    "verification": {
+      "reopened": true,
+      "title_matches": true,
+      "body_matches": true,
+      "body_comparison": "재열람 AX의 전체 원고 행 일치; 관련 글 URL은 카드로 변환",
+      "image_count": 5,
+      "images_loaded": true,
+      "image_positions_verified": true,
+      "representative": "img1.png",
+      "ai_usage_checked_all": true,
+      "ai_usage_verification": "재열람 후 .se-content button.se-set-ai-mark-button-toggle.se-is-selected 검색 5건",
+      "section_heading_count": 7,
+      "subheading_bold_count": 8,
+      "related_card_count": 2,
+      "related_cards_vertical": true,
+      "related_cards_no_duplicate_text": true,
+      "reference_font_size": 13,
+      "reference_body_style": true
+    },
+    "saved_at_kst": "2026-11-03 21:32"
   }
 }
