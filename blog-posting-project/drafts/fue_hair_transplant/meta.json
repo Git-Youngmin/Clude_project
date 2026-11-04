@@ -1,0 +1,134 @@
+{
+ "slug": "fue_hair_transplant",
+ "source_post": "posts/fue_hair_transplant_naver.txt",
+ "title": "비절개 모발이식, 흉터가 없는 수술은 아니고 점 모양 흉터가 남으며 한 번에 얻을 수 있는 모낭에 한계가 있습니다",
+ "title_candidates": [
+  "비절개 모발이식, 흉터가 없는 수술은 아니고 점 모양 흉터가 남으며 한 번에 얻을 수 있는 모낭에 한계가 있습니다",
+  "비절개 모발이식과 절개 모발이식 차이, 흉터 모양과 한 번에 채취할 수 있는 모수가 다릅니다",
+  "비절개 모발이식 흉터, 선 모양 대신 점 모양이 흩어져 남고 모낭 하나에 흉터 하나가 생깁니다",
+  "비절개 모발이식 전에 확인할 것, 후두부 채취 계획과 의사의 경험에 따라 결과가 갈립니다",
+  "비절개 모발이식이 맞는 경우, 적은 모수와 짧은 머리를 원할 때 고려하는 기준"
+ ],
+ "tags": [
+  "#비절개모발이식",
+  "#모발이식",
+  "#절개모발이식",
+  "#모발이식흉터",
+  "#탈모"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "비절개 모발이식과 절개 모발이식은 무엇이 다를까",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "모낭을 하나씩 뽑으면 비절개, 띠 모양으로 잘라내면 절개입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "채취 방식만 다르고 이식 단계는 같습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "흉터는 어떻게 남을까",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "절개는 선 모양 흉터 하나, 비절개는 점 모양 흉터가 흩어집니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "비절개도 흉터가 없는 수술은 아닙니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "한 번에 얼마나 옮기고 결과는 무엇이 좌우할까",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "비절개는 한 번에 얻을 수 있는 모낭 수에 한계가 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "모낭이 잘리거나 마르면 자라지 않을 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "후두부를 어떻게 관리하는지가 결과를 가릅니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "상황별로 무엇을 확인할지",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "내 사정에 맞춰 상담에서 이렇게 확인합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "모발이식 비용 얼마, 모수별 전국 평균과 병원별 가격 차이 정리",
+   "url": "https://blog.naver.com/hym980610/224434503100"
+  },
+  {
+   "title": "정수리 탈모 원인, 이마선이 뒤로 밀리는지에 따라 남성형·여성형으로 나뉩니다",
+   "url": "https://blog.naver.com/hym980610/224443627168"
+  }
+ ],
+ "references": [
+  {
+   "title": "탈모 - 서울대학교병원 의학정보",
+   "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AA000231"
+  },
+  {
+   "title": "탈모증(Alopecia) - 서울아산병원 질환백과",
+   "url": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=32465"
+  },
+  {
+   "title": "탈모증(탈모) - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%ED%94%BC%EB%B6%80-%EC%A7%88%ED%99%98/%EB%AA%A8%EB%B0%9C-%EC%A7%88%ED%99%98/%ED%83%88%EB%AA%A8%EC%A6%9D-%ED%83%88%EB%AA%A8"
+  },
+  {
+   "title": "Is FUE Scarless? - ISHRS(국제모발이식외과학회)",
+   "url": "https://ishrs.org/is-fue-scarless/"
+  },
+  {
+   "title": "COMPARISON BETWEEN STRIP HARVESTING AND FOLLICULAR UNIT EXTRACTION: A FAIR AND BALANCED VIEW - ISHRS(2010년 작성, 2023년 갱신)",
+   "url": "https://ishrs.org/comparison-between-strip-harvesting-fue-part-3/"
+  },
+  {
+   "title": "비급여 진료비용 정보 - 건강보험심사평가원 (2026년 10월 7일 조회)",
+   "url": "https://www.hira.or.kr/npay/index.do?pgmid=HIRAA030009000000"
+  }
+ ],
+ "generated": "2026-11-04 13:25"
+}
