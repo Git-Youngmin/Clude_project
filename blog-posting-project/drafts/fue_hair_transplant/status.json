@@ -1,17 +1,76 @@
 {
- "slug": "fue_hair_transplant",
- "state": "ready_for_codex",
- "history": [
-  {
-   "state": "ready_for_codex",
-   "at": "2026-11-04 13:25",
-   "by": "claude"
+  "slug": "fue_hair_transplant",
+  "state": "draft_saved",
+  "history": [
+    {
+      "state": "ready_for_codex",
+      "at": "2026-11-04 13:25",
+      "by": "claude"
+    },
+    {
+      "state": "images_done",
+      "at": "2026-11-04 15:05",
+      "by": "codex",
+      "note": "1:1 정사각형 이미지 5장 생성 및 한글·원고 대조 완료"
+    },
+    {
+      "state": "draft_saved",
+      "at": "2026-11-04 15:12",
+      "by": "codex",
+      "note": "15:08 저장본 새 편집기에서 재열람. 원문 전체 행·이미지5 위치·대표1·AI5·소제목7·굵은하위8·세로카드2·참고자료12항목 크기13 검증. 이후 종료 전 재저장."
+    }
+  ],
+  "codex": {
+    "images_done": true,
+    "draft_saved": true,
+    "tags_entered": false,
+    "notes": "원고 그대로 유지. 2010년 비교 자료의 현재 기술 적용 여부, 모수·모낭 단위와 손상률, 단일 의원 비용 사례는 최종 사용자 검토 필요. 이전 노안수술 글에서 확인한 참고자료13 규칙 재사용. 태그 입력란은 임시저장에 없어 미입력. 발행 UI 미사용. 작업 탭 종료 완료. 저장 후 닫기 경고는 저장 완료 확인 후 종료.",
+    "images": [
+      {
+        "filename": "img5.png",
+        "path": "/Users/youngminhan/GitHub_connect_project/blog-posting-project/drafts/fue_hair_transplant/images/img5.png",
+        "sha256": "4b8c4aeda6c9fa249600859c214925eca408bcc784ac6fde64cf021f102e1ca8"
+      },
+      {
+        "filename": "img4.png",
+        "path": "/Users/youngminhan/GitHub_connect_project/blog-posting-project/drafts/fue_hair_transplant/images/img4.png",
+        "sha256": "d70b488e24a92ba944882b7f4d82a2c98f3b94c0874af83e54317c892dd44118"
+      },
+      {
+        "filename": "img3.png",
+        "path": "/Users/youngminhan/GitHub_connect_project/blog-posting-project/drafts/fue_hair_transplant/images/img3.png",
+        "sha256": "1327134a4641249d4bad523443233c5ef4224ad7b712daf9e1f3dc93745ee83e"
+      },
+      {
+        "filename": "img2.png",
+        "path": "/Users/youngminhan/GitHub_connect_project/blog-posting-project/drafts/fue_hair_transplant/images/img2.png",
+        "sha256": "3ff7ac3eb812e81f892913c6ed90dd3804101a82ea3aa5a67520ec0e69e39457"
+      },
+      {
+        "filename": "img1.png",
+        "path": "/Users/youngminhan/GitHub_connect_project/blog-posting-project/drafts/fue_hair_transplant/images/img1.png",
+        "sha256": "03d25ae04439eab7170d832f79ac52119027310749af58959f8e93f791bc0e35"
+      }
+    ],
+    "saved_at": "2026-11-04 15:12",
+    "verification": {
+      "reopened": true,
+      "title_matches": true,
+      "body_matches": true,
+      "image_count": 5,
+      "images_loaded": true,
+      "image_positions_verified": true,
+      "representative": "img1.png",
+      "ai_usage_checked_all": true,
+      "ai_usage_verification": "Reopened native screenshots image1~5 show green checked toggles",
+      "section_heading_count": 7,
+      "subheading_bold_count": 8,
+      "related_card_count": 2,
+      "related_cards_vertical": true,
+      "related_cards_no_duplicate_text": true,
+      "reference_font_size": 13,
+      "reference_body_style": true,
+      "all_reference_paragraphs_13px": true
+    }
   }
- ],
- "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
- }
 }
