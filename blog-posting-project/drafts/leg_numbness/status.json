@@ -1,0 +1,17 @@
+{
+ "slug": "leg_numbness",
+ "state": "ready_for_codex",
+ "history": [
+  {
+   "state": "ready_for_codex",
+   "at": "2026-11-07 01:14",
+   "by": "claude"
+  }
+ ],
+ "codex": {
+  "images_done": false,
+  "draft_saved": false,
+  "tags_entered": null,
+  "notes": ""
+ }
+}

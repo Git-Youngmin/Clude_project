@@ -1,0 +1,106 @@
+{
+ "slug": "leg_numbness",
+ "source_post": "posts/leg_numbness_naver.txt",
+ "title": "다리 저림, 저린 모양으로 허리·말초신경·혈관 원인을 먼저 구분하세요",
+ "title_candidates": [
+  "다리 저림, 한쪽이고 허리에서 내려오면 신경, 발끝부터 둔해지면 말초신경, 걸을 때 아프면 혈관부터 구분하세요",
+  "다리 저림, 저린 모양으로 허리·말초신경·혈관 원인을 먼저 구분하세요",
+  "다리 저림 원인, 걸으면 종아리가 아프다 쉬면 풀리는 것은 허리가 아니라 혈관 문제일 수도 있습니다",
+  "다리 저림 병원 가는 기준, 대소변 조절이 안 되거나 다리가 갑자기 차가워지면 기다리지 마세요",
+  "한쪽 다리 저림과 발 저림, 저린 위치에 따라 의심하는 질환이 다릅니다"
+ ],
+ "tags": [
+  "#다리저림",
+  "#좌골신경통",
+  "#말초신경병증",
+  "#말초동맥질환",
+  "#간헐적파행"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "다리 저림은 저린 모양으로 원인 갈래를 먼저 나눕니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "허리에서 한쪽 다리 뒤로 내려오는 저림은 허리 신경을 먼저 봅니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "발끝부터 감각이 둔해지고 따끔거리면 말초신경 문제를 봅니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "걸을 때 다리 근육이 아프다가 쉬면 사라지면 혈관 문제도 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "이런 신호가 있으면 기다리지 말고 진료를 받습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "대소변 조절 이상, 갑자기 차가워지는 다리, 감각을 못 느끼는 발이 있는 경우입니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "상황별로 무엇을 확인할지",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "내 저림이 어디에 가까운지에 따라 먼저 볼 것이 다릅니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "척추관협착증, 걷다 쉬면 다리 저림이 풀리고 허리를 숙이면 편해지는 것이 특징입니다",
+   "url": "https://blog.naver.com/hym980610/224462711236"
+  },
+  {
+   "title": "종아리 통증 원인, 근육·정맥·혈관·신경을 구분하는 순서",
+   "url": "https://blog.naver.com/hym980610/224438432364"
+  }
+ ],
+ "references": [
+  {
+   "title": "좌골신경통 - 뼈, 관절, 근육 장애 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%EB%BC%88-%EA%B4%80%EC%A0%88-%EA%B7%BC%EC%9C%A1-%EC%9E%A5%EC%95%A0/%ED%97%88%EB%A6%AC-%EB%B0%8F-%EB%AA%A9-%ED%86%B5%EC%A6%9D/%EC%A2%8C%EA%B3%A8%EC%8B%A0%EA%B2%BD%ED%86%B5"
+  },
+  {
+   "title": "다발신경병증 - 뇌, 척수, 신경 장애 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%EB%87%8C-%EC%B2%99%EC%88%98-%EC%8B%A0%EA%B2%BD-%EC%9E%A5%EC%95%A0/%EB%A7%90%EC%B4%88-%EC%8B%A0%EA%B2%BD-%EB%B0%8F-%EA%B4%80%EB%A0%A8-%EC%A7%88%ED%99%98/%EB%8B%A4%EB%B0%9C%EC%8B%A0%EA%B2%BD%EB%B3%91%EC%A6%9D"
+  },
+  {
+   "title": "말초 동맥 질환 - 심장 및 혈관 장애 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%EC%8B%AC%EC%9E%A5-%EB%B0%8F-%ED%98%88%EA%B4%80-%EC%9E%A5%EC%95%A0/%EB%A7%90%EC%B4%88-%EB%8F%99%EB%A7%A5-%EC%9E%A5%EC%95%A0/%EB%A7%90%EC%B4%88-%EB%8F%99%EB%A7%A5-%EC%A7%88%ED%99%98"
+  },
+  {
+   "title": "좌골신경통 - 국가건강정보포털 - 질병관리청",
+   "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3512"
+  }
+ ],
+ "generated": "2026-11-07 01:14"
+}
