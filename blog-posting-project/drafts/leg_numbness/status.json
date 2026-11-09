@@ -1,76 +1,82 @@
 {
-  "slug": "leg_numbness",
-  "state": "draft_saved",
-  "history": [
-    {
-      "state": "ready_for_codex",
-      "at": "2026-11-07 01:14",
-      "by": "claude"
-    },
-    {
-      "state": "images_done",
-      "at": "2026-11-09T16:17:54.587581+09:00",
-      "by": "codex"
-    },
-    {
-      "state": "draft_saved",
-      "at": "2026-11-09T16:23:02.705638+09:00",
-      "by": "codex"
-    }
-  ],
-  "codex": {
-    "images_done": true,
-    "draft_saved": true,
-    "tags_entered": false,
-    "notes": "원고 유지. AI 해부학 그림은 설명용이며 최종 사용자 검토 필요. 복구 확인창 취소 후 빈 편집기 확인하고 제목·시각이 일치하는 유일한 저장본 재개. 태그는 발행 시 tags.txt대로 입력 필요. 16:14 작성중 글 복구 확인창은 취소했으며 빈 편집기를 확인한 후 16:20 저장본을 목록에서 다시 열어 검증함.",
-    "images": [
-      {
-        "filename": "img1.png",
-        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/manual-leg-numbness/blog-posting-project/drafts/leg_numbness/images/img1.png",
-        "sha256": "b307fe4ab4f6fffd8fbfe6b2bc6229fafb10361e82538f6c529ae831eb63e5c9"
-      },
-      {
-        "filename": "img2.png",
-        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/manual-leg-numbness/blog-posting-project/drafts/leg_numbness/images/img2.png",
-        "sha256": "4c91d65780c70057b76a337935e2a11990a9775fc1bf64ceaff27400d740449b"
-      },
-      {
-        "filename": "img3.png",
-        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/manual-leg-numbness/blog-posting-project/drafts/leg_numbness/images/img3.png",
-        "sha256": "8c4639ae9859f87bb1d77a244f771d33aa8773fd1700b3959766cc7026cf15df"
-      },
-      {
-        "filename": "img4.png",
-        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/manual-leg-numbness/blog-posting-project/drafts/leg_numbness/images/img4.png",
-        "sha256": "ef12861d084797c20a2ac54ec45e17a9b4fa32f09a5360bd6f31cef5d8ad8ce3"
-      },
-      {
-        "filename": "img5.png",
-        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/manual-leg-numbness/blog-posting-project/drafts/leg_numbness/images/img5.png",
-        "sha256": "cbe3dbfa27dcddad3251a26a0bcb3b9fe199df734f59c60eab3f64c51799ecee"
-      }
-    ],
-    "verification": {
-      "reopened": true,
-      "title_matches": true,
-      "body_matches": true,
-      "body_comparison": "Reopened native AX lines match original manuscript; related title/URL pairs represented by two unique cards",
-      "image_count": 5,
-      "images_loaded": true,
-      "image_positions_verified": true,
-      "representative": "img1.png",
-      "ai_usage_checked_all": true,
-      "ai_usage_verification": "Reopened native screenshots showed green checked image1,5,2,3,4 toggles",
-      "native_heading_count": 6,
-      "subheading_bold_count": 5,
-      "related_card_count": 2,
-      "related_cards_vertical": true,
-      "related_cards_no_duplicate_text": true,
-      "reference_font_size": 13,
-      "reference_body_style": true,
-      "image_heading_blank_line_verified": true,
-      "square_images": true
-    },
-    "saved_at": "2026-11-09T16:23:02.705638+09:00"
+ "slug": "leg_numbness",
+ "state": "published",
+ "history": [
+  {
+   "state": "ready_for_codex",
+   "at": "2026-11-07 01:14",
+   "by": "claude"
+  },
+  {
+   "state": "images_done",
+   "at": "2026-11-09T16:17:54.587581+09:00",
+   "by": "codex"
+  },
+  {
+   "state": "draft_saved",
+   "at": "2026-11-09T16:23:02.705638+09:00",
+   "by": "codex"
+  },
+  {
+   "state": "published",
+   "at": "2026-11-09 14:40",
+   "by": "claude",
+   "note": "사용자 발행 확인(11/9). find_published로 주소 등록 224470465751. Codex 임시저장 기록 없이 사용자가 직접 올린 것으로 보임"
   }
+ ],
+ "codex": {
+  "images_done": true,
+  "draft_saved": true,
+  "tags_entered": false,
+  "notes": "원고 유지. AI 해부학 그림은 설명용이며 최종 사용자 검토 필요. 복구 확인창 취소 후 빈 편집기 확인하고 제목·시각이 일치하는 유일한 저장본 재개. 태그는 발행 시 tags.txt대로 입력 필요. 16:14 작성중 글 복구 확인창은 취소했으며 빈 편집기를 확인한 후 16:20 저장본을 목록에서 다시 열어 검증함.",
+  "images": [
+   {
+    "filename": "img1.png",
+    "path": "/Users/youngminhan/.codex/blog_draft/worktrees/manual-leg-numbness/blog-posting-project/drafts/leg_numbness/images/img1.png",
+    "sha256": "b307fe4ab4f6fffd8fbfe6b2bc6229fafb10361e82538f6c529ae831eb63e5c9"
+   },
+   {
+    "filename": "img2.png",
+    "path": "/Users/youngminhan/.codex/blog_draft/worktrees/manual-leg-numbness/blog-posting-project/drafts/leg_numbness/images/img2.png",
+    "sha256": "4c91d65780c70057b76a337935e2a11990a9775fc1bf64ceaff27400d740449b"
+   },
+   {
+    "filename": "img3.png",
+    "path": "/Users/youngminhan/.codex/blog_draft/worktrees/manual-leg-numbness/blog-posting-project/drafts/leg_numbness/images/img3.png",
+    "sha256": "8c4639ae9859f87bb1d77a244f771d33aa8773fd1700b3959766cc7026cf15df"
+   },
+   {
+    "filename": "img4.png",
+    "path": "/Users/youngminhan/.codex/blog_draft/worktrees/manual-leg-numbness/blog-posting-project/drafts/leg_numbness/images/img4.png",
+    "sha256": "ef12861d084797c20a2ac54ec45e17a9b4fa32f09a5360bd6f31cef5d8ad8ce3"
+   },
+   {
+    "filename": "img5.png",
+    "path": "/Users/youngminhan/.codex/blog_draft/worktrees/manual-leg-numbness/blog-posting-project/drafts/leg_numbness/images/img5.png",
+    "sha256": "cbe3dbfa27dcddad3251a26a0bcb3b9fe199df734f59c60eab3f64c51799ecee"
+   }
+  ],
+  "verification": {
+   "reopened": true,
+   "title_matches": true,
+   "body_matches": true,
+   "body_comparison": "Reopened native AX lines match original manuscript; related title/URL pairs represented by two unique cards",
+   "image_count": 5,
+   "images_loaded": true,
+   "image_positions_verified": true,
+   "representative": "img1.png",
+   "ai_usage_checked_all": true,
+   "ai_usage_verification": "Reopened native screenshots showed green checked image1,5,2,3,4 toggles",
+   "native_heading_count": 6,
+   "subheading_bold_count": 5,
+   "related_card_count": 2,
+   "related_cards_vertical": true,
+   "related_cards_no_duplicate_text": true,
+   "reference_font_size": 13,
+   "reference_body_style": true,
+   "image_heading_blank_line_verified": true,
+   "square_images": true
+  },
+  "saved_at": "2026-11-09T16:23:02.705638+09:00"
+ }
 }

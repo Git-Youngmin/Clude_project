@@ -1,0 +1,127 @@
+{
+ "slug": "cervical_disc",
+ "source_post": "posts/cervical_disc_naver.txt",
+ "title": "목디스크 증상, 뒷목 통증에 팔과 손가락 저림이 이어지면 목 신경 문제부터 의심하세요",
+ "title_candidates": [
+  "목디스크 증상, 뒷목 통증에 팔과 손가락 저림이 이어지면 목 신경 문제부터 의심하세요",
+  "목디스크 증상과 병원 가는 기준, 팔다리 힘이 빠지거나 걸음이 불안하면 기다리지 마세요",
+  "목디스크, 대부분 수술 없이 지켜보지만 수술을 고려하는 기준은 따로 있습니다",
+  "목디스크 초기증상, 뒷목이 뻐근한 것과 팔이 저린 것은 의미가 다릅니다",
+  "팔 저림이 목디스크 때문인지 가슴이나 손목 문제인지 구분하는 기준"
+ ],
+ "tags": [
+  "#목디스크",
+  "#목디스크증상",
+  "#경추추간판탈출증",
+  "#팔저림",
+  "#목통증"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "목디스크 증상은 목 통증에 팔과 손 증상이 더해지는 모양입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "목만 아플 때와 팔까지 내려갈 때는 의미가 다릅니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "저림, 감각 이상, 힘 빠짐이 함께 나타나기도 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "팔과 어깨 증상이 목이 아닌 곳에서 올 수도 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "이런 신호가 있으면 기다리지 말고 진료를 받습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "팔다리 힘이 떨어지거나 대소변 조절이 어려운 경우입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "신호가 없어도 통증이 심하면 하루 안에 진료를 받습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "병원에서는 이렇게 확인하고 대부분 수술 없이 지켜봅니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "진찰로 눌리는 신경을 먼저 찾고 영상 검사로 확인합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "초기에는 약물과 물리치료로 변화를 지켜봅니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "일상에서는 목에 가는 부담을 줄입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "자세와 베개부터 점검합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "운동은 목에 무리가 가지 않는 선에서 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "손목터널증후군, 밤에 엄지부터 넷째 손가락 일부가 저려 깨고 새끼손가락은 괜찮다면 의심하세요",
+   "url": "https://blog.naver.com/hym980610/224460547720"
+  },
+  {
+   "title": "왼쪽 어깨 통증 원인, 어깨 문제가 대부분이지만 심장 신호가 섞인 경우가 있습니다",
+   "url": "https://blog.naver.com/hym980610/224437364765"
+  }
+ ],
+ "references": [
+  {
+   "title": "경추 수핵 탈출증 - 의학정보 - 서울대학교병원",
+   "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AA000138"
+  },
+  {
+   "title": "경추 추간판 탈출증(Cervical HIVD) - 질환백과 - 서울아산병원",
+   "url": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=31869"
+  },
+  {
+   "title": "목 통증 - 뼈, 관절, 근육 장애 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%EB%BC%88-%EA%B4%80%EC%A0%88-%EA%B7%BC%EC%9C%A1-%EC%9E%A5%EC%95%A0/%ED%97%88%EB%A6%AC-%EB%B0%8F-%EB%AA%A9-%ED%86%B5%EC%A6%9D/%EB%AA%A9-%ED%86%B5%EC%A6%9D"
+  }
+ ],
+ "generated": "2026-11-09 23:35"
+}
