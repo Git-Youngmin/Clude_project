@@ -1,6 +1,6 @@
 {
   "slug": "fue_hair_transplant",
-  "state": "draft_saved",
+  "state": "published",
   "history": [
     {
       "state": "ready_for_codex",
@@ -18,6 +18,12 @@
       "at": "2026-11-04 15:12",
       "by": "codex",
       "note": "15:08 저장본 새 편집기에서 재열람. 원문 전체 행·이미지5 위치·대표1·AI5·소제목7·굵은하위8·세로카드2·참고자료12항목 크기13 검증. 이후 종료 전 재저장."
+    },
+    {
+      "state": "published",
+      "at": "2026-11-09 14:20",
+      "by": "claude",
+      "note": "사용자 발행 확인(11/9). find_published로 주소 등록 224464782391, 발행일 11/4(시각 미상). 태그는 발행 화면에서 사용자가 입력"
     }
   ],
   "codex": {
