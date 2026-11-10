@@ -1,17 +1,23 @@
 {
  "slug": "cervical_disc",
- "state": "ready_for_codex",
+ "state": "blocked",
  "history": [
   {
    "state": "ready_for_codex",
    "at": "2026-11-09 23:35",
    "by": "claude"
+  },
+  {
+   "state": "blocked",
+   "at": "2026-11-10 09:57",
+   "by": "codex",
+   "note": "Mac 잠금으로 네이버 편집기 접근 불가. Mac 잠금 해제 후 재개 필요."
   }
  ],
  "codex": {
   "images_done": false,
   "draft_saved": false,
   "tags_entered": null,
-  "notes": ""
+  "notes": "Mac 잠금으로 네이버 편집기 접근 불가. Mac 잠금 해제 후 재개 필요."
  }
 }
