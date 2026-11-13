@@ -1,6 +1,6 @@
 {
   "slug": "cervical_disc",
-  "state": "blocked",
+  "state": "draft_saved",
   "history": [
     {
       "state": "ready_for_codex",
@@ -18,13 +18,19 @@
       "at": "2026-11-12 15:40",
       "by": "codex",
       "note": "네이버에서 제목·원고 본문 부분 초안 임시저장 1개 확인. 이미지 5장, 소제목, 크기, 카드, AI 표시는 미완료. 서식 선택 위치 불일치로 마지막 MSD URL이 30으로 표시되어 수정·재검증 필요. 기존 저장본을 제목으로 식별해 재개하고 새 글 생성 금지."
+    },
+    {
+      "state": "draft_saved",
+      "at": "2026-11-13 16:42",
+      "by": "codex",
+      "note": "기존 부분 임시저장본 수정 완료 후 새 편집 세션에서 재개봉 검증"
     }
   ],
   "codex": {
     "images_done": true,
-    "draft_saved": false,
-    "tags_entered": null,
-    "notes": "네이버에서 제목·원고 본문 부분 초안 임시저장 1개 확인. 이미지 5장, 소제목, 크기, 카드, AI 표시는 미완료. 서식 선택 위치 불일치로 마지막 MSD URL이 30으로 표시되어 수정·재검증 필요. 기존 저장본을 제목으로 식별해 재개하고 새 글 생성 금지.",
+    "draft_saved": true,
+    "tags_entered": false,
+    "notes": "기존 초안에 이미지 5장 업로드 및 AI 활용 체크, 첫 이미지 대표, 소제목 7개·하위 굵게 9개, 본문19·참고자료13, 세로 관련 카드 2개 적용. 새 세션 재개봉 후 확인. 사진 아래 여백 시각 확인; 빈 본문 문단 수는 별도 계수하지 않음. 이미지 대체텍스트 미입력. 태그는 발행 화면을 열지 않아 미입력: #목디스크 #목디스크증상 #경추추간판탈출증 #팔저림 #목통증. 의학적 최종 판단은 사용자 검토.",
     "images": [
       {
         "filename": "img1.png",
@@ -46,6 +52,25 @@
         "filename": "img5.png",
         "sha256": "e4076aff0ef8e20b5caadbf5fb5d6dcaad6ce6be242c7c4f28e0a96113fe14f9"
       }
-    ]
+    ],
+    "verification": {
+      "reopened": true,
+      "title_matches": true,
+      "body_lines_present": true,
+      "image_count": 5,
+      "image_positions_verified": true,
+      "ai_usage_checked_all": true,
+      "ai_usage_reopened_green_checks": true,
+      "native_level2_count": 7,
+      "level3_bold_count": 9,
+      "body_faq_size_samples": 19,
+      "references_title_and_url_size_samples": 13,
+      "reference_last_url_body_style": true,
+      "related_card_count": 2,
+      "raw_duplicate_related_urls": 0,
+      "visual_image_heading_spacing": true,
+      "exact_empty_paragraph_count": "not independently counted",
+      "medical_final_review": "user review pending"
+    }
   }
 }
