@@ -30,15 +30,15 @@
 | 99 | 손가락 마디 통증, 아침에 1시간 넘게 뻣뻣하고 양손이 대칭으로 붓는다면 류마티스를 확인하세요 | `finger_joint_pain_naver.txt` | 통증 시리즈 | 9 | Y | published |
 | 105 | 오십견 증상, 내 힘으로도 남이 도와도 팔이 올라가지 않으면 회전근개 문제와 구분하세요 | `frozen_shoulder_naver.txt` | 통증 시리즈 | 3 | Y | published |
 | 106 | 고관절 통증 원인, 걸을 때 사타구니가 아프고 절뚝거리거나 양반다리가 안 되면 관절 문제부터 확인하세요 | `hip_joint_pain_naver.txt` | 통증 시리즈 | 6 | Y | published |
-| 108 | 아킬레스건염, 뒤꿈치 뒤쪽 힘줄이 아침에 뻣뻣하고 활동할수록 아프면 의심하고 파열과 족저근막염을 구분하세요 | `achilles_tendinitis_naver.txt` | 통증 시리즈 | 6 | Y | written |
+| 108 | 아킬레스건염, 뒤꿈치 뒤쪽 힘줄이 아침에 뻣뻣하고 활동할수록 아프면 의심하고 파열과 족저근막염을 구분하세요 | `achilles_tendinitis_naver.txt` | 통증 시리즈 | 6 | Y | published |
 | 109 | 무지외반증, 변형이 심하다고 모두 수술하는 것은 아니고 통증과 불편 정도가 치료 방향을 정합니다 | `hallux_valgus_naver.txt` | 통증 시리즈 | 4 | Y | written |
-| 110 | 손목터널증후군, 밤에 엄지부터 넷째 손가락 일부가 저려 깨고 새끼손가락은 괜찮다면 의심하세요 | `carpal_tunnel_syndrome_naver.txt` | 통증 시리즈 | 6 | Y | written |
+| 110 | 손목터널증후군, 밤에 엄지부터 넷째 손가락 일부가 저려 깨고 새끼손가락은 괜찮다면 의심하세요 | `carpal_tunnel_syndrome_naver.txt` | 통증 시리즈 | 6 | Y | published |
 | 111 | 족저근막염, 아침 첫발에 뒤꿈치 안쪽이 아프고 움직이면 줄어드는 것이 특징이며 대부분 수술 없이 회복합니다 | `plantar_fasciitis_naver.txt` | 통증 시리즈 | 4 | Y | written |
-| 112 | 지간신경종, 걸을 때 앞발바닥이 타는 듯 찌릿하고 신발을 벗으면 풀리면 의심하세요 | `interdigital_neuroma_naver.txt` | 통증 시리즈 | 4 | Y | written |
-| 113 | 척추관협착증, 걷다 쉬면 다리 저림이 풀리고 허리를 숙이면 편해지는 것이 특징입니다 | `lumbar_spinal_stenosis_naver.txt` | 통증 시리즈 | 4 | Y | written |
-| 115 | 손목 통증, 엄지 쪽이 쑤시면 건초염이나 골절, 손가락이 저리면 손목터널증후군부터 구분하세요 | `wrist_pain_naver.txt` | 통증 시리즈 | 6 | N | written |
-| 117 | 다리 저림, 저린 모양으로 허리·말초신경·혈관 원인을 먼저 구분하세요 | `leg_numbness_naver.txt` | 통증 시리즈 | 4 | N | written |
-| 118 | 목디스크 증상, 뒷목 통증에 팔과 손가락 저림이 이어지면 목 신경 문제부터 의심하세요 | `cervical_disc_naver.txt` | 통증 시리즈 | 3 | N | written |
+| 112 | 지간신경종, 걸을 때 앞발바닥이 타는 듯 찌릿하고 신발을 벗으면 풀리면 의심하세요 | `interdigital_neuroma_naver.txt` | 통증 시리즈 | 4 | Y | published |
+| 113 | 척추관협착증, 걷다 쉬면 다리 저림이 풀리고 허리를 숙이면 편해지는 것이 특징입니다 | `lumbar_spinal_stenosis_naver.txt` | 통증 시리즈 | 4 | Y | published |
+| 115 | 손목 통증, 엄지 쪽이 쑤시면 건초염이나 골절, 손가락이 저리면 손목터널증후군부터 구분하세요 | `wrist_pain_naver.txt` | 통증 시리즈 | 6 | N | published |
+| 117 | 다리 저림, 저린 모양으로 허리·말초신경·혈관 원인을 먼저 구분하세요 | `leg_numbness_naver.txt` | 통증 시리즈 | 4 | N | published |
+| 118 | 목디스크 증상, 뒷목 통증에 팔과 손가락 저림이 이어지면 목 신경 문제부터 의심하세요 | `cervical_disc_naver.txt` | 통증 시리즈 | 3 | N | published |
 
 ## 질환·증상·생활건강 (26편)
 
@@ -67,8 +67,8 @@
 | 92 | 독감 예방접종 비용, 무료 대상 밖 성인은 병원 평균 3만 원대이고 지역별로 30% 차이 납니다 | `flu_vaccine_cost_naver.txt` |  | 3 | Y | published |
 | 93 | 독감 증상, 감기와 다른 점과 타미플루 48시간 기준을 정리했습니다 | `flu_symptom_naver.txt` |  | 5 | Y | published |
 | 104 | 이석증 증상, 눕거나 돌아누울 때 1분 안에 멈추는 어지럼이면 의심하고 뇌졸중 신호와 구분하세요 | `vertigo_bppv_otolith_naver.txt` |  | 3 | Y | published |
-| 107 | 겨드랑이 멍울, 아프고 붉으면 감염 쪽이고 지름 2cm가 넘거나 단단해 안 움직이면 진료를 받으세요 | `armpit_lump_naver.txt` |  | 6 | Y | written |
-| 114 | 백내장 수술 비용 2026년 기준, 단초점 렌즈는 건강보험이 되고 다초점 렌즈는 병원마다 값이 다릅니다 | `cataract_surgery_cost_naver.txt` | 시력교정 시리즈 | 6 | Y | written |
+| 107 | 겨드랑이 멍울, 아프고 붉으면 감염 쪽이고 지름 2cm가 넘거나 단단해 안 움직이면 진료를 받으세요 | `armpit_lump_naver.txt` |  | 6 | Y | published |
+| 114 | 백내장 수술 비용 2026년 기준, 단초점 렌즈는 건강보험이 되고 다초점 렌즈는 병원마다 값이 다릅니다 | `cataract_surgery_cost_naver.txt` | 시력교정 시리즈 | 6 | Y | published |
 | 119 | 대상포진 증상, 몸 한쪽에 띠 모양으로 따갑고 물집이 생기면 의심하고 눈 주변이면 바로 진료받으세요 | `shingles_symptoms_naver.txt` |  | 3 | N | written |
 
 ## 제도·정책·서류 (12편)
@@ -114,7 +114,7 @@
 | 66 | 탈모약 먹은 지 한 달인데 머리가 더 빠져요, 언제까지 지켜봐야 할까 | `hairloss_shedding_naver.txt` | 탈모 시리즈 | 4 | Y | published |
 | 98 | 여성 미녹시딜, 같은 5%라도 액제는 쓰면 안 되고 폼은 여성 용법이 따로 있습니다 | `women_minoxidil_naver.txt` | 탈모 시리즈 | 5 | Y | published |
 | 102 | 정수리 탈모 원인, 이마선이 뒤로 밀리는지에 따라 남성형·여성형으로 먼저 나뉩니다 | `crown_hair_loss_naver.txt` | 탈모 시리즈 | 5 | Y | published |
-| 116 | 비절개 모발이식, 흉터가 없는 수술은 아니고 점 모양 흉터가 남으며 한 번에 얻을 수 있는 모낭에 한계가 있습니다 | `fue_hair_transplant_naver.txt` | 탈모 시리즈 | 6 | N | written |
+| 116 | 비절개 모발이식, 흉터가 없는 수술은 아니고 점 모양 흉터가 남으며 한 번에 얻을 수 있는 모낭에 한계가 있습니다 | `fue_hair_transplant_naver.txt` | 탈모 시리즈 | 6 | N | published |
 
 ## 영양제·성분 (8편)
 

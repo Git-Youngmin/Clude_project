@@ -1,4 +1,4 @@
-﻿log_no,url,title,date,time,file,match
+log_no,url,title,date,time,file,match
 224430654477,https://blog.naver.com/hym980610/224430654477,"실손보험 갱신 보험료 오를 때 해지하기 전에 확인할 것, 해지하면 되돌릴 수 없습니다",2026-10-03,23:31,silson_renewal_cancel_naver.txt,manual
 224430650219,https://blog.naver.com/hym980610/224430650219,"실손보험 청구 서류 없이 하는 법, 참여 병원 확인부터 하세요",2026-10-03,23:25,silson24_claim_naver.txt,manual
 224430182321,https://blog.naver.com/hym980610/224430182321,"도수치료 실비 청구, 2026년 7월부터 얼마나 돌려받을까",2026-10-03,20:50,manual_therapy_insurance_naver.txt,manual
@@ -96,19 +96,20 @@
 224441473791,https://blog.naver.com/hym980610/224441473791,"손가락 마디 통증, 아침에 1시간 넘게 뻣뻣하고 양손이 대칭으로 붓는다면 류마티스를 확인하세요",2026-10-14,16:30,finger_joint_pain_naver.txt,manual
 224442298957,https://blog.naver.com/hym980610/224442298957,"한미약품 에페 가격, 첫 4주 공급가 12만 9,800원이고 환자 부담은 병원마다 다릅니다",2026-10-15,12:09,hanmi_efae_price_naver.txt,manual
 224441922313,https://blog.naver.com/hym980610/224441922313,"사랑니 발치 비용 얼마, 심평원 통계로 본 매복 정도별 평균 비용",2026-10-15,16:30,wisdom_tooth_extraction_cost_naver.txt,manual
-224443627168,https://blog.naver.com/hym980610/224443627168,"정수리 탈모 원인, 이마선이 뒤로 밀리는지에 따라 남성형·여성형으로 나뉩니다",2026-10-16,12:59,crown_hair_loss_naver.txt,1.23
+224443627168,https://blog.naver.com/hym980610/224443627168,"정수리 탈모 원인, 이마선이 뒤로 밀리는지에 따라 남성형·여성형으로 나뉩니다",2026-10-16,12:59,crown_hair_loss_naver.txt,manual
 224445369117,https://blog.naver.com/hym980610/224445369117,"이석증 증상, 눕거나 돌아누울 때 1분 안에 멈추는 어지럼이면 의심하고 뇌졸중 신호와 구분하세요",2026-10-18,12:30,vertigo_bppv_otolith_naver.txt,manual
-224445028561,https://blog.naver.com/hym980610/224445028561,"세금 계산기 7개 직접 만들었습니다, 퇴직금·취득세·양도세·중개수수료 한곳에서 확인하세요",2026-10-19,07:00,k_taxcal_calculators_intro_naver.txt,1.4
-224454091271,https://blog.naver.com/hym980610/224454091271,"오십견 증상, 내 힘으로도 남이 도와도 팔이 올라가지 않으면 회전근개 문제와 구분하세요",2026-10-26,13:45,frozen_shoulder_naver.txt,1.4
+224445028561,https://blog.naver.com/hym980610/224445028561,"세금 계산기 7개 직접 만들었습니다, 퇴직금·취득세·양도세·중개수수료 한곳에서 확인하세요",2026-10-19,07:00,k_taxcal_calculators_intro_naver.txt,manual
+224454091271,https://blog.naver.com/hym980610/224454091271,"오십견 증상, 내 힘으로도 남이 도와도 팔이 올라가지 않으면 회전근개 문제와 구분하세요",2026-10-26,13:45,frozen_shoulder_naver.txt,manual
 224454647070,https://blog.naver.com/hym980610/224454647070,"고관절 통증 원인, 걸을 때 사타구니가 아프고 절뚝거리거나 양반다리가 안 되면 관절 문제부터 확인하세요",2026-10-27,06:30,hip_joint_pain_naver.txt,manual
-224457447072,https://blog.naver.com/hym980610/224457447072,"겨드랑이 멍울, 아프고 붉으면 감염 쪽이고 지름 2cm가 넘거나 단단해 안 움직이면 진료를 받으세요",2026-10-29,09:13,armpit_lump_naver.txt,manual
+224457447072,https://blog.naver.com/hym980610/224457447072,"겨드랑이 멍울, 아프고 붉으면 감염 쪽이고 지름 2cm가 넘거나 단단해 안 움직이면 진료를 받으세요",2026-10-29,09:13,armpit_lump_naver.txt,1.4
 224458208163,https://blog.naver.com/hym980610/224458208163,"무지외반증과 엄지발가락 통증, 관절이 빨갛게 붓고 매우 아프면 감염성 관절염이나 통풍을 먼저 확인하세요",2026-10-29,20:44,hallux_valgus_naver.txt,manual
-224458219106,https://blog.naver.com/hym980610/224458219106,"아킬레스건염, 뒤꿈치 뒤쪽 힘줄이 아침에 뻣뻣하고 활동할수록 아프면 의심하고 파열과 족저근막염을 구분하세요",2026-10-30,08:30,achilles_tendinitis_naver.txt,manual
-224460547720,https://blog.naver.com/hym980610/224460547720,"손목터널증후군, 밤에 엄지부터 넷째 손가락 일부가 저려 깨고 새끼손가락은 괜찮다면 의심하세요",2026-11-01,08:20,carpal_tunnel_syndrome_naver.txt,manual
+224458219106,https://blog.naver.com/hym980610/224458219106,"아킬레스건염, 뒤꿈치 뒤쪽 힘줄이 아침에 뻣뻣하고 활동할수록 아프면 의심하고 파열과 족저근막염을 구분하세요",2026-10-30,08:30,achilles_tendinitis_naver.txt,1.4
+224460547720,https://blog.naver.com/hym980610/224460547720,"손목터널증후군, 밤에 엄지부터 넷째 손가락 일부가 저려 깨고 새끼손가락은 괜찮다면 의심하세요",2026-11-01,08:20,carpal_tunnel_syndrome_naver.txt,1.4
 224461972362,https://blog.naver.com/hym980610/224461972362,"족저근막염 증상, 첫발이 찌르듯 아프다가 걸으면 나아지고 하루가 끝날수록 다시 심해지면 의심하세요",2026-11-02,10:35,plantar_fasciitis_naver.txt,manual
-224463469121,https://blog.naver.com/hym980610/224463469121,"백내장 수술 비용 2026년 기준, 단초점 렌즈는 건강보험이 되고 다초점 렌즈는 병원마다 값이 다릅니다",2026-11-03,,cataract_surgery_cost_naver.txt,api
-224462157741,https://blog.naver.com/hym980610/224462157741,"지간신경종, 걸을 때 앞발바닥이 타는 듯 찌릿하고 신발을 벗으면 풀리면 의심하세요",2026-11-02,,interdigital_neuroma_naver.txt,api
-224462711236,https://blog.naver.com/hym980610/224462711236,"척추관협착증, 걷다 쉬면 다리 저림이 풀리고 허리를 숙이면 편해지는 것이 특징입니다",2026-11-03,,lumbar_spinal_stenosis_naver.txt,api
-224463980785,https://blog.naver.com/hym980610/224463980785,"손목 통증, 엄지 쪽이 쑤시면 건초염이나 골절, 손가락이 저리면 손목터널증후군부터 구분하세요",2026-11-04,,wrist_pain_naver.txt,api
-224464782391,https://blog.naver.com/hym980610/224464782391,"비절개 모발이식, 흉터가 없는 수술은 아니고 점 모양 흉터가 남으며 한 번에 얻을 수 있는 모낭에 한계가 있습니다",2026-11-04,,fue_hair_transplant_naver.txt,api
-224470465751,https://blog.naver.com/hym980610/224470465751,"다리 저림, 저린 모양으로 허리·말초신경·혈관 원인을 먼저 구분하세요",2026-11-09,,leg_numbness_naver.txt,api
+224463469121,https://blog.naver.com/hym980610/224463469121,"백내장 수술 비용 2026년 기준, 단초점 렌즈는 건강보험이 되고 다초점 렌즈는 병원마다 값이 다릅니다",2026-11-03,14:18,cataract_surgery_cost_naver.txt,1.4
+224462157741,https://blog.naver.com/hym980610/224462157741,"지간신경종, 걸을 때 앞발바닥이 타는 듯 찌릿하고 신발을 벗으면 풀리면 의심하세요",2026-11-02,13:13,interdigital_neuroma_naver.txt,1.4
+224462711236,https://blog.naver.com/hym980610/224462711236,"척추관협착증, 걷다 쉬면 다리 저림이 풀리고 허리를 숙이면 편해지는 것이 특징입니다",2026-11-03,06:50,lumbar_spinal_stenosis_naver.txt,1.4
+224463980785,https://blog.naver.com/hym980610/224463980785,"손목 통증, 엄지 쪽이 쑤시면 건초염이나 골절, 손가락이 저리면 손목터널증후군부터 구분하세요",2026-11-04,07:00,wrist_pain_naver.txt,1.4
+224464782391,https://blog.naver.com/hym980610/224464782391,"비절개 모발이식, 흉터가 없는 수술은 아니고 점 모양 흉터가 남으며 한 번에 얻을 수 있는 모낭에 한계가 있습니다",2026-11-04,15:34,fue_hair_transplant_naver.txt,1.4
+224470465751,https://blog.naver.com/hym980610/224470465751,"다리 저림, 저린 모양으로 허리·말초신경·혈관 원인을 먼저 구분하세요",2026-11-09,16:24,leg_numbness_naver.txt,1.4
+224478378606,https://blog.naver.com/hym980610/224478378606,"목디스크 증상, 뒷목 통증에 팔과 손가락 저림이 이어지면 목 신경 문제부터 의심하세요",2026-11-15,23:43,cervical_disc_naver.txt,1.4

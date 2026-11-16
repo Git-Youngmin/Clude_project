@@ -1,6 +1,6 @@
 {
   "slug": "cervical_disc",
-  "state": "draft_saved",
+  "state": "published",
   "history": [
     {
       "state": "ready_for_codex",
@@ -24,6 +24,12 @@
       "at": "2026-11-13 16:42",
       "by": "codex",
       "note": "기존 부분 임시저장본 수정 완료 후 새 편집 세션에서 재개봉 검증"
+    },
+    {
+      "state": "published",
+      "at": "2026-11-16 15:40",
+      "by": "claude",
+      "note": "RSS로 발행 확인: 11/15 23:43, 주소 224478378606. RSS 태그 칸이 비어 있음(발행 때 태그 미입력으로 보임)"
     }
   ],
   "codex": {
