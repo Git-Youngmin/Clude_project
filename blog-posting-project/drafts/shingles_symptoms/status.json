@@ -1,17 +1,70 @@
 {
- "slug": "shingles_symptoms",
- "state": "ready_for_codex",
- "history": [
-  {
-   "state": "ready_for_codex",
-   "at": "2026-11-16 15:22",
-   "by": "claude"
+  "slug": "shingles_symptoms",
+  "state": "blocked",
+  "history": [
+    {
+      "state": "ready_for_codex",
+      "at": "2026-11-16 15:22",
+      "by": "claude"
+    },
+    {
+      "state": "images_done",
+      "at": "2026-11-16 21:10",
+      "by": "codex"
+    },
+    {
+      "state": "blocked",
+      "at": "2026-11-16 21:13",
+      "by": "codex",
+      "note": "작업 도중 Mac 잠금. 잠금 해제 후 기존 작성 중 글 재개 필요."
+    }
+  ],
+  "codex": {
+    "images_done": true,
+    "draft_saved": false,
+    "tags_entered": null,
+    "notes": "Mac이 작업 도중 잠겨 편집 접근 불가. 제목·본문 입력, 본문19/참고자료13 HTML 적용(출처명13 실제 선택 확인), level2 소제목 5개 적용. 이미지 1~3 업로드·AI 체크 확인, 이미지4 업로드 제출 후 표시·AI 체크 미확인, 이미지5 미업로드. 첫 이미지 대표 확인. 관련 글 카드·태그·재개봉 검증 미완료. 명시적 임시저장 버튼 미클릭, 자동저장 표시만 확인(21:12). Mac 잠금 해제 후 이 제목의 작성 중 내용으로 재개하고 새 초안 생성 금지. 작업 탭은 Mac 잠금으로 닫지 못함. 사용자 변경이 있으면 덮어쓰지 말 것.",
+    "images": [
+      {
+        "filename": "img1.png",
+        "sha256": "169a06135d98732d2a330101a36ad6da2098a2affb49afc2ec53f6427c15d0ae"
+      },
+      {
+        "filename": "img2.png",
+        "sha256": "9d8222450f8a92bb9debe46a670c195a01822b8b2c56a9d3756226afa924c799"
+      },
+      {
+        "filename": "img3.png",
+        "sha256": "930b26f20880a9302dc61bf6b181a2b03dee116cf8c425e781acb2a571863a53"
+      },
+      {
+        "filename": "img4.png",
+        "sha256": "233e29dbd1e78bfdb133a4303c7d0d2ab6e537cda0f36c87965550babb35128a"
+      },
+      {
+        "filename": "img5.png",
+        "sha256": "d241dda30772e8822411b768117b15885b7e609e3e0a32fb758a90117f45888b"
+      }
+    ],
+    "verification": {
+      "explicit_draft_save": false,
+      "auto_save_visible": "21:12 KST",
+      "images_uploaded_confirmed": [
+        "img1.png",
+        "img2.png",
+        "img3.png"
+      ],
+      "image4_upload_submitted": true,
+      "ai_checked_confirmed": [
+        "img1.png",
+        "img2.png",
+        "img3.png"
+      ],
+      "representative": "img1.png",
+      "native_level2_applied": 5,
+      "references13_source_name_sample_checked": true,
+      "reopened": false,
+      "task_tab_closed": false
+    }
   }
- ],
- "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
- }
 }
