@@ -1,6 +1,6 @@
 {
   "slug": "alopecia_areata",
-  "state": "blocked",
+  "state": "draft_saved",
   "history": [
     {
       "state": "ready_for_codex",
@@ -12,12 +12,99 @@
       "at": "2026-11-17 15:03",
       "by": "codex",
       "note": "Mac이 잠겨 자동 잠금 해제가 불가능하여 네이버 편집기 사용 불가. Mac을 수동 잠금 해제한 뒤 재개 필요. 원고 입력·이미지 생성·업로드·임시저장 미시작."
+    },
+    {
+      "state": "images_done",
+      "at": "2026-11-17T23:34:28.257337+09:00",
+      "by": "codex"
+    },
+    {
+      "state": "draft_saved",
+      "at": "2026-11-17T23:45:48.693592+09:00",
+      "by": "codex",
+      "note": "임시저장본 재개봉 검증 완료; 의학적 최종 판단 사용자 검토"
     }
   ],
   "codex": {
-    "images_done": false,
-    "draft_saved": false,
-    "tags_entered": null,
-    "notes": "Mac이 잠겨 자동 잠금 해제가 불가능하여 네이버 편집기 사용 불가. Mac을 수동 잠금 해제한 뒤 재개 필요. 원고 입력·이미지 생성·업로드·임시저장 미시작."
+    "images_done": true,
+    "draft_saved": true,
+    "tags_entered": false,
+    "notes": "2026-11-17 사용자 수동 재개. 23:44 KST 최종 임시저장 후 빈 편집기에서 동일 제목 저장본 재개봉. 본문 비어있지 않은 모든 줄·제목 대조 일치(관련글 제목/URL은 카드2개로 대체). 정사각형 이미지5장·AI5개 녹색 체크·첫 대표·소제목7개·관련 카드2개 확인. 본문/FAQ19, level3 굵게19 실제 컨트롤 표본 확인. 참고자료 출처명과 URL 전체 선택13 재확인, URL3개 링크 연결. 이미지1~4 뒤 소제목 앞 한 줄 간격 시각 확인; 빈 문단 정확한 개수는 프로그래밍 계수하지 않음. 태그는 발행 창에 접근하지 않아 미입력, 이미지 대체텍스트 별도 입력은 미완료. 의학적 최종 검토: KDCA 원문 이번 재접속 타임아웃; 원고의 재발 예방·멜라닌 설명 및 국내 JAK 허가/급여는 사용자 확인 필요. 문구 수정 없음. 잘못 선택된 이전 글 이미지1회는 즉시 제거했고 저장본에는 원형탈모5장만 확인. 작업 탭 닫음.",
+    "images": [
+      {
+        "file": "img1.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/alopecia-20261117/blog-posting-project/drafts/alopecia_areata/images/img1.png",
+        "sha256": "9546fc91ac0c2a1c2522a578bafde38210ca33a517bc160d61116f51c56e045b",
+        "size": [
+          1254,
+          1254
+        ],
+        "uploaded": true
+      },
+      {
+        "file": "img2.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/alopecia-20261117/blog-posting-project/drafts/alopecia_areata/images/img2.png",
+        "sha256": "a1dc1ca86a9776672b8650f6d7872cb9f2c153e386912ddb71b216d20a5125c0",
+        "size": [
+          1254,
+          1254
+        ],
+        "uploaded": true
+      },
+      {
+        "file": "img3.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/alopecia-20261117/blog-posting-project/drafts/alopecia_areata/images/img3.png",
+        "sha256": "3842d22eaea43afc807aa7d465e23287665ab764d3973b2c947d3de2b512b8ae",
+        "size": [
+          1254,
+          1254
+        ],
+        "uploaded": true
+      },
+      {
+        "file": "img4.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/alopecia-20261117/blog-posting-project/drafts/alopecia_areata/images/img4.png",
+        "sha256": "87ce14c6cf9c4a7751d67f1cdfea56241f5dc25af3e8fe7d697a759e68440735",
+        "size": [
+          1254,
+          1254
+        ],
+        "uploaded": true
+      },
+      {
+        "file": "img5.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/alopecia-20261117/blog-posting-project/drafts/alopecia_areata/images/img5.png",
+        "sha256": "09623f06203e903cad4107f42d43fc2ab72c833abe8040d60e12536fc1440777",
+        "size": [
+          1254,
+          1254
+        ],
+        "uploaded": true
+      }
+    ],
+    "alt_text_entered": false,
+    "verification": {
+      "title_body_nonempty_lines_match": true,
+      "images_count": 5,
+      "square_images": true,
+      "images_at_section_ends": true,
+      "ai_checks_reopened_all_5": true,
+      "first_image_representative": true,
+      "native_level2_headings": 7,
+      "level3_bold_count": 10,
+      "body_faq_font19_sampled_actual_controls": true,
+      "level3_font19_bold_sampled_actual_controls": true,
+      "reference_all_names_urls_font13_selected_actual_controls": true,
+      "reference_urls_linked_reopened": true,
+      "related_cards_unique_vertical": 2,
+      "image1_4_next_heading_gap_one_line_visually_verified": true,
+      "exact_empty_paragraph_count_programmatically_verified": false,
+      "task_tab_closed": true
+    },
+    "draft_identifier": {
+      "title": "원형탈모, 경계가 또렷한 동그란 탈모반이 갑자기 생기면 자가면역 문제이고 범위에 따라 치료가 달라집니다",
+      "saved_kst": "2026-11-17 23:44",
+      "draft_count": 1
+    }
   }
 }
