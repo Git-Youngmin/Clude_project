@@ -1,17 +1,23 @@
 {
- "slug": "alopecia_areata",
- "state": "ready_for_codex",
- "history": [
-  {
-   "state": "ready_for_codex",
-   "at": "2026-11-17 10:47",
-   "by": "claude"
+  "slug": "alopecia_areata",
+  "state": "blocked",
+  "history": [
+    {
+      "state": "ready_for_codex",
+      "at": "2026-11-17 10:47",
+      "by": "claude"
+    },
+    {
+      "state": "blocked",
+      "at": "2026-11-17 15:03",
+      "by": "codex",
+      "note": "Mac이 잠겨 자동 잠금 해제가 불가능하여 네이버 편집기 사용 불가. Mac을 수동 잠금 해제한 뒤 재개 필요. 원고 입력·이미지 생성·업로드·임시저장 미시작."
+    }
+  ],
+  "codex": {
+    "images_done": false,
+    "draft_saved": false,
+    "tags_entered": null,
+    "notes": "Mac이 잠겨 자동 잠금 해제가 불가능하여 네이버 편집기 사용 불가. Mac을 수동 잠금 해제한 뒤 재개 필요. 원고 입력·이미지 생성·업로드·임시저장 미시작."
   }
- ],
- "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
- }
 }
