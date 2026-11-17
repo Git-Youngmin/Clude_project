@@ -1,6 +1,6 @@
 {
   "slug": "shingles_symptoms",
-  "state": "blocked",
+  "state": "draft_saved",
   "history": [
     {
       "state": "ready_for_codex",
@@ -17,13 +17,19 @@
       "at": "2026-11-16 21:13",
       "by": "codex",
       "note": "작업 도중 Mac 잠금. 잠금 해제 후 기존 작성 중 글 재개 필요."
+    },
+    {
+      "state": "draft_saved",
+      "at": "2026-11-17 10:07",
+      "by": "codex",
+      "note": "기존 작성중 글 재개·이미지5장·카드2개·서식 완성 및 임시저장 재개봉 검증"
     }
   ],
   "codex": {
     "images_done": true,
-    "draft_saved": false,
-    "tags_entered": null,
-    "notes": "Mac이 작업 도중 잠겨 편집 접근 불가. 제목·본문 입력, 본문19/참고자료13 HTML 적용(출처명13 실제 선택 확인), level2 소제목 5개 적용. 이미지 1~3 업로드·AI 체크 확인, 이미지4 업로드 제출 후 표시·AI 체크 미확인, 이미지5 미업로드. 첫 이미지 대표 확인. 관련 글 카드·태그·재개봉 검증 미완료. 명시적 임시저장 버튼 미클릭, 자동저장 표시만 확인(21:12). Mac 잠금 해제 후 이 제목의 작성 중 내용으로 재개하고 새 초안 생성 금지. 작업 탭은 Mac 잠금으로 닫지 못함. 사용자 변경이 있으면 덮어쓰지 말 것.",
+    "draft_saved": true,
+    "tags_entered": false,
+    "notes": "기존 원고 재개 완료. 제목·본문 47문단 공백 제외 지문 일치. 이미지5장, AI5개, 첫 대표, 소제목7개, 카드2개 검증. 본문FAQ19·참고자료13 실제 컨트롤 표본 및 저장된 전체 출처 span 확인. 이미지1~4 다음 빈 본문1개 확인. 복구창 취소 후 빈 화면에서 저장본 재개봉. 태그·대체텍스트 미입력. 의학 정보 최종 판단은 사용자 검토. 발행·예약·공개 설정 변경 없음.",
     "images": [
       {
         "filename": "img1.png",
@@ -47,24 +53,35 @@
       }
     ],
     "verification": {
-      "explicit_draft_save": false,
-      "auto_save_visible": "21:12 KST",
+      "explicit_draft_save": true,
+      "saved_at_kst": "2026-11-17 10:04",
+      "reopened": true,
+      "draft_identifier": "임시저장 글 총1개; 원문 제목 일치; 2026.11.17 10:04",
+      "paragraph_fingerprints_match": 47,
       "images_uploaded_confirmed": [
         "img1.png",
         "img2.png",
-        "img3.png"
+        "img3.png",
+        "img4.png",
+        "img5.png"
       ],
-      "image4_upload_submitted": true,
-      "ai_checked_confirmed": [
-        "img1.png",
-        "img2.png",
-        "img3.png"
-      ],
+      "images_loaded_square_936px": 5,
+      "ai_checked_reopened": 5,
       "representative": "img1.png",
-      "native_level2_applied": 5,
-      "references13_source_name_sample_checked": true,
-      "reopened": false,
-      "task_tab_closed": false
+      "native_level2_applied": 7,
+      "level3_bold_size19": true,
+      "body_faq_controls_size19": true,
+      "references_source_and_url_controls_size13": true,
+      "references_all_nonempty_spans_size13": true,
+      "image1_to4_followed_by_one_empty_body_paragraph": true,
+      "image5_followed_by_disclaimer_then_related_heading": true,
+      "related_vertical_cards": 2,
+      "task_tab_closed": true,
+      "unverified": [
+        "alt text not entered",
+        "tags not entered: temporary-save editor exposes no tags; publication controls not opened"
+      ],
+      "recovery_prompt": "16일 오후 9시 6분 작성중 내용 복구 확인창 취소; 빈 편집기 확인 후 식별된 10:04 임시저장본을 목록에서 열었음"
     }
   }
 }
