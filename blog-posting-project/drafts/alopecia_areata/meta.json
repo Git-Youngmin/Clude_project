@@ -1,0 +1,132 @@
+{
+ "slug": "alopecia_areata",
+ "source_post": "posts/alopecia_areata_naver.txt",
+ "title": "원형탈모, 경계가 또렷한 동그란 탈모반이 갑자기 생기면 자가면역 문제이고 범위에 따라 치료가 달라집니다",
+ "title_candidates": [
+  "원형탈모, 경계가 또렷한 동그란 탈모반이 갑자기 생기면 자가면역 문제이고 범위에 따라 치료가 달라집니다",
+  "원형탈모 원인, 스트레스만의 문제는 아니고 면역 세포가 모낭을 공격하는 자가면역 질환으로 봅니다",
+  "원형탈모 자연 회복, 작은 탈모반은 저절로 좋아지기도 하지만 예후가 나쁜 조건이 있습니다",
+  "원형탈모 치료, 탈모 범위가 작으면 주사와 바르는 약, 넓으면 면역요법과 먹는 약을 고려합니다",
+  "원형탈모인지 다른 탈모인지, 느낌표 모양 모발과 경계가 뚜렷한 탈모반으로 구분하는 법"
+ ],
+ "tags": [
+  "#원형탈모",
+  "#원형탈모원인",
+  "#원형탈모치료",
+  "#원형탈모자연회복",
+  "#자가면역탈모"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "원형탈모는 경계가 뚜렷한 탈모반이 갑자기 생깁니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "동그랗거나 타원형이고 대개 통증이 없습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "가장자리의 느낌표 모양 모발과 손발톱 변화가 단서입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "탈모가 퍼진 범위에 따라 이름이 나뉩니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "원인은 자가면역이고 스트레스만으로 생기지는 않습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "면역 세포가 모낭을 공격하는 반응으로 이해합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "스트레스는 계기가 될 수 있지만 단독 원인은 아닙니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "작은 탈모반은 저절로 좋아지기도 하지만 예후가 나쁜 조건이 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "증상이 가벼우면 치료 없이 회복되기도 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "어린 나이, 넓은 범위, 손발톱 변형, 아토피는 예후가 나쁜 쪽입니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "병원에서는 탈모 범위를 보고 치료를 정합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "모양과 모발 소견으로 진단하고 필요하면 혈액검사를 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "작은 범위는 국소 치료, 넓은 범위는 면역 조절 치료를 고려합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "효과는 수개월 걸리고 바르는 치료만으로는 번짐을 막지 못할 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "정수리 탈모 원인, 이마선이 뒤로 밀리는지에 따라 남성형·여성형으로 나뉩니다",
+   "url": "https://blog.naver.com/hym980610/224443627168"
+  },
+  {
+   "title": "미녹시딜 여자 사용법, 폼은 하루 한 번 1g 최소 3~6개월이 허가 기준입니다",
+   "url": "https://blog.naver.com/hym980610/224440349245"
+  }
+ ],
+ "references": [
+  {
+   "title": "원형 탈모증 - 의학정보 - 서울대학교병원",
+   "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AA000225"
+  },
+  {
+   "title": "원형 탈모증 - 피부 질환 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%ED%94%BC%EB%B6%80-%EC%A7%88%ED%99%98/%EB%AA%A8%EB%B0%9C-%EC%A7%88%ED%99%98/%EC%9B%90%ED%98%95-%ED%83%88%EB%AA%A8%EC%A6%9D"
+  },
+  {
+   "title": "원형탈모 - 국가건강정보포털 - 질병관리청",
+   "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6700"
+  }
+ ],
+ "generated": "2026-11-17 10:47"
+}
