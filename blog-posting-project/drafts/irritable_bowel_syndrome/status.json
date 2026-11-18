@@ -1,17 +1,100 @@
 {
- "slug": "irritable_bowel_syndrome",
- "state": "ready_for_codex",
- "history": [
-  {
-   "state": "ready_for_codex",
-   "at": "2026-11-18 09:41",
-   "by": "claude"
+  "slug": "irritable_bowel_syndrome",
+  "state": "draft_saved",
+  "history": [
+    {
+      "state": "ready_for_codex",
+      "at": "2026-11-18 09:41",
+      "by": "claude"
+    },
+    {
+      "state": "images_done",
+      "at": "2026-11-18T10:06:00.199988+09:00",
+      "by": "codex"
+    },
+    {
+      "state": "draft_saved",
+      "at": "2026-11-18T10:11:02.421576+09:00",
+      "by": "codex"
+    }
+  ],
+  "codex": {
+    "images_done": true,
+    "draft_saved": true,
+    "tags_entered": false,
+    "notes": "2026-11-18 10:08 KST 임시저장 후 빈 편집기에서 저장본 재개봉. 제목·본문 비어있지 않은 46줄 원고 대조 일치(관련 글은 중복 문구 없이 카드2개). 정사각형 이미지5장·AI5개·첫 대표 확인. 본문FAQ19, level3 굵게19, level2 소제목30, 출처명·URL 전체13 실제 컨트롤/DOM 검증. 이미지1~4 뒤 빈 본문 문단 각1개 확인. 태그는 발행 화면에 있어 미입력, 대체텍스트 미입력. 서울대·아산 공식 자료와 이미지 설명 대조. MSD 원문 전체 재검토는 이번 실행에서 미실시; 진단 기준·식이·프로바이오틱스 표현 최종 의학 검토는 사용자에게 요청. 발행·예약·공개설정 변경 없음. 작업 탭 닫음.",
+    "images": [
+      {
+        "file": "img1.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/ibs-20261118/blog-posting-project/drafts/irritable_bowel_syndrome/images/img1.png",
+        "sha256": "91f3b90fe1f2fb6bc4ede761b5522986aeb96c4bba10aea1df09d4117e2b437b",
+        "size": [
+          1254,
+          1254
+        ],
+        "uploaded": true
+      },
+      {
+        "file": "img2.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/ibs-20261118/blog-posting-project/drafts/irritable_bowel_syndrome/images/img2.png",
+        "sha256": "b4ed34cd26ef0822ef37d150ca4ebfceefe7a425ba5615d9737551166d5d8338",
+        "size": [
+          1254,
+          1254
+        ],
+        "uploaded": true
+      },
+      {
+        "file": "img3.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/ibs-20261118/blog-posting-project/drafts/irritable_bowel_syndrome/images/img3.png",
+        "sha256": "99b533f0349bd63d4ae4f161ec668ad873eb69649662e6ee6df37a0e868c1ed1",
+        "size": [
+          1254,
+          1254
+        ],
+        "uploaded": true
+      },
+      {
+        "file": "img4.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/ibs-20261118/blog-posting-project/drafts/irritable_bowel_syndrome/images/img4.png",
+        "sha256": "a98b1d406a62f75d9ccabc5e2c7d0c2c3425523e76ace289883c5a759af32bff",
+        "size": [
+          1254,
+          1254
+        ],
+        "uploaded": true
+      },
+      {
+        "file": "img5.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/ibs-20261118/blog-posting-project/drafts/irritable_bowel_syndrome/images/img5.png",
+        "sha256": "f56bdbd8797c2d561c67bb9a2a3eb48d86ccf2947e86b2181a9b2f79ec7fe9cf",
+        "size": [
+          1254,
+          1254
+        ],
+        "uploaded": true
+      }
+    ],
+    "draft_saved_at": "2026-11-18T10:11:02.421576+09:00",
+    "alt_text_entered": false,
+    "verification": {
+      "title_body_nonempty_lines_match": true,
+      "body_lines": 46,
+      "images_count": 5,
+      "square_images": true,
+      "images_at_section_ends": true,
+      "ai_checks_reopened_all_5": true,
+      "first_image_representative": true,
+      "native_level2_headings": 7,
+      "level3_bold_count": 10,
+      "all_nonempty_body_faq_font19_dom_verified": true,
+      "body_faq_font19_sampled_actual_controls": true,
+      "level3_font19_bold_sampled_actual_controls": true,
+      "all_reference_names_urls_font13_actual_controls": true,
+      "reference_urls_linked_reopened": 3,
+      "related_cards_unique_vertical": 2,
+      "image1_4_gap_exactly_one_empty_body_paragraph_reopened": true,
+      "task_tabs_closed": true
+    }
   }
- ],
- "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
- }
 }
