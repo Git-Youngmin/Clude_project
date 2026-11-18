@@ -1,0 +1,17 @@
+{
+ "slug": "irritable_bowel_syndrome",
+ "state": "ready_for_codex",
+ "history": [
+  {
+   "state": "ready_for_codex",
+   "at": "2026-11-18 09:41",
+   "by": "claude"
+  }
+ ],
+ "codex": {
+  "images_done": false,
+  "draft_saved": false,
+  "tags_entered": null,
+  "notes": ""
+ }
+}
