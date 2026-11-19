@@ -12,12 +12,46 @@
       "at": "2026-11-19T21:01:00.233591+09:00",
       "by": "codex",
       "note": "browser UI inaccessible: cgWindowNotFound"
+    },
+    {
+      "state": "blocked",
+      "at": "2026-11-19T23:08:57.943251+09:00",
+      "by": "codex",
+      "note": "partial draft saved; UI input inaccessible and image3 misplaced"
     }
   ],
   "codex": {
     "images_done": false,
     "draft_saved": false,
-    "tags_entered": null,
-    "notes": "2026-11-19 KST: Chrome 실행 중이나 cua.getApp(com.google.Chrome)이 cgWindowNotFound로 실패. Finder 입력도 cgWindowNotFound로 실패하여 네이버 화면·로그인·편집 상태 확인 불가. Mac 잠금 여부는 확정하지 못함. Chrome 창을 열고 컴퓨터 UI 접근이 가능한 상태로 복구 필요. 이미지 생성·네이버 입력·업로드·임시저장 미시작. 발행 및 공개 설정 변경 없음."
+    "tags_entered": false,
+    "notes": "2026-11-19 KST 재개: 제목/본문 입력, level2 소제목7개와 level3 굵게19 적용. 이미지5장 생성 보존, 이미지1~3 업로드 및 AI 체크 DOM 확인, 첫 대표 확인. 23:05 저장 후 목록1개 확인. 이후 저장 클릭했으나 재개봉 검증 미실시. Chrome native cgWindowNotFound 재발, locator.press 실패, 일부 클릭 기대와 다른 화면(임시저장 목록 대신 라이브러리)으로 안전한 편집 불가. 이미지3이 치료 샴푸 문단의 아연 단어 중간(아/연)에 삽입된 상태: 다음 실행에서 기존 저장본 식별 후 이미지 이동과 문단 복구 필요. 이미지4~5 미업로드, 이미지4 그림에 원고 외 감별진단 목록이 추가되어 재생성/검토 필요. 관련 카드2개 미완료, 이미지 아래 빈줄 미검증, 본문19/참고13 재개봉 실제 컨트롤 검증 미완료, 태그/대체텍스트 미입력. 새 초안 생성 금지, 현재 저장본 제목과 구성 대조 후 재개. Chrome 창/UI 접근 복구 필요. 작업 탭 닫음. 발행하지 않음.",
+    "images": [
+      {
+        "file": "img1.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/seborrheic-20261119/blog-posting-project/drafts/seborrheic_scalp/images/img1.png",
+        "sha256": "49489519582ca09cc0550b66343671e564110031bb6139176b66fe99940bd97a"
+      },
+      {
+        "file": "img2.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/seborrheic-20261119/blog-posting-project/drafts/seborrheic_scalp/images/img2.png",
+        "sha256": "dcd4c6300cdc9bfd1d413400bac4015fdcf9269d59ffddbe9a5f315bb64dc335"
+      },
+      {
+        "file": "img3.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/seborrheic-20261119/blog-posting-project/drafts/seborrheic_scalp/images/img3.png",
+        "sha256": "b08a9dcad4bb9bf1836ae3f922a96d0d2e61203579b0c27bc0fed249eeff7266"
+      },
+      {
+        "file": "img4.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/seborrheic-20261119/blog-posting-project/drafts/seborrheic_scalp/images/img4.png",
+        "sha256": "bac22bdf799bf0f1239d57517b1bf5f0ecda420478c1a806bd3d50a2a7f13a0e"
+      },
+      {
+        "file": "img5.png",
+        "path": "/Users/youngminhan/.codex/blog_draft/worktrees/seborrheic-20261119/blog-posting-project/drafts/seborrheic_scalp/images/img5.png",
+        "sha256": "a22dfc6d0371cab23cf59060e0b9b5d8672eb3a514303a52897b24db4bb4a1b5"
+      }
+    ],
+    "partial_draft_saved": true
   }
 }
