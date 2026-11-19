@@ -1,17 +1,23 @@
 {
- "slug": "seborrheic_scalp",
- "state": "ready_for_codex",
- "history": [
-  {
-   "state": "ready_for_codex",
-   "at": "2026-11-19 18:27",
-   "by": "claude"
+  "slug": "seborrheic_scalp",
+  "state": "blocked",
+  "history": [
+    {
+      "state": "ready_for_codex",
+      "at": "2026-11-19 18:27",
+      "by": "claude"
+    },
+    {
+      "state": "blocked",
+      "at": "2026-11-19T21:01:00.233591+09:00",
+      "by": "codex",
+      "note": "browser UI inaccessible: cgWindowNotFound"
+    }
+  ],
+  "codex": {
+    "images_done": false,
+    "draft_saved": false,
+    "tags_entered": null,
+    "notes": "2026-11-19 KST: Chrome 실행 중이나 cua.getApp(com.google.Chrome)이 cgWindowNotFound로 실패. Finder 입력도 cgWindowNotFound로 실패하여 네이버 화면·로그인·편집 상태 확인 불가. Mac 잠금 여부는 확정하지 못함. Chrome 창을 열고 컴퓨터 UI 접근이 가능한 상태로 복구 필요. 이미지 생성·네이버 입력·업로드·임시저장 미시작. 발행 및 공개 설정 변경 없음."
   }
- ],
- "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
- }
 }
