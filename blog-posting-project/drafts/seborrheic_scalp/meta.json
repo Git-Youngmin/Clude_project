@@ -1,0 +1,132 @@
+{
+ "slug": "seborrheic_scalp",
+ "source_post": "posts/seborrheic_scalp_naver.txt",
+ "title": "지루성두피염, 붉은 두피에 노랗거나 하얀 비늘이 앉고 가려움이 반복되면 의심하고 치료는 약용 샴푸가 중심입니다",
+ "title_candidates": [
+  "지루성두피염, 붉은 두피에 노랗거나 하얀 비늘이 앉고 가려움이 반복되면 의심하고 치료는 약용 샴푸가 중심입니다",
+  "지루성두피염 증상, 비듬과 가려움이 나아졌다 심해지기를 반복하고 가을과 겨울에 더 심해질 수 있습니다",
+  "지루성두피염 원인, 피지와 곰팡이균 반응에 계절과 스트레스가 겹치고 완치보다 조절이 목표입니다",
+  "지루성두피염 샴푸, 약용 성분을 쓰는 횟수는 자료마다 달라 증상 정도에 맞춰 조절합니다",
+  "지루성두피염인지 건선인지, 비늘이 두껍고 떼면 점상 출혈이 있으면 건선부터 구분하세요"
+ ],
+ "tags": [
+  "#지루성두피염",
+  "#지루성두피염증상",
+  "#지루성두피염샴푸",
+  "#지루성두피염치료",
+  "#두피비듬"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "지루성 두피염은 붉은 두피에 비늘과 가려움이 반복되는 병입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "비듬, 붉은 두피, 가려움이 나타나고 중증이면 비늘이 두껍게 앉습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "호전과 악화를 되풀이하고 두피 밖에도 생길 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "건선과 구분하는 단서가 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "원인은 확실하지 않고 피지, 균에 대한 반응, 계절과 스트레스가 거론됩니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "피지선과 곰팡이균에 대한 반응이 후보입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "추운 계절, 스트레스, 피로, 가족력이 악화 요인으로 알려져 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "치료는 약용 샴푸가 중심이고 심하면 바르는 스테로이드를 씁니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "약용 샴푸 성분과 쓰는 횟수는 자료마다 조금 다릅니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "가렵고 붉은 정도가 심하면 바르는 스테로이드를 쓸 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "완치보다 조절이 목표라 좋아져도 관리를 이어갑니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "이런 경우는 진료를 받고 생활에서는 자극을 줄입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "반응이 없거나 고름과 악취가 있거나 귀 쪽이 가려우면 진료를 받습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "스트레스, 과로, 흡연, 음주를 줄이고 두피 자극을 피합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "정수리 탈모 원인, 이마선이 뒤로 밀리는지에 따라 남성형·여성형으로 나뉩니다",
+   "url": "https://blog.naver.com/hym980610/224443627168"
+  },
+  {
+   "title": "탈모약 먹고 더 빠진다면 정상일까, 초기 2~6주에 일어나는 일",
+   "url": "https://blog.naver.com/hym980610/224428708917"
+  }
+ ],
+ "references": [
+  {
+   "title": "지루성피부염 - 의학정보 - 서울대학교병원",
+   "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AA000229"
+  },
+  {
+   "title": "지루성 피부염(Seborrheric dermatitis) - 질환백과 - 서울아산병원",
+   "url": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=31535"
+  },
+  {
+   "title": "지루 피부염 - 피부 질환 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%ED%94%BC%EB%B6%80-%EC%A7%88%ED%99%98/%EA%B0%80%EB%A0%A4%EC%9B%80%EC%A6%9D-%EB%B0%8F-%ED%94%BC%EB%B6%80%EC%97%BC/%EC%A7%80%EB%A3%A8-%ED%94%BC%EB%B6%80%EC%97%BC"
+  }
+ ],
+ "generated": "2026-11-19 18:27"
+}
