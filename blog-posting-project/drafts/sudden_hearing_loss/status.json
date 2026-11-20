@@ -1,17 +1,23 @@
 {
- "slug": "sudden_hearing_loss",
- "state": "ready_for_codex",
- "history": [
-  {
-   "state": "ready_for_codex",
-   "at": "2026-11-20 13:13",
-   "by": "claude"
+  "slug": "sudden_hearing_loss",
+  "state": "blocked",
+  "history": [
+    {
+      "state": "ready_for_codex",
+      "at": "2026-11-20 13:13",
+      "by": "claude"
+    },
+    {
+      "state": "blocked",
+      "at": "2026-11-20T15:02:22.597151+09:00",
+      "by": "codex",
+      "note": "Chrome UI inaccessible: cgWindowNotFound; draft editing not started"
+    }
+  ],
+  "codex": {
+    "images_done": false,
+    "draft_saved": false,
+    "tags_entered": null,
+    "notes": "Chrome UI 접근 불가. 이미지 생성·네이버 편집·저장 미시작. 기존 seborrheic_scalp는 최신 원격 published 확인하여 재개하지 않음. Chrome 창/UI 접근 복구 후 재개 필요. 작업 탭 생성 없음."
   }
- ],
- "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
- }
 }
