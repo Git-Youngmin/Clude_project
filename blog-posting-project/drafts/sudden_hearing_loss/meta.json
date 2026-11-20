@@ -1,0 +1,126 @@
+{
+ "slug": "sudden_hearing_loss",
+ "source_post": "posts/sudden_hearing_loss_naver.txt",
+ "title": "돌발성난청, 갑자기 한쪽 귀가 안 들리거나 먹먹하면 응급이니 기다리지 말고 바로 이비인후과에 가세요",
+ "title_candidates": [
+  "돌발성난청, 갑자기 한쪽 귀가 안 들리거나 먹먹하면 응급이니 기다리지 말고 바로 이비인후과에 가세요",
+  "돌발성난청 골든타임, 치료가 늦을수록 회복이 나쁘고 자료마다 2주나 1개월 안을 강조합니다",
+  "돌발성난청 증상, 한쪽 귀가 꽉 찬 느낌에 이명이나 어지럼이 함께 오면 청력검사부터 받으세요",
+  "돌발성난청 원인과 치료, 대부분 원인을 찾지 못하고 스테로이드 치료가 중심입니다",
+  "돌발성난청 회복률, 자료마다 3분의 1에서 절반 정도가 정상 청력을 되찾는다고 설명합니다"
+ ],
+ "tags": [
+  "#돌발성난청",
+  "#돌발성난청증상",
+  "#돌발성난청치료",
+  "#돌발성난청골든타임",
+  "#갑자기귀가안들릴때"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "돌발성난청은 며칠 안에 한쪽 귀가 갑자기 잘 안 들리는 병입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "한쪽 귀에 생기고 이명, 귀가 꽉 찬 느낌, 어지럼이 따라올 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "대부분 원인을 찾지 못하고 바이러스와 혈관 문제가 주로 거론됩니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "갑자기 청력이 떨어지면 기다리지 말고 바로 진료를 받습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "돌발성 청력 상실 자체가 바로 진찰받아야 하는 신호입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "치료 시작이 늦을수록 회복이 나쁘고 자료마다 강조하는 시기가 다릅니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "병원에서는 청력검사로 확인하고 원인을 가립니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "청력검사를 하고 필요하면 영상 검사와 혈액검사를 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "스테로이드가 중심이고 입원해 안정을 취하기도 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "회복되는 정도는 사람마다 다르고 자료의 수치도 다릅니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "치료 중에는 푹 쉬고 짠 음식과 기름진 음식을 줄입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "조용한 곳에서 충분히 쉬는 것이 기본입니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "이석증 증상, 눕거나 돌아누울 때 1분 안에 멈추는 어지럼이면 의심하고 뇌졸중 신호와 구분하세요",
+   "url": "https://blog.naver.com/hym980610/224445369117"
+  },
+  {
+   "title": "독감 증상, 감기와 다른 점과 타미플루 48시간 기준을 정리했습니다",
+   "url": "https://blog.naver.com/hym980610/224436289090"
+  }
+ ],
+ "references": [
+  {
+   "title": "돌발성 난청 - 의학정보 - 서울대학교병원",
+   "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AA000724"
+  },
+  {
+   "title": "난청(hearing loss) - 질환백과 - 서울아산병원",
+   "url": "https://www.amc.seoul.kr/asan/mobile/healthinfo/disease/diseaseDetail.do?contentId=32171"
+  },
+  {
+   "title": "돌발성 청력 상실 - 이비인후과 장애 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%EC%9D%B4%EB%B9%84%EC%9D%B8%ED%9B%84%EA%B3%BC-%EC%9E%A5%EC%95%A0/%EC%B2%AD%EB%A0%A5-%EC%83%81%EC%8B%A4-%EB%B0%8F-%EB%82%9C%EC%B2%AD/%EB%8F%8C%EB%B0%9C%EC%84%B1-%EC%B2%AD%EB%A0%A5-%EC%83%81%EC%8B%A4"
+  },
+  {
+   "title": "메니에르병 - 이비인후과 장애 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%EC%9D%B4%EB%B9%84%EC%9D%B8%ED%9B%84%EA%B3%BC-%EC%9E%A5%EC%95%A0/%EB%82%B4%EC%9D%B4-%EC%9E%A5%EC%95%A0/%EB%A9%94%EB%8B%88%EC%97%90%EB%A5%B4%EB%B3%91"
+  }
+ ],
+ "generated": "2026-11-20 13:13"
+}
