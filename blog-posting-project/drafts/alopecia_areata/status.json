@@ -1,6 +1,6 @@
 {
   "slug": "alopecia_areata",
-  "state": "draft_saved",
+  "state": "published",
   "history": [
     {
       "state": "ready_for_codex",
@@ -23,6 +23,12 @@
       "at": "2026-11-17T23:45:48.693592+09:00",
       "by": "codex",
       "note": "임시저장본 재개봉 검증 완료; 의학적 최종 판단 사용자 검토"
+    },
+    {
+      "state": "published",
+      "at": "2026-11-20 14:30",
+      "by": "claude",
+      "note": "RSS로 발행 확인: 2026-11-18 08:52, 주소 224481536432. RSS 태그 칸 비어 있음"
     }
   ],
   "codex": {

@@ -1,6 +1,6 @@
 {
   "slug": "irritable_bowel_syndrome",
-  "state": "draft_saved",
+  "state": "published",
   "history": [
     {
       "state": "ready_for_codex",
@@ -16,6 +16,12 @@
       "state": "draft_saved",
       "at": "2026-11-18T10:11:02.421576+09:00",
       "by": "codex"
+    },
+    {
+      "state": "published",
+      "at": "2026-11-20 14:30",
+      "by": "claude",
+      "note": "RSS로 발행 확인: 2026-11-18 10:12, 주소 224481633294. RSS 태그 칸 비어 있음"
     }
   ],
   "codex": {

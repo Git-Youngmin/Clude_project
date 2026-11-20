@@ -101,15 +101,19 @@ log_no,url,title,date,time,file,match
 224445028561,https://blog.naver.com/hym980610/224445028561,"세금 계산기 7개 직접 만들었습니다, 퇴직금·취득세·양도세·중개수수료 한곳에서 확인하세요",2026-10-19,07:00,k_taxcal_calculators_intro_naver.txt,manual
 224454091271,https://blog.naver.com/hym980610/224454091271,"오십견 증상, 내 힘으로도 남이 도와도 팔이 올라가지 않으면 회전근개 문제와 구분하세요",2026-10-26,13:45,frozen_shoulder_naver.txt,manual
 224454647070,https://blog.naver.com/hym980610/224454647070,"고관절 통증 원인, 걸을 때 사타구니가 아프고 절뚝거리거나 양반다리가 안 되면 관절 문제부터 확인하세요",2026-10-27,06:30,hip_joint_pain_naver.txt,manual
-224457447072,https://blog.naver.com/hym980610/224457447072,"겨드랑이 멍울, 아프고 붉으면 감염 쪽이고 지름 2cm가 넘거나 단단해 안 움직이면 진료를 받으세요",2026-10-29,09:13,armpit_lump_naver.txt,1.4
+224457447072,https://blog.naver.com/hym980610/224457447072,"겨드랑이 멍울, 아프고 붉으면 감염 쪽이고 지름 2cm가 넘거나 단단해 안 움직이면 진료를 받으세요",2026-10-29,09:13,armpit_lump_naver.txt,manual
 224458208163,https://blog.naver.com/hym980610/224458208163,"무지외반증과 엄지발가락 통증, 관절이 빨갛게 붓고 매우 아프면 감염성 관절염이나 통풍을 먼저 확인하세요",2026-10-29,20:44,hallux_valgus_naver.txt,manual
-224458219106,https://blog.naver.com/hym980610/224458219106,"아킬레스건염, 뒤꿈치 뒤쪽 힘줄이 아침에 뻣뻣하고 활동할수록 아프면 의심하고 파열과 족저근막염을 구분하세요",2026-10-30,08:30,achilles_tendinitis_naver.txt,1.4
-224460547720,https://blog.naver.com/hym980610/224460547720,"손목터널증후군, 밤에 엄지부터 넷째 손가락 일부가 저려 깨고 새끼손가락은 괜찮다면 의심하세요",2026-11-01,08:20,carpal_tunnel_syndrome_naver.txt,1.4
+224458219106,https://blog.naver.com/hym980610/224458219106,"아킬레스건염, 뒤꿈치 뒤쪽 힘줄이 아침에 뻣뻣하고 활동할수록 아프면 의심하고 파열과 족저근막염을 구분하세요",2026-10-30,08:30,achilles_tendinitis_naver.txt,manual
+224460547720,https://blog.naver.com/hym980610/224460547720,"손목터널증후군, 밤에 엄지부터 넷째 손가락 일부가 저려 깨고 새끼손가락은 괜찮다면 의심하세요",2026-11-01,08:20,carpal_tunnel_syndrome_naver.txt,manual
 224461972362,https://blog.naver.com/hym980610/224461972362,"족저근막염 증상, 첫발이 찌르듯 아프다가 걸으면 나아지고 하루가 끝날수록 다시 심해지면 의심하세요",2026-11-02,10:35,plantar_fasciitis_naver.txt,manual
-224463469121,https://blog.naver.com/hym980610/224463469121,"백내장 수술 비용 2026년 기준, 단초점 렌즈는 건강보험이 되고 다초점 렌즈는 병원마다 값이 다릅니다",2026-11-03,14:18,cataract_surgery_cost_naver.txt,1.4
-224462157741,https://blog.naver.com/hym980610/224462157741,"지간신경종, 걸을 때 앞발바닥이 타는 듯 찌릿하고 신발을 벗으면 풀리면 의심하세요",2026-11-02,13:13,interdigital_neuroma_naver.txt,1.4
-224462711236,https://blog.naver.com/hym980610/224462711236,"척추관협착증, 걷다 쉬면 다리 저림이 풀리고 허리를 숙이면 편해지는 것이 특징입니다",2026-11-03,06:50,lumbar_spinal_stenosis_naver.txt,1.4
-224463980785,https://blog.naver.com/hym980610/224463980785,"손목 통증, 엄지 쪽이 쑤시면 건초염이나 골절, 손가락이 저리면 손목터널증후군부터 구분하세요",2026-11-04,07:00,wrist_pain_naver.txt,1.4
-224464782391,https://blog.naver.com/hym980610/224464782391,"비절개 모발이식, 흉터가 없는 수술은 아니고 점 모양 흉터가 남으며 한 번에 얻을 수 있는 모낭에 한계가 있습니다",2026-11-04,15:34,fue_hair_transplant_naver.txt,1.4
-224470465751,https://blog.naver.com/hym980610/224470465751,"다리 저림, 저린 모양으로 허리·말초신경·혈관 원인을 먼저 구분하세요",2026-11-09,16:24,leg_numbness_naver.txt,1.4
-224478378606,https://blog.naver.com/hym980610/224478378606,"목디스크 증상, 뒷목 통증에 팔과 손가락 저림이 이어지면 목 신경 문제부터 의심하세요",2026-11-15,23:43,cervical_disc_naver.txt,1.4
+224463469121,https://blog.naver.com/hym980610/224463469121,"백내장 수술 비용 2026년 기준, 단초점 렌즈는 건강보험이 되고 다초점 렌즈는 병원마다 값이 다릅니다",2026-11-03,14:18,cataract_surgery_cost_naver.txt,manual
+224462157741,https://blog.naver.com/hym980610/224462157741,"지간신경종, 걸을 때 앞발바닥이 타는 듯 찌릿하고 신발을 벗으면 풀리면 의심하세요",2026-11-02,13:13,interdigital_neuroma_naver.txt,manual
+224462711236,https://blog.naver.com/hym980610/224462711236,"척추관협착증, 걷다 쉬면 다리 저림이 풀리고 허리를 숙이면 편해지는 것이 특징입니다",2026-11-03,06:50,lumbar_spinal_stenosis_naver.txt,manual
+224463980785,https://blog.naver.com/hym980610/224463980785,"손목 통증, 엄지 쪽이 쑤시면 건초염이나 골절, 손가락이 저리면 손목터널증후군부터 구분하세요",2026-11-04,07:00,wrist_pain_naver.txt,manual
+224464782391,https://blog.naver.com/hym980610/224464782391,"비절개 모발이식, 흉터가 없는 수술은 아니고 점 모양 흉터가 남으며 한 번에 얻을 수 있는 모낭에 한계가 있습니다",2026-11-04,15:34,fue_hair_transplant_naver.txt,manual
+224470465751,https://blog.naver.com/hym980610/224470465751,"다리 저림, 저린 모양으로 허리·말초신경·혈관 원인을 먼저 구분하세요",2026-11-09,16:24,leg_numbness_naver.txt,manual
+224478378606,https://blog.naver.com/hym980610/224478378606,"목디스크 증상, 뒷목 통증에 팔과 손가락 저림이 이어지면 목 신경 문제부터 의심하세요",2026-11-15,23:43,cervical_disc_naver.txt,manual
+224484639521,https://blog.naver.com/hym980610/224484639521,"지루성두피염, 붉은 두피에 노랗거나 하얀 비늘이 앉고 가려움이 반복되면 의심하고 치료는 약용 샴푸가 중심입니다",2026-11-20,13:00,seborrheic_scalp_naver.txt,1.4
+224481633294,https://blog.naver.com/hym980610/224481633294,"과민성대장증후군, 복통이 배변과 관련 있고 설사와 변비가 반복되면 의심하고 혈변이나 체중 감소가 있으면 검사받으세요",2026-11-18,10:12,irritable_bowel_syndrome_naver.txt,1.4
+224481536432,https://blog.naver.com/hym980610/224481536432,"원형탈모, 경계가 또렷한 동그란 탈모반이 갑자기 생기면 자가면역 문제이고 범위에 따라 치료가 달라집니다",2026-11-18,08:52,alopecia_areata_naver.txt,1.4
+224480196210,https://blog.naver.com/hym980610/224480196210,"대상포진 증상, 몸 한쪽에 띠 모양으로 따갑고 물집이 생기면 의심하고 눈 주변이면 바로 진료받으세요",2026-11-17,10:14,shingles_symptoms_naver.txt,1.4

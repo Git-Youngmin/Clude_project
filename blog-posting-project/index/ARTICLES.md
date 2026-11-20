@@ -69,8 +69,8 @@
 | 104 | 이석증 증상, 눕거나 돌아누울 때 1분 안에 멈추는 어지럼이면 의심하고 뇌졸중 신호와 구분하세요 | `vertigo_bppv_otolith_naver.txt` |  | 3 | Y | published |
 | 107 | 겨드랑이 멍울, 아프고 붉으면 감염 쪽이고 지름 2cm가 넘거나 단단해 안 움직이면 진료를 받으세요 | `armpit_lump_naver.txt` |  | 6 | Y | published |
 | 114 | 백내장 수술 비용 2026년 기준, 단초점 렌즈는 건강보험이 되고 다초점 렌즈는 병원마다 값이 다릅니다 | `cataract_surgery_cost_naver.txt` | 시력교정 시리즈 | 6 | Y | published |
-| 119 | 대상포진 증상, 몸 한쪽에 띠 모양으로 따갑고 물집이 생기면 의심하고 눈 주변이면 바로 진료받으세요 | `shingles_symptoms_naver.txt` |  | 3 | N | written |
-| 121 | 과민성대장증후군, 복통이 배변과 관련 있고 설사와 변비가 반복되면 의심하고 혈변이나 체중 감소가 있으면 검사받으세요 | `irritable_bowel_syndrome_naver.txt` |  | 3 | N | written |
+| 119 | 대상포진 증상, 몸 한쪽에 띠 모양으로 따갑고 물집이 생기면 의심하고 눈 주변이면 바로 진료받으세요 | `shingles_symptoms_naver.txt` |  | 3 | N | published |
+| 121 | 과민성대장증후군, 복통이 배변과 관련 있고 설사와 변비가 반복되면 의심하고 혈변이나 체중 감소가 있으면 검사받으세요 | `irritable_bowel_syndrome_naver.txt` |  | 3 | N | published |
 | 123 | 돌발성난청, 갑자기 한쪽 귀가 안 들리거나 먹먹하면 응급이니 기다리지 말고 바로 이비인후과에 가세요 | `sudden_hearing_loss_naver.txt` |  | 4 | N | written |
 | 124 | 메니에르병, 회전성 어지럼이 20분 넘게 반복되고 한쪽 귀가 먹먹하며 이명과 난청이 함께 오면 의심하세요 | `menieres_disease_naver.txt` |  | 3 | N | written |
 
@@ -104,8 +104,8 @@
 | 98 | 여성 미녹시딜, 같은 5%라도 액제는 쓰면 안 되고 폼은 여성 용법이 따로 있습니다 | `women_minoxidil_naver.txt` | 탈모 시리즈 | 5 | Y | published |
 | 102 | 정수리 탈모 원인, 이마선이 뒤로 밀리는지에 따라 남성형·여성형으로 먼저 나뉩니다 | `crown_hair_loss_naver.txt` | 탈모 시리즈 | 5 | Y | published |
 | 116 | 비절개 모발이식, 흉터가 없는 수술은 아니고 점 모양 흉터가 남으며 한 번에 얻을 수 있는 모낭에 한계가 있습니다 | `fue_hair_transplant_naver.txt` | 탈모 시리즈 | 6 | N | published |
-| 120 | 원형탈모, 경계가 또렷한 동그란 탈모반이 갑자기 생기면 자가면역 문제이고 범위에 따라 치료가 달라집니다 | `alopecia_areata_naver.txt` | 탈모 시리즈 | 3 | N | written |
-| 122 | 지루성두피염, 붉은 두피에 노랗거나 하얀 비늘이 앉고 가려움이 반복되면 의심하고 치료는 약용 샴푸가 중심입니다 | `seborrheic_scalp_naver.txt` | 탈모 시리즈 | 3 | N | written |
+| 120 | 원형탈모, 경계가 또렷한 동그란 탈모반이 갑자기 생기면 자가면역 문제이고 범위에 따라 치료가 달라집니다 | `alopecia_areata_naver.txt` | 탈모 시리즈 | 3 | N | published |
+| 122 | 지루성두피염, 붉은 두피에 노랗거나 하얀 비늘이 앉고 가려움이 반복되면 의심하고 치료는 약용 샴푸가 중심입니다 | `seborrheic_scalp_naver.txt` | 탈모 시리즈 | 3 | N | published |
 
 ## 이슈·시즌·물가 (9편)
 

@@ -1,6 +1,6 @@
 {
   "slug": "shingles_symptoms",
-  "state": "draft_saved",
+  "state": "published",
   "history": [
     {
       "state": "ready_for_codex",
@@ -23,6 +23,12 @@
       "at": "2026-11-17 10:07",
       "by": "codex",
       "note": "기존 작성중 글 재개·이미지5장·카드2개·서식 완성 및 임시저장 재개봉 검증"
+    },
+    {
+      "state": "published",
+      "at": "2026-11-20 14:30",
+      "by": "claude",
+      "note": "RSS로 발행 확인: 2026-11-17 10:14, 주소 224480196210. RSS 태그 칸 비어 있음"
     }
   ],
   "codex": {
