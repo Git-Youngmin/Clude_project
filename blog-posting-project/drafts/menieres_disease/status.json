@@ -1,17 +1,50 @@
 {
  "slug": "menieres_disease",
- "state": "ready_for_codex",
+ "state": "blocked",
  "history": [
   {
    "state": "ready_for_codex",
    "at": "2026-11-20 13:13",
    "by": "claude"
+  },
+  {
+   "state": "images_done",
+   "at": "2026-11-23T21:06:45.298788+09:00",
+   "by": "codex"
+  },
+  {
+   "state": "blocked",
+   "at": "2026-11-23T21:07:06.405717+09:00",
+   "by": "codex",
+   "note": "메니에르병 정사각형 이미지 5장 검수 및 전용 worktree 보존. Chrome 실행 중이나 앱 이름 및 번들 ID 접근이 cgWindowNotFound로 실패했고 화면 잠금 상태를 확인함. 잠금을 해제하고 기존 로그인 프로필의 일반 Chrome 창을 열면 편집을 재개할 수 있음. 네이버 입력·업로드·임시저장·저장본 검증 미실시."
   }
  ],
  "codex": {
-  "images_done": false,
+  "images_done": true,
   "draft_saved": false,
   "tags_entered": null,
-  "notes": ""
+  "notes": "메니에르병 정사각형 이미지 5장 검수 및 전용 worktree 보존. Chrome 실행 중이나 앱 이름 및 번들 ID 접근이 cgWindowNotFound로 실패했고 화면 잠금 상태를 확인함. 잠금을 해제하고 기존 로그인 프로필의 일반 Chrome 창을 열면 편집을 재개할 수 있음. 네이버 입력·업로드·임시저장·저장본 검증 미실시.",
+  "images": [
+   {
+    "file": "img1.png",
+    "sha256": "a760ebbabc0c292a2f8a0d0409dcb435948cfe4898d24d795401023296281f7f"
+   },
+   {
+    "file": "img2.png",
+    "sha256": "dabdefecb60f0f85f38b0cc0b28db0709c08ec0c35b844342dfb6181d18e8a81"
+   },
+   {
+    "file": "img3.png",
+    "sha256": "af15e07a63fa667e59651f392bc53f78bfa2cc572cf1bb1dcaf18584783b0b48"
+   },
+   {
+    "file": "img4.png",
+    "sha256": "fe4d3cc695f44cd96189b1b0515ec188d21a6f6666793e6f66239289afb5da1c"
+   },
+   {
+    "file": "img5.png",
+    "sha256": "c640804db94945b8079ccf8867db21bce6ede4fa4eed93d6dcf356c3353dcf93"
+   }
+  ]
  }
 }
