@@ -1,0 +1,142 @@
+{
+ "slug": "urinary_stone",
+ "source_post": "posts/urinary_stone_naver.txt",
+ "title": "요로결석, 옆구리에서 사타구니로 번지는 극심한 통증이 왔다 가라앉기를 반복하면 의심하고 열이 나면 기다리지 마세요",
+ "title_candidates": [
+  "요로결석, 옆구리에서 사타구니로 번지는 극심한 통증이 왔다 가라앉기를 반복하면 의심하고 열이 나면 기다리지 마세요",
+  "요로결석 증상, 파도처럼 오르내리는 옆구리 통증에 혈뇨가 따라오는 것이 대표적입니다",
+  "요로결석 자연 배출, 작은 결석은 기다릴 수 있지만 5mm 이상이거나 신장에 가까우면 어렵습니다",
+  "요로결석 치료, 작으면 지켜보고 소변이 막히면 충격파나 내시경으로 제거합니다",
+  "요로결석 예방, 물을 충분히 마시는 것이 가장 중요하고 칼슘을 빼기보다 염분과 동물성 단백질을 줄입니다"
+ ],
+ "tags": [
+  "#요로결석",
+  "#요로결석증상",
+  "#요로결석통증",
+  "#신장결석",
+  "#요로결석자연배출"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "요로결석 증상은 옆구리에서 번지는 심한 통증과 혈뇨입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "통증이 파도처럼 오르내리며 사타구니와 생식기 쪽으로 번집니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "소변에 피가 섞이거나 소변이 자주 마려울 수 있지만 없을 수도 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "작은 결석은 증상이 없을 수도 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "이런 신호가 있으면 기다리지 말고 바로 진료를 받습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "열이 나거나 소변이 막히면 감염과 신장 손상 위험이 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "다른 병에서도 옆구리나 배가 심하게 아플 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "병원에서는 소변검사와 영상 검사로 확인합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "소변검사와 CT로 결석의 위치와 막힌 정도를 봅니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "치료는 결석 크기와 위치에 따라 지켜보거나 제거합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "작고 아래쪽에 있으면 자연 배출을 기다릴 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "나오지 않으면 충격파, 내시경 같은 방법으로 제거합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "재발이 많아 수분과 식사로 예방합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "재발률은 자료마다 다르지만 적지 않습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "물을 충분히 마시는 것이 가장 중요합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "염분, 동물성 단백질, 칼슘 섭취를 이렇게 조절합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "오른쪽 옆구리 통증, 파도처럼 심해진다면 이것부터",
+   "url": "https://blog.naver.com/hym980610/224414237170"
+  },
+  {
+   "title": "왼쪽 옆구리 통증, 이 자세에서 심해진다면 췌장을 의심하세요",
+   "url": "https://blog.naver.com/hym980610/224425622551"
+  }
+ ],
+ "references": [
+  {
+   "title": "요로결석 - 의학정보 - 서울대학교병원",
+   "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AA000067"
+  },
+  {
+   "title": "요관 결석(Ureteral stone) - 질환백과 - 서울아산병원",
+   "url": "https://www.amc.seoul.kr/asan/mobile/healthinfo/disease/diseaseDetail.do?contentId=32019"
+  },
+  {
+   "title": "요로 결석 - 요로 질환 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%EC%8B%A0%EC%9E%A5-%EB%B0%8F-%EC%9A%94%EB%A1%9C-%EC%A7%88%ED%99%98/%EC%9A%94%EB%A1%9C-%EA%B2%B0%EC%84%9D/%EC%9A%94%EB%A1%9C-%EA%B2%B0%EC%84%9D"
+  }
+ ],
+ "generated": "2026-11-25 14:13"
+}
