@@ -1,17 +1,50 @@
 {
  "slug": "urinary_stone",
- "state": "ready_for_codex",
+ "state": "blocked",
  "history": [
   {
    "state": "ready_for_codex",
    "at": "2026-11-25 14:13",
    "by": "claude"
+  },
+  {
+   "state": "images_done",
+   "at": "2026-11-25T14:58:02+09:00",
+   "by": "codex"
+  },
+  {
+   "state": "blocked",
+   "at": "2026-11-25T14:58:02+09:00",
+   "by": "codex",
+   "note": "기존 로그인 프로필의 접근 가능한 일반 Chrome 창을 확인하지 못했습니다. Chrome 실행 중이나 앱 이름과 번들 ID 모두 cgWindowNotFound입니다. macOS 세션 잠금 플래그가 표시됐으나 실제 창 미노출 원인은 미확인입니다. 일반 Chrome 창이 화면에 보이면 보존한 정사각형 인포그래픽 5장으로 재개합니다. 네이버 편집, 임시저장, 검증 미실시."
   }
  ],
  "codex": {
-  "images_done": false,
+  "images_done": true,
   "draft_saved": false,
   "tags_entered": null,
-  "notes": ""
+  "notes": "기존 로그인 프로필의 접근 가능한 일반 Chrome 창을 확인하지 못했습니다. Chrome 실행 중이나 앱 이름과 번들 ID 모두 cgWindowNotFound입니다. macOS 세션 잠금 플래그가 표시됐으나 실제 창 미노출 원인은 미확인입니다. 일반 Chrome 창이 화면에 보이면 보존한 정사각형 인포그래픽 5장으로 재개합니다. 네이버 편집, 임시저장, 검증 미실시.",
+  "images": [
+   {
+    "file": "img1.png",
+    "sha256": "d59793b3f74430ca1f975c968b8becd7899c8ecc70eca59a1803bdf5c0940a8f"
+   },
+   {
+    "file": "img2.png",
+    "sha256": "45781fd99d56e2fa00770d736198792d7ae134822e3c31e97158a21b5ae6f151"
+   },
+   {
+    "file": "img3.png",
+    "sha256": "67e669681c1c75cf1cf53aa5da86b87475db82b7851b49de606c14ccdb5e983b"
+   },
+   {
+    "file": "img4.png",
+    "sha256": "87b43dfa8a2a378b5faddb83691604150152a0c2bc26a550085d096610e297a9"
+   },
+   {
+    "file": "img5.png",
+    "sha256": "bc91cf8fe7957bae72aa2eaa2679eea26979786240f449daa763ee4e06177146"
+   }
+  ]
  }
 }
