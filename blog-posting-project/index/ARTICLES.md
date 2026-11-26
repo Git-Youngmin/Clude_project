@@ -1,8 +1,44 @@
 # 글 목록 (자동 생성: python scripts/build_index.py)
 
-- 전체 파일 121개, 대체된 파일 제외 121편
+- 전체 파일 122개, 대체된 파일 제외 122편
 - status 값: written=작성완료(발행여부 미확인) / published=발행됨 / needs-fix=수정필요 / superseded=다른 글로 대체됨
 - 글을 쓰기 전에 반드시 이 목록에서 중복·유사 주제와 내부 링크 대상(실제 존재하는 글)을 확인한다
+
+## 질환·증상·생활건강 (31편)
+
+| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
+|---|---|---|---|---|---|---|
+| 3 | 독감 예방접종 무료 대상 확인법 (50대는 해당 안 돼요!) | `flu_vaccine_free_eligibility_naver.txt` |  | 없음 | Y | published |
+| 7 | 사우나 운동 효과, 진짜였습니다 (근데 위험한 사람도 있어요) | `sauna_health_effects_naver.txt` |  | 없음 | N | published |
+| 12 | 감기인 줄 알았는데 알레르기 비염이었다? 구별법 정리 | `alleroy_cold_naver.txt` |  | 없음 | N | published |
+| 13 | 가을철 벌초·성묘 다녀왔다면 꼭 확인하세요 (3대 열성감염병) | `autumn_fever_disease_naver.txt` |  | 없음 | N | published |
+| 15 | 대상포진, 환절기에 유독 조심해야 하는 이유 | `shingles_naver.txt` |  | 없음 | N | published |
+| 18 | 수건 몇 번까지 써도 될까? 전문가는 "2번"이라고 했습니다 | `towel_hygiene_naver.txt` |  | 없음 | N | published |
+| 22 | 스마트폰 보면 노안 빨리 온다? 안과학회 답은 달랐다 | `presbyopia_smartphone_naver.txt` |  | 없음 | N | published |
+| 24 | 가을 등산, 무릎 지키려면 내려올 때가 중요합니다 | `autumn_hiking_knee_naver.txt` |  | 없음 | N | published |
+| 25 | "가을 탄다"는 말, 사실은 진짜 질환이었습니다 | `autumn_seasonal_depression_naver.txt` |  | 없음 | N | published |
+| 26 | 태풍 오면 왜 머리가 아플까? 열대저기압과 몸의 관계 | `tropical_cyclone_health_naver.txt` |  | 없음 | N | published |
+| 33 | 비골골절 골든타임은 단 며칠, 놓치면 평생 갑니다 | `nasal_bone_fracture_naver.txt` |  | 1 | N | published |
+| 35 | 황톳길 맨발걷기, 효과의 진실과 조심해야 할 사람 | `barefoot_walking_naver.txt` |  | 없음 | N | published |
+| 41 | 허리 아플 때 무조건 누우면 안 되는 이유 | `back_pain_exercise_naver.txt` |  | 없음 | N | published |
+| 50 | 정신의학과 가면 기록 남아서 불이익 있다던데, 사실은 이렇습니다 | `psychiatry_record_myth_naver.txt` |  | 2 | N | published |
+| 65 | 차량용 목쿠션 사기 전 체크리스트, 두께부터 확인하세요 | `car_neck_cushion_naver.txt` |  | 3 | Y | published |
+| 76 | 라식 라섹 차이, 스마일라식까지 회복 기간과 부작용 비교 | `lasik_lasek_smile_difference_naver.txt` | 시력교정 시리즈 | 5 | Y | published |
+| 81 | 스마일라식 비용, 심평원 비급여 가격표에서는 라식 항목으로 찾아야 나옵니다 | `smile_lasik_cost_naver.txt` | 시력교정 시리즈 | 4 | Y | published |
+| 85 | 노안수술 비용, 심평원에서 검색하면 수술명이 아니라 렌즈 제품별 가격으로 나옵니다 | `presbyopia_surgery_cost_naver.txt` | 시력교정 시리즈 | 6 | Y | published |
+| 87 | 모발이식 비용, 심평원 공개 금액 기준으로 2,000모 이상은 평균 약 696만 원입니다 | `hair_transplant_cost_naver.txt` | 탈모 시리즈 | 2 | Y | published |
+| 90 | 라식 비용, 심평원 공개 금액 기준 전국 평균은 약 257만 원이고 라섹은 약 175만 원입니다 | `lasik_cost_naver.txt` | 시력교정 시리즈 | 4 | Y | published |
+| 92 | 독감 예방접종 비용, 무료 대상 밖 성인은 병원 평균 3만 원대이고 지역별로 30% 차이 납니다 | `flu_vaccine_cost_naver.txt` |  | 3 | Y | published |
+| 93 | 독감 증상, 감기와 다른 점과 타미플루 48시간 기준을 정리했습니다 | `flu_symptom_naver.txt` |  | 5 | Y | published |
+| 104 | 이석증 증상, 눕거나 돌아누울 때 1분 안에 멈추는 어지럼이면 의심하고 뇌졸중 신호와 구분하세요 | `vertigo_bppv_otolith_naver.txt` |  | 3 | Y | published |
+| 107 | 겨드랑이 멍울, 아프고 붉으면 감염 쪽이고 지름 2cm가 넘거나 단단해 안 움직이면 진료를 받으세요 | `armpit_lump_naver.txt` |  | 6 | Y | published |
+| 114 | 백내장 수술 비용 2026년 기준, 단초점 렌즈는 건강보험이 되고 다초점 렌즈는 병원마다 값이 다릅니다 | `cataract_surgery_cost_naver.txt` | 시력교정 시리즈 | 6 | Y | published |
+| 119 | 대상포진 증상, 몸 한쪽에 띠 모양으로 따갑고 물집이 생기면 의심하고 눈 주변이면 바로 진료받으세요 | `shingles_symptoms_naver.txt` |  | 3 | N | published |
+| 121 | 과민성대장증후군, 복통이 배변과 관련 있고 설사와 변비가 반복되면 의심하고 혈변이나 체중 감소가 있으면 검사받으세요 | `irritable_bowel_syndrome_naver.txt` |  | 3 | N | published |
+| 123 | 돌발성난청, 갑자기 한쪽 귀가 안 들리거나 먹먹하면 응급이니 기다리지 말고 바로 이비인후과에 가세요 | `sudden_hearing_loss_naver.txt` |  | 4 | N | written |
+| 124 | 메니에르병, 회전성 어지럼이 20분 넘게 반복되고 한쪽 귀가 먹먹하며 이명과 난청이 함께 오면 의심하세요 | `menieres_disease_naver.txt` |  | 3 | N | written |
+| 125 | 요로결석, 옆구리에서 사타구니로 번지는 극심한 통증이 왔다 가라앉기를 반복하면 의심하고 열이 나면 기다리지 마세요 | `urinary_stone_naver.txt` |  | 3 | N | written |
+| 126 | 건선, 팔꿈치·무릎·두피에 은백색 비늘이 쌓이고 떼면 점 모양 출혈이 있으면 의심하세요 | `psoriasis_naver.txt` |  | 3 | N | written |
 
 ## 통증 (31편)
 
@@ -39,41 +75,6 @@
 | 115 | 손목 통증, 엄지 쪽이 쑤시면 건초염이나 골절, 손가락이 저리면 손목터널증후군부터 구분하세요 | `wrist_pain_naver.txt` | 통증 시리즈 | 6 | N | published |
 | 117 | 다리 저림, 저린 모양으로 허리·말초신경·혈관 원인을 먼저 구분하세요 | `leg_numbness_naver.txt` | 통증 시리즈 | 4 | N | published |
 | 118 | 목디스크 증상, 뒷목 통증에 팔과 손가락 저림이 이어지면 목 신경 문제부터 의심하세요 | `cervical_disc_naver.txt` | 통증 시리즈 | 3 | N | published |
-
-## 질환·증상·생활건강 (30편)
-
-| seq | 제목 | 파일 | 시리즈 | 참고링크 | 날짜표기 | 상태 |
-|---|---|---|---|---|---|---|
-| 3 | 독감 예방접종 무료 대상 확인법 (50대는 해당 안 돼요!) | `flu_vaccine_free_eligibility_naver.txt` |  | 없음 | Y | published |
-| 7 | 사우나 운동 효과, 진짜였습니다 (근데 위험한 사람도 있어요) | `sauna_health_effects_naver.txt` |  | 없음 | N | published |
-| 12 | 감기인 줄 알았는데 알레르기 비염이었다? 구별법 정리 | `alleroy_cold_naver.txt` |  | 없음 | N | published |
-| 13 | 가을철 벌초·성묘 다녀왔다면 꼭 확인하세요 (3대 열성감염병) | `autumn_fever_disease_naver.txt` |  | 없음 | N | published |
-| 15 | 대상포진, 환절기에 유독 조심해야 하는 이유 | `shingles_naver.txt` |  | 없음 | N | published |
-| 18 | 수건 몇 번까지 써도 될까? 전문가는 "2번"이라고 했습니다 | `towel_hygiene_naver.txt` |  | 없음 | N | published |
-| 22 | 스마트폰 보면 노안 빨리 온다? 안과학회 답은 달랐다 | `presbyopia_smartphone_naver.txt` |  | 없음 | N | published |
-| 24 | 가을 등산, 무릎 지키려면 내려올 때가 중요합니다 | `autumn_hiking_knee_naver.txt` |  | 없음 | N | published |
-| 25 | "가을 탄다"는 말, 사실은 진짜 질환이었습니다 | `autumn_seasonal_depression_naver.txt` |  | 없음 | N | published |
-| 26 | 태풍 오면 왜 머리가 아플까? 열대저기압과 몸의 관계 | `tropical_cyclone_health_naver.txt` |  | 없음 | N | published |
-| 33 | 비골골절 골든타임은 단 며칠, 놓치면 평생 갑니다 | `nasal_bone_fracture_naver.txt` |  | 1 | N | published |
-| 35 | 황톳길 맨발걷기, 효과의 진실과 조심해야 할 사람 | `barefoot_walking_naver.txt` |  | 없음 | N | published |
-| 41 | 허리 아플 때 무조건 누우면 안 되는 이유 | `back_pain_exercise_naver.txt` |  | 없음 | N | published |
-| 50 | 정신의학과 가면 기록 남아서 불이익 있다던데, 사실은 이렇습니다 | `psychiatry_record_myth_naver.txt` |  | 2 | N | published |
-| 65 | 차량용 목쿠션 사기 전 체크리스트, 두께부터 확인하세요 | `car_neck_cushion_naver.txt` |  | 3 | Y | published |
-| 76 | 라식 라섹 차이, 스마일라식까지 회복 기간과 부작용 비교 | `lasik_lasek_smile_difference_naver.txt` | 시력교정 시리즈 | 5 | Y | published |
-| 81 | 스마일라식 비용, 심평원 비급여 가격표에서는 라식 항목으로 찾아야 나옵니다 | `smile_lasik_cost_naver.txt` | 시력교정 시리즈 | 4 | Y | published |
-| 85 | 노안수술 비용, 심평원에서 검색하면 수술명이 아니라 렌즈 제품별 가격으로 나옵니다 | `presbyopia_surgery_cost_naver.txt` | 시력교정 시리즈 | 6 | Y | published |
-| 87 | 모발이식 비용, 심평원 공개 금액 기준으로 2,000모 이상은 평균 약 696만 원입니다 | `hair_transplant_cost_naver.txt` | 탈모 시리즈 | 2 | Y | published |
-| 90 | 라식 비용, 심평원 공개 금액 기준 전국 평균은 약 257만 원이고 라섹은 약 175만 원입니다 | `lasik_cost_naver.txt` | 시력교정 시리즈 | 4 | Y | published |
-| 92 | 독감 예방접종 비용, 무료 대상 밖 성인은 병원 평균 3만 원대이고 지역별로 30% 차이 납니다 | `flu_vaccine_cost_naver.txt` |  | 3 | Y | published |
-| 93 | 독감 증상, 감기와 다른 점과 타미플루 48시간 기준을 정리했습니다 | `flu_symptom_naver.txt` |  | 5 | Y | published |
-| 104 | 이석증 증상, 눕거나 돌아누울 때 1분 안에 멈추는 어지럼이면 의심하고 뇌졸중 신호와 구분하세요 | `vertigo_bppv_otolith_naver.txt` |  | 3 | Y | published |
-| 107 | 겨드랑이 멍울, 아프고 붉으면 감염 쪽이고 지름 2cm가 넘거나 단단해 안 움직이면 진료를 받으세요 | `armpit_lump_naver.txt` |  | 6 | Y | published |
-| 114 | 백내장 수술 비용 2026년 기준, 단초점 렌즈는 건강보험이 되고 다초점 렌즈는 병원마다 값이 다릅니다 | `cataract_surgery_cost_naver.txt` | 시력교정 시리즈 | 6 | Y | published |
-| 119 | 대상포진 증상, 몸 한쪽에 띠 모양으로 따갑고 물집이 생기면 의심하고 눈 주변이면 바로 진료받으세요 | `shingles_symptoms_naver.txt` |  | 3 | N | published |
-| 121 | 과민성대장증후군, 복통이 배변과 관련 있고 설사와 변비가 반복되면 의심하고 혈변이나 체중 감소가 있으면 검사받으세요 | `irritable_bowel_syndrome_naver.txt` |  | 3 | N | published |
-| 123 | 돌발성난청, 갑자기 한쪽 귀가 안 들리거나 먹먹하면 응급이니 기다리지 말고 바로 이비인후과에 가세요 | `sudden_hearing_loss_naver.txt` |  | 4 | N | written |
-| 124 | 메니에르병, 회전성 어지럼이 20분 넘게 반복되고 한쪽 귀가 먹먹하며 이명과 난청이 함께 오면 의심하세요 | `menieres_disease_naver.txt` |  | 3 | N | written |
-| 125 | 요로결석, 옆구리에서 사타구니로 번지는 극심한 통증이 왔다 가라앉기를 반복하면 의심하고 열이 나면 기다리지 마세요 | `urinary_stone_naver.txt` |  | 3 | N | written |
 
 ## 제도·정책·서류 (12편)
 

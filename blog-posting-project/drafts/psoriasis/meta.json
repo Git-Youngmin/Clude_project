@@ -1,0 +1,152 @@
+{
+ "slug": "psoriasis",
+ "source_post": "posts/psoriasis_naver.txt",
+ "title": "건선, 팔꿈치·무릎·두피에 은백색 비늘이 쌓이고 떼면 점 모양 출혈이 있으면 의심하세요",
+ "title_candidates": [
+  "건선, 팔꿈치·무릎·두피에 은백색 비늘이 쌓이고 떼면 점 모양 출혈이 있으면 의심하세요",
+  "건선 증상, 경계가 뚜렷한 붉은 판 위에 하얀 비늘이 겹겹이 쌓이고 손발톱에도 변화가 올 수 있습니다",
+  "건선 원인, 면역 이상에 유전과 겨울철 건조·스트레스·감기 같은 악화 요인이 겹칩니다",
+  "건선 치료, 바르는 약에서 광선치료와 먹는 약, 생물학제제까지 심한 정도에 따라 나눕니다",
+  "건선인지 지루성피부염인지, 비늘이 두껍고 떼면 피가 맺히는지로 구분하세요"
+ ],
+ "tags": [
+  "#건선",
+  "#건선증상",
+  "#건선원인",
+  "#건선치료",
+  "#두피건선"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "건선은 경계가 뚜렷한 붉은 판 위에 은백색 비늘이 쌓입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "팔꿈치, 무릎, 엉덩이, 두피에 대칭으로 잘 생기고 비늘을 떼면 점 출혈이 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "가려움은 습진보다 심하지 않은 편이고 손발톱 변화가 함께 올 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "모양이 여러 가지이고 드물게 전신으로 번지는 급성 형태도 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "건선과 헷갈리는 피부병은 진료로 구분합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "비늘의 색과 두께, 떼었을 때 출혈이 단서가 됩니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "모양이 전형적이지 않으면 조직검사로 확인합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "원인은 면역 이상에 여러 악화 요인이 겹칩니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "면역세포가 피부 각질세포를 지나치게 자극하는 병으로 봅니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "피부 손상, 감기와 편도염, 겨울 건조, 스트레스, 술과 담배가 악화시킵니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "치료는 심한 정도에 따라 바르는 약에서 생물학제제까지 나눕니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "경증은 바르는 약, 중등증 이상은 광선치료나 먹는 약으로 시작합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "바르는 약은 오래 꾸준히 바르고 광선치료는 약 없이도 가능합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "먹는 약과 생물학제제는 전문의가 정하고 정기 검사가 따릅니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "관절염과 동반 질환을 살피고 생활에서 자극을 줄입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "아침에 손가락·발가락 관절이 붓고 뻣뻣하면 건선 관절염을 확인합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "심혈관 질환과 대사증후군 위험도 함께 관리합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "긁거나 때를 밀지 않고 보습하며 겨울 건조를 막습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "지루성두피염, 붉은 두피에 노랗거나 하얀 비늘이 앉고 가려움이 반복되면 의심하고 치료는 약용 샴푸가 중심입니다",
+   "url": "https://blog.naver.com/hym980610/224484639521"
+  },
+  {
+   "title": "손가락 마디 통증, 아침에 1시간 넘게 뻣뻣하고 양손이 대칭으로 붓는다면 류마티스를 확인하세요",
+   "url": "https://blog.naver.com/hym980610/224441473791"
+  }
+ ],
+ "references": [
+  {
+   "title": "건선 - 의학정보 - 서울대학교병원",
+   "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AA000201"
+  },
+  {
+   "title": "건선(Psoriasis) - 질환백과 - 서울아산병원",
+   "url": "https://www.amc.seoul.kr/asan/mobile/healthinfo/disease/diseaseDetail.do?contentId=31548"
+  },
+  {
+   "title": "건선 - 국가건강정보포털 - 질병관리청",
+   "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=1344"
+  }
+ ],
+ "generated": "2026-11-26 12:22"
+}
