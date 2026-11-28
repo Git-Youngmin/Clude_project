@@ -1,0 +1,132 @@
+{
+ "slug": "panic_disorder",
+ "source_post": "posts/panic_disorder_naver.txt",
+ "title": "공황장애 증상, 이유 없이 심장이 뛰고 숨이 막혀 죽을 것 같은 발작이 10분 안에 정점에 이르고 반복되면 의심하세요",
+ "title_candidates": [
+  "공황장애 증상, 이유 없이 심장이 뛰고 숨이 막혀 죽을 것 같은 발작이 10분 안에 정점에 이르고 반복되면 의심하세요",
+  "공황발작, 20~30분 안에 가라앉고 위험하지 않다고 하지만 가슴 통증과 호흡곤란은 심장·호흡기 질환부터 확인합니다",
+  "공황장애 진단 기준, 예상치 못한 발작이 반복되고 1개월 넘게 다음 발작을 걱정하거나 행동이 달라지면 해당합니다",
+  "공황장애 치료, 약물치료와 인지행동치료를 함께 받으면 대부분 호전되고 임의로 약을 끊으면 재발하기 쉽습니다",
+  "공황장애 원인, 뇌의 경보 체계가 위협이 없는데 울리는 것으로 보고 스트레스를 겪은 뒤 시작하는 경우가 많습니다"
+ ],
+ "tags": [
+  "#공황장애",
+  "#공황장애증상",
+  "#공황발작",
+  "#공황장애치료",
+  "#공황장애원인"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "공황장애 증상은 갑작스러운 공황발작과 다음 발작에 대한 두려움입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "발작은 10분 안에 최고조에 이르고 대개 20~30분 안에 가라앉습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "발작이 없을 때도 다음 발작이 올까 두려워하고 상황을 피하게 됩니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "위험하지는 않지만 심장과 호흡 문제처럼 느껴져 응급실을 찾기도 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "진단은 신체 질환을 먼저 가린 뒤 반복과 1개월 기준으로 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "가슴 통증과 호흡곤란은 심장·호흡기 질환부터 확인합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "예상치 못한 발작이 반복되고 1개월 이상 걱정이나 행동 변화가 이어져야 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "다른 불안 장애나 우울증이 함께 있는 경우가 흔합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "원인은 뇌의 경보 체계와 스트레스가 함께 거론됩니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "경보기가 잘못 울리는 것에 비유합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "스트레스를 겪은 뒤 시작하는 경우가 많고 발작 전의 조건을 점검합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "치료는 약물치료와 인지행동치료가 중심입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "항우울제를 중심으로 쓰고 항불안제는 신중히 씁니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "인지행동치료는 몸의 감각을 파국으로 해석하는 습관을 바로잡습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "왼쪽 어깨 통증 원인, 어깨 문제가 대부분이지만 심장 신호가 섞인 경우가 있습니다",
+   "url": "https://blog.naver.com/hym980610/224437364765"
+  },
+  {
+   "title": "이석증 증상, 눕거나 돌아누울 때 1분 안에 멈추는 어지럼이면 의심하고 뇌졸중 신호와 구분하세요",
+   "url": "https://blog.naver.com/hym980610/224445369117"
+  }
+ ],
+ "references": [
+  {
+   "title": "공황장애 - 의학정보 - 서울대학교병원",
+   "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AA000344"
+  },
+  {
+   "title": "공황 장애(Panic disorder) - 질환백과 - 서울아산병원",
+   "url": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=31583"
+  },
+  {
+   "title": "공황 발작과 공황 장애 - 정신 건강 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%EC%A0%95%EC%8B%A0-%EA%B1%B4%EA%B0%95-%EC%9E%A5%EC%95%A0/%EB%B6%88%EC%95%88-%EB%B0%8F-%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4-%EC%9A%94%EC%9D%B8-%EA%B4%80%EB%A0%A8-%EC%9E%A5%EC%95%A0/%EA%B3%B5%ED%99%A9-%EB%B0%9C%EC%9E%91%EA%B3%BC-%EA%B3%B5%ED%99%A9-%EC%9E%A5%EC%95%A0"
+  }
+ ],
+ "generated": "2026-11-28 11:55"
+}
