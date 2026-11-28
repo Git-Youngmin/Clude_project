@@ -1,6 +1,6 @@
 {
  "slug": "urinary_stone",
- "state": "blocked",
+ "state": "draft_saved",
  "history": [
   {
    "state": "ready_for_codex",
@@ -17,13 +17,18 @@
    "at": "2026-11-25T14:58:02+09:00",
    "by": "codex",
    "note": "기존 로그인 프로필의 접근 가능한 일반 Chrome 창을 확인하지 못했습니다. Chrome 실행 중이나 앱 이름과 번들 ID 모두 cgWindowNotFound입니다. macOS 세션 잠금 플래그가 표시됐으나 실제 창 미노출 원인은 미확인입니다. 일반 Chrome 창이 화면에 보이면 보존한 정사각형 인포그래픽 5장으로 재개합니다. 네이버 편집, 임시저장, 검증 미실시."
+  },
+  {
+   "state": "draft_saved",
+   "at": "2026-11-28T11:46:31+09:00",
+   "by": "codex"
   }
  ],
  "codex": {
   "images_done": true,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": "기존 로그인 프로필의 접근 가능한 일반 Chrome 창을 확인하지 못했습니다. Chrome 실행 중이나 앱 이름과 번들 ID 모두 cgWindowNotFound입니다. macOS 세션 잠금 플래그가 표시됐으나 실제 창 미노출 원인은 미확인입니다. 일반 Chrome 창이 화면에 보이면 보존한 정사각형 인포그래픽 5장으로 재개합니다. 네이버 편집, 임시저장, 검증 미실시.",
+  "draft_saved": true,
+  "tags_entered": false,
+  "notes": "네이버 임시저장 목록에서 2026-11-28 11:44 KST에 저장된 동일 제목 1건을 새로 열어 검증했습니다. 제목·본문 원문 및 관련 링크 카드 2개, 이미지 5장 로딩·구간 위치·AI 표시·첫 대표 및 각 이미지 다음 빈 문단 1개, 소제목 8개·level 3 굵게 11개·본문/FAQ 19·참고 자료 항목과 URL 13을 확인했습니다. 임시저장 편집 화면에서 태그 입력란 및 별도 대체 텍스트 입력란을 찾지 못해 입력하지 않았습니다. 기존 참고 자료 13 기준을 적용했으며 이번 실행에서 기준 발행 글을 다시 열지 않았습니다. 의학적 최종 검토는 사용자 확인 사항입니다.",
   "images": [
    {
     "file": "img1.png",
@@ -45,6 +50,30 @@
     "file": "img5.png",
     "sha256": "bc91cf8fe7957bae72aa2eaa2679eea26979786240f449daa763ee4e06177146"
    }
-  ]
+  ],
+  "verification": {
+   "save_alert": true,
+   "reopened": true,
+   "source_fingerprint": "9b30c2f6",
+   "title_and_48_nonempty_body_paragraphs_match": true,
+   "native_level_2": 8,
+   "bold_level_3": 11,
+   "body_and_faq_size": 19,
+   "reference_entries_and_urls_size": 13,
+   "reference_links": 3,
+   "image_count": 5,
+   "images_ai_checked": 5,
+   "representative_image": "img1.png",
+   "blank_paragraph_after_each_image": 1,
+   "vertical_related_cards": 2,
+   "duplicate_related_text_removed": true,
+   "tags_entered": false,
+   "image_alt_text_entered": false
+  },
+  "naver_identity": {
+   "title": "요로결석, 옆구리에서 사타구니로 번지는 극심한 통증이 왔다 가라앉기를 반복하면 의심하고 열이 나면 기다리지 마세요",
+   "saved_at_ui_kst": "2026-11-28T11:44+09:00",
+   "matching_drafts": 1
+  }
  }
 }
