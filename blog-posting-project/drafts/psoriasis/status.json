@@ -1,17 +1,69 @@
 {
  "slug": "psoriasis",
- "state": "ready_for_codex",
+ "state": "draft_saved",
  "history": [
   {
    "state": "ready_for_codex",
    "at": "2026-11-26 12:22",
    "by": "claude"
+  },
+  {
+   "state": "images_done",
+   "at": "2026-11-28T12:08:52+09:00",
+   "by": "codex"
+  },
+  {
+   "state": "draft_saved",
+   "at": "2026-11-28T12:08:52+09:00",
+   "by": "codex"
   }
  ],
  "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
+  "images_done": true,
+  "draft_saved": true,
+  "tags_entered": false,
+  "notes": "사용자 요청으로 임시저장 후 해당 저장본을 다시 열었습니다. 원고, 소제목, 관련 글 카드 2개, 이미지 5장과 AI·대표·간격을 확인했습니다. 본문 해시태그 입력 테스트는 일반 텍스트로만 표시되어 정식 태그로 기록하지 않았고 시험 문구를 삭제했습니다. 이미지 별도 대체 텍스트 입력란 미확인.",
+  "images": [
+   {
+    "file": "img1.png",
+    "sha256": "9d7358eef12df8b2fb03c95919db60b5da32591ad9d40d45ca122911e18551b4"
+   },
+   {
+    "file": "img2.png",
+    "sha256": "419e4726792cbee634dd79080bf11065e591dc27c1cebdbaaff3de67f2c4c6bd"
+   },
+   {
+    "file": "img3.png",
+    "sha256": "be42d1082dfda194458ae10bffe78ee95233f6a1e281d82bb061adcc6797cd4b"
+   },
+   {
+    "file": "img4.png",
+    "sha256": "4096e34e9e31ce51f878bf4df1ca0fd131a14777fb91d12ae514bedb3cfb162e"
+   },
+   {
+    "file": "img5.png",
+    "sha256": "98650da7eb96fdacc29aeaca5e56ae2af8dced5c89cb50f59079dbdc24349ef2"
+   }
+  ],
+  "verification": {
+   "fingerprint": "4e6e2ea9",
+   "title_body_match": true,
+   "images_loaded": 5,
+   "ai_checked": 5,
+   "representative": "img1.png",
+   "image_gap_paragraphs": 1,
+   "native_h2": 8,
+   "bold_level_3": 13,
+   "body_and_faq_size": 19,
+   "references_size": 13,
+   "related_cards": 2,
+   "reopened": true,
+   "tags_entered": false,
+   "alt_text_entered": false
+  },
+  "naver_identity": {
+   "title": "건선, 팔꿈치·무릎·두피에 은백색 비늘이 쌓이고 떼면 점 모양 출혈이 있으면 의심하세요",
+   "saved_at_kst": "2026-11-28T12:07+09:00"
+  }
  }
 }
