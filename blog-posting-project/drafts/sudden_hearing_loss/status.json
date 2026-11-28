@@ -1,87 +1,93 @@
 {
-  "slug": "sudden_hearing_loss",
-  "state": "draft_saved",
-  "history": [
-    {
-      "state": "ready_for_codex",
-      "at": "2026-11-20 13:13",
-      "by": "claude"
-    },
-    {
-      "state": "blocked",
-      "at": "2026-11-20T15:02:22.597151+09:00",
-      "by": "codex",
-      "note": "Chrome UI inaccessible: cgWindowNotFound; draft editing not started"
-    },
-    {
-      "state": "images_done",
-      "at": "2026-11-23T18:54:24.990827+09:00",
-      "by": "codex"
-    },
-    {
-      "state": "draft_saved",
-      "at": "2026-11-23T18:54:24.990827+09:00",
-      "by": "codex",
-      "note": "18:51 KST 임시저장 1건을 빈 편집기에서 다시 열어 확인. 원고 43줄 지문 일치, 사진 5장 AI 체크 및 첫 대표, 카드 2개, 소제목 7개 확인. 본문·FAQ·하위 제목 19, 참고 출처명·URL 13 표본 확인. 태그/대체 텍스트 입력란 미확인. 발행 전 원고의 치료 시점·회복률 및 식사 권고 표현 검토."
-    }
-  ],
-  "codex": {
-    "images_done": true,
-    "draft_saved": true,
-    "tags_entered": false,
-    "notes": "18:51 KST 임시저장 1건을 빈 편집기에서 다시 열어 확인. 원고 43줄 지문 일치, 사진 5장 AI 체크 및 첫 대표, 카드 2개, 소제목 7개 확인. 본문·FAQ·하위 제목 19, 참고 출처명·URL 13 표본 확인. 태그/대체 텍스트 입력란 미확인. 발행 전 원고의 치료 시점·회복률 및 식사 권고 표현 검토.",
-    "images": [
-      {
-        "name": "img1.png",
-        "sha256": "f880d7230b3c2511dcf384a8a2f16d5dd3560c623bec78607cb5d8117272d7de"
-      },
-      {
-        "name": "img2.png",
-        "sha256": "6e9ecc58e2aec24b1678c55cd87deb9fb29a632e1eadb754ef4a52ecbe891943"
-      },
-      {
-        "name": "img3.png",
-        "sha256": "02745c2eb4bd6e1e204e1c19dc8fb851f6b1fb09b7111d232efcad7b3ab911cd"
-      },
-      {
-        "name": "img4.png",
-        "sha256": "2afa3197fdaa4b886fddbb60fb9700c36f09d21686f5ae414d7dc3ab06024ced"
-      },
-      {
-        "name": "img5.png",
-        "sha256": "52fdb1d42aff89b60f29acb35503d4aa53229b35c6c88d979e9123611bad26df"
-      }
-    ],
-    "saved_at_kst": "2026-11-23 18:51",
-    "verification": {
-      "native_access": "Chrome bundle ID worked in manual run",
-      "saved_reopen": true,
-      "editor_blank": true,
-      "existing_draft_count": 0,
-      "editor_images": 5,
-      "related_cards": 2,
-      "heading_count_applied": 7,
-      "text_lines": 43,
-      "normalized_fingerprint": "1180c081",
-      "images_placed": 5,
-      "ai_checked": 5,
-      "representative_image": 1,
-      "native_headings": 7,
-      "bold_subheadings": 8,
-      "body_size_samples": [
-        19
-      ],
-      "faq_size_sample": 19,
-      "references_title_and_url_size_samples": [
-        13,
-        13
-      ],
-      "image_gaps": "한 줄씩 삽입. 재개봉 시 이미지 1~4와 다음 소제목 간격 시각 확인. 문단 구조 직접 계수는 미실시.",
-      "unverified": [
-        "임시저장 편집기에서 태그 입력란 미확인",
-        "이미지 대체 텍스트 입력란 미확인",
-        "전체 문단별 글자 크기 개별 점검 미실시"
-      ]
-    }
+ "slug": "sudden_hearing_loss",
+ "state": "published",
+ "history": [
+  {
+   "state": "ready_for_codex",
+   "at": "2026-11-20 13:13",
+   "by": "claude"
+  },
+  {
+   "state": "blocked",
+   "at": "2026-11-20T15:02:22.597151+09:00",
+   "by": "codex",
+   "note": "Chrome UI inaccessible: cgWindowNotFound; draft editing not started"
+  },
+  {
+   "state": "images_done",
+   "at": "2026-11-23T18:54:24.990827+09:00",
+   "by": "codex"
+  },
+  {
+   "state": "draft_saved",
+   "at": "2026-11-23T18:54:24.990827+09:00",
+   "by": "codex",
+   "note": "18:51 KST 임시저장 1건을 빈 편집기에서 다시 열어 확인. 원고 43줄 지문 일치, 사진 5장 AI 체크 및 첫 대표, 카드 2개, 소제목 7개 확인. 본문·FAQ·하위 제목 19, 참고 출처명·URL 13 표본 확인. 태그/대체 텍스트 입력란 미확인. 발행 전 원고의 치료 시점·회복률 및 식사 권고 표현 검토."
+  },
+  {
+   "state": "published",
+   "at": "2026-11-28 12:30",
+   "by": "claude",
+   "note": "RSS로 발행 확인: 2026-11-23 21:20, 주소 224488948009. RSS 태그 칸 채워져 있음(사용자 입력)"
   }
+ ],
+ "codex": {
+  "images_done": true,
+  "draft_saved": true,
+  "tags_entered": false,
+  "notes": "18:51 KST 임시저장 1건을 빈 편집기에서 다시 열어 확인. 원고 43줄 지문 일치, 사진 5장 AI 체크 및 첫 대표, 카드 2개, 소제목 7개 확인. 본문·FAQ·하위 제목 19, 참고 출처명·URL 13 표본 확인. 태그/대체 텍스트 입력란 미확인. 발행 전 원고의 치료 시점·회복률 및 식사 권고 표현 검토.",
+  "images": [
+   {
+    "name": "img1.png",
+    "sha256": "f880d7230b3c2511dcf384a8a2f16d5dd3560c623bec78607cb5d8117272d7de"
+   },
+   {
+    "name": "img2.png",
+    "sha256": "6e9ecc58e2aec24b1678c55cd87deb9fb29a632e1eadb754ef4a52ecbe891943"
+   },
+   {
+    "name": "img3.png",
+    "sha256": "02745c2eb4bd6e1e204e1c19dc8fb851f6b1fb09b7111d232efcad7b3ab911cd"
+   },
+   {
+    "name": "img4.png",
+    "sha256": "2afa3197fdaa4b886fddbb60fb9700c36f09d21686f5ae414d7dc3ab06024ced"
+   },
+   {
+    "name": "img5.png",
+    "sha256": "52fdb1d42aff89b60f29acb35503d4aa53229b35c6c88d979e9123611bad26df"
+   }
+  ],
+  "saved_at_kst": "2026-11-23 18:51",
+  "verification": {
+   "native_access": "Chrome bundle ID worked in manual run",
+   "saved_reopen": true,
+   "editor_blank": true,
+   "existing_draft_count": 0,
+   "editor_images": 5,
+   "related_cards": 2,
+   "heading_count_applied": 7,
+   "text_lines": 43,
+   "normalized_fingerprint": "1180c081",
+   "images_placed": 5,
+   "ai_checked": 5,
+   "representative_image": 1,
+   "native_headings": 7,
+   "bold_subheadings": 8,
+   "body_size_samples": [
+    19
+   ],
+   "faq_size_sample": 19,
+   "references_title_and_url_size_samples": [
+    13,
+    13
+   ],
+   "image_gaps": "한 줄씩 삽입. 재개봉 시 이미지 1~4와 다음 소제목 간격 시각 확인. 문단 구조 직접 계수는 미실시.",
+   "unverified": [
+    "임시저장 편집기에서 태그 입력란 미확인",
+    "이미지 대체 텍스트 입력란 미확인",
+    "전체 문단별 글자 크기 개별 점검 미실시"
+   ]
+  }
+ }
 }

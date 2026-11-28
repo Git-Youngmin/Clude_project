@@ -1,6 +1,6 @@
 {
  "slug": "urinary_stone",
- "state": "draft_saved",
+ "state": "published",
  "history": [
   {
    "state": "ready_for_codex",
@@ -22,6 +22,12 @@
    "state": "draft_saved",
    "at": "2026-11-28T11:46:31+09:00",
    "by": "codex"
+  },
+  {
+   "state": "published",
+   "at": "2026-11-28 12:30",
+   "by": "claude",
+   "note": "RSS로 발행 확인: 2026-11-28 11:48, 주소 224495715330. RSS 태그 칸 채워져 있음(사용자 입력)"
   }
  ],
  "codex": {

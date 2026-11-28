@@ -35,9 +35,9 @@
 | 114 | 백내장 수술 비용 2026년 기준, 단초점 렌즈는 건강보험이 되고 다초점 렌즈는 병원마다 값이 다릅니다 | `cataract_surgery_cost_naver.txt` | 시력교정 시리즈 | 6 | Y | published |
 | 119 | 대상포진 증상, 몸 한쪽에 띠 모양으로 따갑고 물집이 생기면 의심하고 눈 주변이면 바로 진료받으세요 | `shingles_symptoms_naver.txt` |  | 3 | N | published |
 | 121 | 과민성대장증후군, 복통이 배변과 관련 있고 설사와 변비가 반복되면 의심하고 혈변이나 체중 감소가 있으면 검사받으세요 | `irritable_bowel_syndrome_naver.txt` |  | 3 | N | published |
-| 123 | 돌발성난청, 갑자기 한쪽 귀가 안 들리거나 먹먹하면 응급이니 기다리지 말고 바로 이비인후과에 가세요 | `sudden_hearing_loss_naver.txt` |  | 4 | N | written |
-| 124 | 메니에르병, 회전성 어지럼이 20분 넘게 반복되고 한쪽 귀가 먹먹하며 이명과 난청이 함께 오면 의심하세요 | `menieres_disease_naver.txt` |  | 3 | N | written |
-| 125 | 요로결석, 옆구리에서 사타구니로 번지는 극심한 통증이 왔다 가라앉기를 반복하면 의심하고 열이 나면 기다리지 마세요 | `urinary_stone_naver.txt` |  | 3 | N | written |
+| 123 | 돌발성난청, 갑자기 한쪽 귀가 안 들리거나 먹먹하면 응급이니 기다리지 말고 바로 이비인후과에 가세요 | `sudden_hearing_loss_naver.txt` |  | 4 | N | published |
+| 124 | 메니에르병, 회전성 어지럼이 20분 넘게 반복되고 한쪽 귀가 먹먹하며 이명과 난청이 함께 오면 의심하세요 | `menieres_disease_naver.txt` |  | 3 | N | published |
+| 125 | 요로결석, 옆구리에서 사타구니로 번지는 극심한 통증이 왔다 가라앉기를 반복하면 의심하고 열이 나면 기다리지 마세요 | `urinary_stone_naver.txt` |  | 3 | N | published |
 | 126 | 건선, 팔꿈치·무릎·두피에 은백색 비늘이 쌓이고 떼면 점 모양 출혈이 있으면 의심하세요 | `psoriasis_naver.txt` |  | 3 | N | written |
 | 127 | 공황장애 증상, 이유 없이 심장이 뛰고 숨이 막혀 죽을 것 같은 발작이 10분 안에 정점에 이르고 반복되면 의심하세요 | `panic_disorder_naver.txt` |  | 3 | N | written |
 
