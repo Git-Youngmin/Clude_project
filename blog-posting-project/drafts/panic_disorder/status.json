@@ -1,17 +1,64 @@
 {
  "slug": "panic_disorder",
- "state": "ready_for_codex",
+ "state": "published",
  "history": [
   {
    "state": "ready_for_codex",
    "at": "2026-11-28 11:55",
    "by": "claude"
+  },
+  {
+   "state": "draft_saved",
+   "at": "2026-11-28T12:01+09:00",
+   "by": "codex"
+  },
+  {
+   "state": "published",
+   "at": "2026-11-28T12:03:55+09:00",
+   "by": "codex",
+   "note": "사용자 요청으로 즉시 발행",
+   "url": "https://blog.naver.com/hym980610/224495730659"
   }
  ],
  "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
- }
+  "images_done": true,
+  "draft_saved": true,
+  "tags_entered": true,
+  "notes": "사용자 요청에 따라 즉시 공개 발행. 공개 글에서 태그 5개와 AI 활용 표시 확인. 원고의 위기상담 안내는 공식 자살예방 상담 연락처로 보완. 이미지 별도 대체 텍스트 입력란 미확인.",
+  "images": [
+   {
+    "file": "img1.png",
+    "sha256": "38111616c262f1cdfb67e382ca1d923dd6b8444cb250fff785cd44361d070055"
+   },
+   {
+    "file": "img2.png",
+    "sha256": "2bab583aa832b3d40d1b48ff23c7a1a6d38f26d957e59aed9da918deba31cc00"
+   },
+   {
+    "file": "img3.png",
+    "sha256": "acabb2bf96e5793d9fd313fc6192ba456d4dd5b2bfc7d8943e76850356f4e139"
+   },
+   {
+    "file": "img4.png",
+    "sha256": "7497a2c1d17f92f239060e82334bd7f223b1225b21b8c7ae91bbd7bd61b5b6d1"
+   },
+   {
+    "file": "img5.png",
+    "sha256": "dfdf44d887aba0d52c631e8e72d06beaadacbca46a8a2ecd267b9f1e229e791d"
+   }
+  ],
+  "verification": {
+   "fingerprint": "3599f239",
+   "images": 5,
+   "ai": 5,
+   "representative": "img1.png",
+   "h2": 7,
+   "bold": 13,
+   "body_size": 19,
+   "references_size": 13,
+   "card_count": 2,
+   "reopened": true
+  }
+ },
+ "published_url": "https://blog.naver.com/hym980610/224495730659"
 }
