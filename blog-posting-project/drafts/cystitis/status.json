@@ -1,17 +1,76 @@
 {
- "slug": "cystitis",
- "state": "ready_for_codex",
- "history": [
-  {
-   "state": "ready_for_codex",
-   "at": "2026-11-30 16:37",
-   "by": "claude"
+  "slug": "cystitis",
+  "state": "draft_saved",
+  "history": [
+    {
+      "state": "ready_for_codex",
+      "at": "2026-11-30 16:37",
+      "by": "claude"
+    },
+    {
+      "state": "images_done",
+      "at": "2026-11-30T21:06:26+09:00",
+      "by": "codex"
+    },
+    {
+      "state": "draft_saved",
+      "at": "2026-11-30T21:12:00+09:00",
+      "by": "codex"
+    }
+  ],
+  "codex": {
+    "images_done": true,
+    "draft_saved": true,
+    "tags_entered": false,
+    "notes": "임시저장 목록에서 21:12 저장본을 다시 열어 제목·원고, 이미지 5장(정사각형, 위치, 첫 장 대표, AI 활용 5개, 다음 소제목 앞 빈 줄 각 1개), 세로 카드 2개, 소제목 8개와 굵은 하위 제목 14개, 본문/FAQ 19 및 참고 자료 13과 링크 3개를 확인함. 작성 중인 글이 있습니다 / 이어서 작성하시겠습니까? 안내를 취소한 뒤 빈 편집기에서 저장본을 열었음. 직접 입력한 본문 #태그에 링크나 제안이 표시되지 않아 시험 문구를 제거했고 지정 태그는 미등록. 별도 이미지 대체 텍스트 입력란 미확인.",
+    "images": [
+      {
+        "file": "img1.png",
+        "sha256": "42fcbf729a08b72ff24eb34e51cb67e41dfaf8f27f8d71746996c0d19be693fe"
+      },
+      {
+        "file": "img2.png",
+        "sha256": "47fbdb9b824a1e0ac1610c9b248dc7fa2b82b0deef33feba401f246e3dc21b7c"
+      },
+      {
+        "file": "img3.png",
+        "sha256": "88c402f3f0759a364feca047091b6183e7054774073aa2af708bacd242c98ed3"
+      },
+      {
+        "file": "img4.png",
+        "sha256": "cb25208415dc2d9cdc48b5c1273ddac0f3acd9c96dc7d9ca02c1126b28a4574a"
+      },
+      {
+        "file": "img5.png",
+        "sha256": "362a2ad1355ba17f3bc626bf8c6e47da2cca210ba8536b21c8e4ebee716a5f1c"
+      }
+    ],
+    "verification": {
+      "editor_opened_blank": true,
+      "images_reviewed": true,
+      "image_square_count": 5,
+      "body_lines_match": 53,
+      "heading_count": 8,
+      "first_image_representative": true,
+      "images_ai_checked": 5,
+      "cards": 2,
+      "one_blank_after_each_image": true,
+      "body_font": 19,
+      "references_font": 13,
+      "tags_entered": false,
+      "reopened_from_draft_list": true,
+      "source_text_fingerprint_matched": true,
+      "level_2_subheadings": 8,
+      "level_3_bold": 14,
+      "faq_questions_bold": 4,
+      "reference_links": 3,
+      "editor_toolbar_sizes": [
+        19,
+        19,
+        13,
+        13
+      ],
+      "alt_text_verified": false
+    }
   }
- ],
- "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
- }
 }
