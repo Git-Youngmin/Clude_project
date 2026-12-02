@@ -54,5 +54,5 @@ drafts/
 1. 네이버 임시저장 글의 제목이 `title.txt`와 같다
 2. 본문 문장이 `body.txt`와 같다(줄바꿈과 소제목 서식 외 변경 없음)
 3. 사진이 `image_brief.md`의 위치에 들어가 있다
-4. 태그는 넣지 않는다. `codex.tags_entered`는 `false`로 둔다(태그 입력란이 발행 창에만 있어서이고, 사용자가 발행 때 `tags.txt`를 넣는다. 상세는 `drafts/CODEX_TASK.md`, 사용자 결정 2026-12-02)
+4. 태그는 Codex가 발행 설정 창에서 `tags.txt`대로 넣고(발행 확정은 누르지 않고 창만 닫는다), 임시저장 뒤 다시 열어 유지되는지 확인해 `codex.tags_entered`를 true/false로 적는다(상세는 `drafts/CODEX_TASK.md`, 사용자 결정 2026-12-02)
 5. `status.json`에 임시저장 시각을 적고 커밋·푸시했다(사진 파일은 git에 올리지 않는다, 파일 이름·sha256은 `codex.images`에 기록)
