@@ -1,17 +1,50 @@
 {
  "slug": "hypothyroidism",
- "state": "ready_for_codex",
+ "state": "draft_saved",
  "history": [
   {
    "state": "ready_for_codex",
    "at": "2026-12-02 09:52",
    "by": "claude"
+  },
+  {
+   "state": "images_done",
+   "at": "2026-12-02 10:09",
+   "by": "codex"
+  },
+  {
+   "state": "draft_saved",
+   "at": "2026-12-02 10:16",
+   "by": "codex"
   }
  ],
  "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
+  "images_done": true,
+  "draft_saved": true,
+  "tags_entered": false,
+  "notes": "10:14 KST 임시저장 목록에서 동일 제목 글을 다시 열어 제목과 원문 44개 문단, 소제목 7개, 굵은 하위 제목·FAQ 질문 14개, 본문·FAQ 19 및 참고 자료 13과 링크 3개를 확인했습니다. 정사각형 이미지 5장과 주제별 위치, 첫 이미지 대표, AI 활용 표시 5개, 이미지 아래 빈 본문 1개씩, 관련 글 카드 2개를 확인했습니다. 본문 #태그 직접 입력 후 링크나 제안이 나타나지 않아 시험 문구를 제거했습니다. 지정 태그 미등록, 별도 이미지 대체 텍스트 입력란 미확인.",
+  "images": [
+   {
+    "file": "img1.png",
+    "sha256": "58f22b1f5143fea05537e0823a7a3c5cf4f9651218142376f8dfc224644f3680"
+   },
+   {
+    "file": "img2.png",
+    "sha256": "7acd6e9129117a3ef28f8f3e891ac133dc6840bd8c104e141d30982f92b28817"
+   },
+   {
+    "file": "img3.png",
+    "sha256": "7a6e44121c20a60a30318ef98860e9c883c1853ee12bb4ef0ee57e2d6af87dca"
+   },
+   {
+    "file": "img4.png",
+    "sha256": "a17747f1a1452d6627cfc6cdb061e31c2c0bd7d5d1788e8b92d4e978f8a11aed"
+   },
+   {
+    "file": "img5.png",
+    "sha256": "11cf540e75c16d36b70ae1b231cf8d0bf8ed2b7814c68cbe940ddf8fcb4be085"
+   }
+  ],
+  "draft_saved_at_kst": "2026-12-02T10:14:00+09:00"
  }
 }
