@@ -1,17 +1,71 @@
 {
  "slug": "hemorrhoids",
- "state": "ready_for_codex",
+ "state": "draft_saved",
  "history": [
   {
    "state": "ready_for_codex",
    "at": "2026-12-03 15:53",
    "by": "claude"
+  },
+  {
+   "state": "images_done",
+   "at": "2026-12-03 21:12",
+   "by": "codex"
+  },
+  {
+   "state": "draft_saved",
+   "at": "2026-12-03 21:12",
+   "by": "codex"
   }
  ],
  "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
+  "images_done": true,
+  "draft_saved": true,
+  "tags_entered": false,
+  "notes": "21:11 KST 임시저장, 동일 제목·시각으로 재개봉. 제목 및 본문 원고 일치. 정사각형 사진 5장·지정 위치·AI 표시 5개·첫 사진 대표·사진 뒤 빈 본문 한 줄씩, 관련 글 카드 2개 세로 확인. level 2 소제목 7개, level 3 굵게 19 12개, 본문·FAQ 19, 참고 출처명·URL 16줄 13 및 링크 8개 확인. 기존 노안수술 글 참고 자료 크기 13 대조. 별도 대체 텍스트 입력란 미확인. 편집기와 더보기 메뉴의 임시저장용 태그 입력란 미확인. CODEX_TASK.md의 발행 설정 창 접근과 자동화의 발행 버튼 금지가 충돌해 태그 5개 미등록.",
+  "saved_at_kst": "2026-12-03T21:11:00+09:00",
+  "images": [
+   {
+    "file": "img1.png",
+    "sha256": "51371ecd198192fd5831e28a425ef22d2bbd8ef2d4d404390fa370f47ae260fc"
+   },
+   {
+    "file": "img2.png",
+    "sha256": "31a78b6f360eb3769ff2d768849b66a93c985d044bd88268e579e4c0c77d2c8e"
+   },
+   {
+    "file": "img3.png",
+    "sha256": "51929ade42c6b1381d1a626f2c96cfad23aebf5fdee9e87ec3bc69821ddc18cf"
+   },
+   {
+    "file": "img4.png",
+    "sha256": "e1be3aabc0ce6d41c89d16c2787b690e46dfbc3edbb1943a8b5ce1e905a6538a"
+   },
+   {
+    "file": "img5.png",
+    "sha256": "4ef65cf4acd6e2c05e4551a9147f1afbfd54c2fe0a9c5dbcefdce01cd2c69f17"
+   }
+  ],
+  "verification": {
+   "empty_editor": true,
+   "images_reviewed": 5,
+   "manuscript_fingerprint": 3528582352,
+   "body_paragraphs": 63,
+   "body_19": 40,
+   "refs_13": 16,
+   "refs_links": 8,
+   "level2": 7,
+   "bold19": 12,
+   "editor_images": 5,
+   "editor_ai_marks": 5,
+   "image_spacers": 5,
+   "representative": "img1.png",
+   "editor_cards": 2,
+   "ref_reference_verified": true,
+   "reopened": true,
+   "title": true,
+   "tags_entered": false,
+   "notes": "21:11 KST 임시저장, 동일 제목·시각으로 재개봉. 제목 및 본문 원고 일치. 정사각형 사진 5장·지정 위치·AI 표시 5개·첫 사진 대표·사진 뒤 빈 본문 한 줄씩, 관련 글 카드 2개 세로 확인. level 2 소제목 7개, level 3 굵게 19 12개, 본문·FAQ 19, 참고 출처명·URL 16줄 13 및 링크 8개 확인. 기존 노안수술 글 참고 자료 크기 13 대조. 별도 대체 텍스트 입력란 미확인. 편집기와 더보기 메뉴의 임시저장용 태그 입력란 미확인. CODEX_TASK.md의 발행 설정 창 접근과 자동화의 발행 버튼 금지가 충돌해 태그 5개 미등록."
+  }
  }
 }
