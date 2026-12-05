@@ -1,0 +1,17 @@
+{
+ "slug": "gerd",
+ "state": "ready_for_codex",
+ "history": [
+  {
+   "state": "ready_for_codex",
+   "at": "2026-12-05 15:36",
+   "by": "claude"
+  }
+ ],
+ "codex": {
+  "images_done": false,
+  "draft_saved": false,
+  "tags_entered": null,
+  "notes": ""
+ }
+}

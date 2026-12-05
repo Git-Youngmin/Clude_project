@@ -1,0 +1,133 @@
+{
+ "slug": "gerd",
+ "source_post": "posts/gerd_naver.txt",
+ "title": "역류성식도염 증상, 가슴이 쓰리고 신물이 올라오며 눕거나 식후에 심해지면 의심하고 삼키기 어렵거나 피가 섞이면 내시경을 받으세요",
+ "title_candidates": [
+  "역류성식도염 증상, 가슴이 쓰리고 신물이 올라오며 눕거나 식후에 심해지면 의심하고 삼키기 어렵거나 피가 섞이면 내시경을 받으세요",
+  "역류성식도염 증상, 가슴쓰림뿐 아니라 오래가는 기침과 목 이물감도 역류 때문일 수 있습니다",
+  "역류성식도염 증상, 위내시경이 필요한 신호와 검사 없이 치료부터 시작하기도 하는 경우",
+  "역류성식도염 음식과 생활 습관, 자료가 공통으로 피하라는 것과 식사 시간·자세 관리법",
+  "역류성식도염 치료, 약은 어떻게 쓰고 오래 반복되면 식도 협착과 바렛 식도로 이어질 수 있는 이유"
+ ],
+ "tags": [
+  "#역류성식도염증상",
+  "#역류성식도염",
+  "#역류성식도염치료",
+  "#역류성식도염음식",
+  "#속쓰림"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "역류성식도염 증상은 가슴쓰림과 신물, 눕거나 식후에 심해지는 양상이 전형적입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "가슴 한가운데가 타는 듯하면 가슴쓰림, 입으로 시고 쓴맛이 올라오면 위산 역류입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "목이 칼칼하고 기침이 오래가는 증상도 역류 때문일 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "가슴 통증이 심하면 역류라고 단정하지 말고 심장부터 구분하세요",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "위내시경은 언제 받아야 하고, 정상으로 나오면 역류가 아닌가요?",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "전형적인 증상뿐이면 검사 없이 치료부터 시작하기도 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "삼키기 어렵거나 피가 섞이면 증상 치료보다 내시경을 먼저 받아야 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "내시경이 정상이어도 역류가 있을 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "역류성식도염에 피해야 할 음식과 생활 습관은 무엇인가요?",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "먹는 시간과 자세가 먼저입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "기름진 음식, 커피, 술, 초콜릿, 탄산이 두 자료에 공통으로 오른 목록입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "먹고 있는 약이 역류를 악화시킬 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "약은 어떻게 쓰고, 오래 반복되면 어떤 문제가 생기나요?",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "위산을 줄이는 약이 기본이고 증상에 따라 고릅니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "오래 반복되면 식도 협착과 바렛 식도로 이어질 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "가운데 가슴통증, 협심증과 똑같이 느껴지는 이 병 때문일 수도",
+   "url": "https://blog.naver.com/hym980610/224412159205"
+  },
+  {
+   "title": "위 통증, 그냥 소화불량 아닐 수 있습니다",
+   "url": "https://blog.naver.com/hym980610/224409572285"
+  }
+ ],
+ "references": [
+  {
+   "title": "위식도 역류성 질환(Gastro-esophagus reflux disease) - 질환백과 - 서울아산병원",
+   "url": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=31526"
+  },
+  {
+   "title": "위식도 역류병(GERD) - 소화 장애 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%EC%86%8C%ED%99%94-%EC%9E%A5%EC%95%A0/%EC%8B%9D%EB%8F%84-%EB%B0%8F-%EC%82%BC%ED%82%B4-%EC%9E%A5%EC%95%A0/%EC%9C%84%EC%8B%9D%EB%8F%84-%EC%97%AD%EB%A5%98%EB%B3%91-gerd"
+  }
+ ],
+ "generated": "2026-12-05 15:36"
+}
