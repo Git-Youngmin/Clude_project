@@ -1,17 +1,65 @@
 {
  "slug": "gerd",
- "state": "ready_for_codex",
+ "state": "draft_saved",
  "history": [
   {
    "state": "ready_for_codex",
    "at": "2026-12-05 15:36",
    "by": "claude"
+  },
+  {
+   "state": "images_done",
+   "at": "2026-12-05 21:00",
+   "by": "codex"
+  },
+  {
+   "state": "draft_saved",
+   "at": "2026-12-05 21:01",
+   "by": "codex",
+   "note": "저장 목록에서 동일 글 재개봉 및 본문·서식·이미지·카드 검증. 지정 태그 미등록."
   }
  ],
  "codex": {
-  "images_done": false,
-  "draft_saved": false,
-  "tags_entered": null,
-  "notes": ""
+  "images_done": true,
+  "draft_saved": true,
+  "tags_entered": false,
+  "notes": "임시저장용 태그 입력란이 편집기와 더보기에 없으며 예약 작업 지시에서 발행 버튼을 금지함. CODEX_TASK.md의 발행 설정 창 경로는 사용하지 않아 태그 미등록. 별도 대체 텍스트 입력란 미확인. 재개봉 서식은 네이버 편집기 DOM의 문단/텍스트 노드를 전수 확인했고 도구막대는 일부 클릭 직후 이전 값이 표시됨.",
+  "images": [
+   {
+    "file": "img1.png",
+    "sha256": "752d34601641e7a84ae4370efed680cc5b85da3e014fbf0ae3993bfda5850030"
+   },
+   {
+    "file": "img2.png",
+    "sha256": "820cac81734197b8d82e389d9e3c8aa6fffefaf0d2a18390f492b226e71d30c6"
+   },
+   {
+    "file": "img3.png",
+    "sha256": "f795533e22c623661a59b88ff4eb747f525e802a7cb1af0c9b8906a86cb6bc19"
+   },
+   {
+    "file": "img4.png",
+    "sha256": "32cce86726d89cfc2e4b1d807ee54162d25535e2db8bcc12e0d97b35a79e33a7"
+   },
+   {
+    "file": "img5.png",
+    "sha256": "6269e4d46888b65a2a0d2a5578398dc2f9b08d5894ddba6547d321c40e9c8aee"
+   }
+  ],
+  "verification": {
+   "reopened_from_blank_editor": true,
+   "title_and_body_nonempty_lines": 50,
+   "source_fingerprint": "2c0de9cd",
+   "images_order_ai_representative": true,
+   "one_blank_body_paragraph_after_each_image": true,
+   "related_cards": 2,
+   "native_level2": 7,
+   "level3_bold_19": 11,
+   "body_and_faq_size": 19,
+   "references_size": 13,
+   "reference_comparison_post": "224434201145",
+   "dedicated_alt_text": false
+  },
+  "saved_at_kst": "2026-12-05 21:01"
  }
 }
