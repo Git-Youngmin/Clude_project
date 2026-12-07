@@ -1,17 +1,23 @@
 {
  "slug": "migraine",
- "state": "ready_for_codex",
+ "state": "blocked",
  "history": [
   {
    "state": "ready_for_codex",
    "at": "2026-12-07 17:40",
    "by": "claude"
+  },
+  {
+   "state": "blocked",
+   "at": "2026-12-07 21:03",
+   "by": "codex",
+   "note": "body.txt의 약물과용두통 소제목과 본문은 트립탄을 포함해 복용 기준을 월 15일 이상으로 설명한다. 국제두통학회 ICHD-3 8.2/8.2.2의 트립탄 과용 기준은 3개월 초과 기간 동안 월 10일 이상 복용이며, 월 15일 이상은 일부 단순 진통제의 복용 기준 및 약물과용두통의 월 두통 일수 기준과 구분해야 한다. 원고 작성자가 약물별 기준과 두통 일수를 구분해 수정한 뒤 ready_for_codex로 전환해야 한다."
   }
  ],
  "codex": {
   "images_done": false,
   "draft_saved": false,
   "tags_entered": null,
-  "notes": ""
+  "notes": "body.txt의 약물과용두통 소제목과 본문은 트립탄을 포함해 복용 기준을 월 15일 이상으로 설명한다. 국제두통학회 ICHD-3 8.2/8.2.2의 트립탄 과용 기준은 3개월 초과 기간 동안 월 10일 이상 복용이며, 월 15일 이상은 일부 단순 진통제의 복용 기준 및 약물과용두통의 월 두통 일수 기준과 구분해야 한다. 원고 작성자가 약물별 기준과 두통 일수를 구분해 수정한 뒤 ready_for_codex로 전환해야 한다. 근거: https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-2-triptan-overuse-headache/"
  }
 }
