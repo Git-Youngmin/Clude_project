@@ -1,0 +1,156 @@
+{
+ "slug": "migraine",
+ "source_post": "posts/migraine_naver.txt",
+ "title": "편두통 원인과 증상, 한쪽이 욱신거리고 구역과 빛·소리 과민이 함께 오면 의심하고 벼락 두통이나 신경 이상이 있으면 검사받으세요",
+ "title_candidates": [
+  "편두통 원인과 증상, 한쪽이 욱신거리고 구역과 빛·소리 과민이 함께 오면 의심하고 벼락 두통이나 신경 이상이 있으면 검사받으세요",
+  "편두통 증상, 두통 전에 지그재그 빛이 보이는 조짐부터 두통 뒤에 남는 피로까지 단계별로 정리",
+  "편두통 증상과 닮았지만 검사가 필요한 두통, 벼락 두통·50세 이후 시작·점점 심해지는 경우",
+  "편두통 원인과 유발 요인, 스트레스·수면 부족·끼니 거르기·날씨 변화를 두통 일기로 찾는 법",
+  "편두통 치료, 급성기 치료와 예방 치료의 차이와 진통제를 너무 자주 먹으면 두통이 늘 수 있는 이유"
+ ],
+ "tags": [
+  "#편두통증상",
+  "#편두통원인",
+  "#편두통",
+  "#편두통치료",
+  "#두통"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "편두통 증상은 한쪽이 욱신거리고 구역과 빛·소리 과민이 함께 오며 움직이면 심해지는 두통입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "진단 기준은 4~72시간 지속, 두통 특징 두 가지 이상, 구역 또는 빛·소리 과민입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "구역은 약 90%, 구토는 약 50%에서 나타나고 어둡고 조용한 곳을 찾게 됩니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "조짐이 있으면 두통 전에 번쩍이는 빛이나 지그재그 선이 먼저 보입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "두통이 시작되기 전과 끝난 뒤에도 증상이 남을 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "이런 두통은 편두통으로 넘기지 말고 검사를 받아야 하는 신호입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "갑자기 가장 심해지거나 50세 이후 시작되거나 몇 주 넘게 점점 심해지면 경고 징후입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "검사로 치명적일 수 있는 이차성 두통을 가려냅니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "두통 없이 시야나 균형만 이상한 경우도 따로 확인해야 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "편두통 원인과 유발 요인은 무엇이고 어떻게 찾나요?",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "정확한 원인은 알려져 있지 않고 뇌의 신경 반응과 유전이 관련됩니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "스트레스, 수면 변화, 끼니 거르기, 월경, 날씨와 빛이 흔한 유발 요인입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "음식은 자료마다 설명이 다릅니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "두통 일기로 내 유발 요인을 찾습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "편두통 치료는 급성기 치료와 예방 치료로 나뉘고, 진통제를 너무 자주 먹으면 두통이 오히려 늘 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "발작이 시작되면 빨리 쓰는 급성기 치료가 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "진통제를 월 15일 이상 석 달 넘게 먹으면 약물과용두통이 될 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "발작이 잦으면 예방 치료를 따로 고려합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "이석증 증상, 눕거나 돌아누울 때 1분 안에 멈추는 어지럼이면 의심하고 뇌졸중 신호와 구분하세요",
+   "url": "https://blog.naver.com/hym980610/224445369117"
+  },
+  {
+   "title": "메니에르병, 회전성 어지럼이 20분 넘게 반복되고 한쪽 귀가 먹먹하며 이명과 난청이 함께 오면 의심하세요",
+   "url": "https://blog.naver.com/hym980610/224490996423"
+  }
+ ],
+ "references": [
+  {
+   "title": "편두통 - 의학정보 - 서울대학교병원",
+   "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AA000128"
+  },
+  {
+   "title": "두통 - 의학정보 - 서울대학교병원",
+   "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AC000007"
+  },
+  {
+   "title": "편두통(Migraine) - 질환백과 - 서울아산병원",
+   "url": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=31876"
+  },
+  {
+   "title": "편두통 - 두통 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%EB%87%8C-%EC%B2%99%EC%88%98-%EC%8B%A0%EA%B2%BD-%EC%9E%A5%EC%95%A0/%EB%91%90%ED%86%B5/%ED%8E%B8%EB%91%90%ED%86%B5"
+  }
+ ],
+ "generated": "2026-12-07 17:40"
+}

@@ -1,0 +1,17 @@
+{
+ "slug": "migraine",
+ "state": "ready_for_codex",
+ "history": [
+  {
+   "state": "ready_for_codex",
+   "at": "2026-12-07 17:40",
+   "by": "claude"
+  }
+ ],
+ "codex": {
+  "images_done": false,
+  "draft_saved": false,
+  "tags_entered": null,
+  "notes": ""
+ }
+}
