@@ -76,5 +76,5 @@
 - `docs/NEXT_STEPS.md`의 '과거 기록' 아래 할 일은 이미 끝난 일이니 따라 하지 않는다
 
 ## R10. "○○ 글 써서 draft 대기시켜줘 / Codex에 넘길 것"
-- 글을 R2대로 쓰고 검수한 뒤 `python scripts/make_draft_package.py posts/<파일>_naver.txt`로 `drafts/<slug>/`를 만들어 `ready_for_codex`로 대기시킨다. 사진·임시저장은 사용자 PC의 Codex가 하고 발행은 사용자가 한다(규칙 전부 `DRAFT_PIPELINE.md`)
+- 글을 R2대로 쓰고 검수한 뒤 `python scripts/make_draft_package.py posts/<파일>_naver.txt`로 `drafts/<slug>/`를 만들어 `ready_for_codex`로 대기시킨다. 이후 사진 구성·검증·발행은 `DRAFT_PIPELINE.md`를 따른다
 - 사용자에게는 글 전문(text 블록)과 함께 꾸러미 생성 사실, `drafts/CODEX_TASK.md`의 작업 지시를 준다. "발행했다"가 오면 `status.json`을 `published`로 바꾸고 R5를 한다
