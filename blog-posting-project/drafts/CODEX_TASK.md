@@ -3,9 +3,9 @@
 아래 전체를 Codex에게 그대로 붙여 넣는다. 규칙 원문은 `docs/DRAFT_PIPELINE.md`다.
 
 ```text
-너는 네이버 블로그 "Han's Healthy Life"의 draft 작업을 맡는다. 맡은 일은 딱 두 가지다.
+너는 네이버 블로그 "Han's Healthy Life"의 원고 구성과 즉시 발행을 맡는다.
 1) 글에 들어갈 사진을 만들어 저장소에 넣는다.
-2) 네이버 블로그 글쓰기 화면에서 글과 사진을 채워 "임시저장"까지만 한다.
+2) 글과 사진을 채워 임시저장하고 검증한 뒤 `docs/DRAFT_PIPELINE.md` §5에 따라 발행한다.
 
 [저장소]
 - 루트: Clude_project, 작업 폴더: blog-posting-project/, 브랜치는 main 하나(PR 만들지 않음)
@@ -32,17 +32,17 @@
 - 관련 글 2개는 중복 제목·URL 없이 네이버 링크 미리보기 카드만 세로로 넣고, 참고 자료 URL은 원문 그대로 유지한다.
 - 사진은 `image_brief.md`가 정한 위치(해당 주제의 설명을 모두 마친 뒤)에 넣고, 대체 텍스트를 제안대로 넣는다. 첫 본문 이미지를 대표로 설정한다.
 - 원본 태그 입력과 결과 기록은 `docs/DRAFT_PIPELINE.md` §6을 따른다.
-- 카테고리는 건드리지 않는다(내가 발행 때 고른다).
-- 저장은 반드시 "임시저장"이다. 편집기의 발행 버튼과 발행 설정 창은 사용하지 않는다. 발행·예약 발행·공개 설정 변경은 금지한다.
+- 카테고리와 공개 범위는 발행 화면에 표시된 값을 유지한다.
+- 먼저 임시저장으로 검증할 글을 보존한다. 검증 후 발행과 결과 확인은 `docs/DRAFT_PIPELINE.md` §5를 따른다.
 
 [하면 안 되는 일]
-- 제목·원고 본문·원본 태그 문구 수정, 작업 대상 외 글 열기·수정, 발행, 예약 발행, 로그인 대행, 캡차·인증 우회, 한 번에 여러 글 저장.
+- 제목·원고 본문·원본 태그 문구 수정, 작업 대상 외 글 열기·수정, 예약 발행, 로그인 대행, 캡차·인증 우회, 한 번에 여러 글 저장.
 - 글에 문제가 보이면 고치지 말고 status.json의 `codex.notes`에 쓰고 state를 `blocked`로 둔다.
 
 [끝낼 때]
 1. 임시저장 글을 열어 제목이 title.txt와 같은지, 원고 본문이 body.txt와 같은지, 사진 위치가 맞는지 확인한다.
-2. status.json: state를 `draft_saved`, `codex.draft_saved`를 true, history에 시각(KST)과 by `codex`를 추가한다. queue.csv의 해당 행 state와 updated(KST)를 같이 고친다.
-3. `drafts/<slug>/status.json`, `drafts/queue.csv`(있으면 `images/PROMPTS.md`)만 커밋하고 푸시한다. 사진 파일(png·jpg)은 `.gitignore`가 막으므로 올리지 않는다(`git add -f`로 강제로 올리지 않는다). 커밋 메시지: `draft: <slug> 사진 추가·임시저장`
-4. 나에게 보고한다: 만든 사진 파일 이름, 임시저장 시각, 원본 태그 본문 입력 결과, 막힌 점.
+2. §5에 따라 발행을 확인한 뒤 status.json과 queue.csv의 해당 행을 `published`로 갱신한다. history에 시각(KST)과 by `codex`를 추가한다.
+3. `drafts/<slug>/status.json`, `drafts/queue.csv`(있으면 `images/PROMPTS.md`)만 커밋하고 푸시한다. 사진 파일(png·jpg)은 `.gitignore`가 막으므로 올리지 않는다(`git add -f`로 강제로 올리지 않는다). 커밋 메시지: `post: <slug> 네이버 발행`
+4. 나에게 보고한다: 발행 주소, 발행 시각(KST), 원본 태그 본문 입력 결과, 막힌 점.
 - 저장본에서 이미지가 정상 표시되는지 확인한 뒤 사진은 git에 올리지 않으니 PC에서 보관하거나 삭제해도 된다. 프롬프트와 상태 기록은 남긴다.
 ```
