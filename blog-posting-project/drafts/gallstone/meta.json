@@ -1,0 +1,142 @@
+{
+ "slug": "gallstone",
+ "source_post": "posts/gallstone_naver.txt",
+ "title": "담석증 증상, 명치나 오른쪽 윗배의 심한 통증이 몇 시간 이어지면 의심하고 열·오한·황달이 함께 있으면 바로 진료받으세요",
+ "title_candidates": [
+  "담석증 증상, 명치나 오른쪽 윗배의 심한 통증이 몇 시간 이어지면 의심하고 열·오한·황달이 함께 있으면 바로 진료받으세요",
+  "담석증 증상, 담석이 있어도 대부분 증상이 없는 이유와 통증이 담낭염으로 넘어가는 신호",
+  "담석증 수술, 증상이 없으면 지켜보고 통증이 반복되면 담낭절제술을 권하는 기준",
+  "담석증 원인과 위험 요인, 여성·비만·금식·급한 체중 감량이 담석을 만드는 과정",
+  "담석증 음식, 기름진 음식을 피하라는 자료와 식단 변화가 통증에 도움이 안 된다는 자료의 차이"
+ ],
+ "tags": [
+  "#담석증증상",
+  "#담석증",
+  "#담낭결석",
+  "#담낭염",
+  "#담낭절제술"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "담석증 증상은 명치나 오른쪽 윗배의 심한 통증이 갑자기 시작해 몇 시간 이어지는 담관 산통입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "담석이 있어도 대부분은 증상이 없습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "통증은 명치나 오른쪽 윗배에 갑자기 시작하고 어깨나 등으로 퍼질 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "속쓰림이나 더부룩함만으로는 담석인지 알기 어렵습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "이런 증상이 함께 있으면 담낭염, 담관염, 췌장염일 수 있어 바로 진료가 필요합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "통증이 수 시간 넘게 이어지거나 열이 나면 급성 담낭염을 의심합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "열, 오한, 황달이 함께 오면 담관이 막혀 감염된 신호입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "담석이 췌장관까지 막으면 췌장염이 생길 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "담석증은 어떻게 진단하고, 누구에게 잘 생기나요?",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "복부 초음파가 첫 검사입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "여성, 비만, 고령, 대사 질환, 금식과 급한 체중 감량이 위험 요인입니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "담석이 발견되면 꼭 수술해야 하나요?",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "증상이 없으면 보통 지켜봅니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "통증이 반복되면 담낭절제술을 권합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "약으로 녹이는 방법은 제한적이고 재발할 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "식사는 자료마다 설명이 다릅니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "오른쪽 등 통증, 날개뼈 아래로 번지고 밤에 심하다면 담낭을 의심하세요",
+   "url": "https://blog.naver.com/hym980610/224427395999"
+  },
+  {
+   "title": "위 통증, 그냥 소화불량 아닐 수 있습니다",
+   "url": "https://blog.naver.com/hym980610/224409572285"
+  }
+ ],
+ "references": [
+  {
+   "title": "담석(GB stone) - 질환백과 - 서울아산병원",
+   "url": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=30478"
+  },
+  {
+   "title": "급성 담낭염(Acute cholecystitis) - 질환백과 - 서울아산병원",
+   "url": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=32091"
+  },
+  {
+   "title": "담석 - 간 및 담낭 장애 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%EA%B0%84-%EB%B0%8F-%EB%8B%B4%EB%82%AD-%EC%9E%A5%EC%95%A0/%EB%8B%B4%EB%82%AD-%EB%B0%8F-%EB%8B%B4%EA%B4%80-%EC%A7%88%ED%99%98/%EB%8B%B4%EC%84%9D"
+  }
+ ],
+ "generated": "2026-12-11 22:44"
+}
