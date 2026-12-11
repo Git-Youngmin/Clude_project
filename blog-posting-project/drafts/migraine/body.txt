@@ -96,11 +96,13 @@ MSD 매뉴얼은 의사가 편두통 환자에게 두통 일기를 쓰도록 권
 
 어떤 약을 언제 얼마나 쓸지는 증상의 강도와 심장 질환 같은 동반 질환에 따라 달라지므로 진료에서 정해야 합니다. 약 외에 서울아산병원은 증상이 오면 잠을 자도록 하고 통증 부위에 냉찜질을 해 볼 수 있다고 안내합니다.
 
-진통제를 월 15일 이상 석 달 넘게 먹으면 약물과용두통이 될 수 있습니다
+급성기 약을 자주 오래 먹으면 약물과용두통이 될 수 있고, 기준 일수는 약에 따라 다릅니다
 
-서울대병원과 서울아산병원은 진통제를 남용하면 증상이 약물과용두통으로 변형될 수 있다고 주의를 줍니다. MSD 매뉴얼은 기준을 구체적으로 설명합니다. 진통제, 카페인(진통제 성분이나 카페인 음료 모두), 트립탄을 지나치게 먹으면 거의 매일 두통이 생기고 오히려 악화될 수 있으며, 이런 약물을 한 달에 15일 이상 3개월 넘게 먹을 때 약물과용 두통이 생긴다는 설명입니다. 같은 자료는 한 달에 15일 이상 두통이 생기는 만성 편두통도 편두통 약을 과다하게 먹는 사람에게 자주 나타난다고 합니다.
+서울대병원과 서울아산병원은 진통제를 남용하면 증상이 약물과용두통으로 변형될 수 있다고 주의를 줍니다. MSD 매뉴얼은 진통제, 카페인(진통제 성분이나 카페인 음료 모두), 트립탄을 지나치게 먹으면 거의 매일 두통이 생기고 오히려 악화될 수 있으며, 이런 약물을 한 달에 15일 이상 3개월 넘게 먹을 때 약물과용 두통이 생긴다고 설명합니다. 같은 자료는 한 달에 15일 이상 두통이 생기는 만성 편두통도 편두통 약을 과다하게 먹는 사람에게 자주 나타난다고 합니다.
 
-두통이 올 때마다 약을 먹고 있는데 두통 횟수가 오히려 늘고 있다면, 약을 더 먹기 전에 진료에서 복용 횟수부터 점검받는 것이 좋습니다.
+다만 이 복용 일수는 약마다 다르게 정리됩니다. 국제두통학회의 국제두통질환분류 3판(ICHD-3)은 약물과용두통을 이미 두통 질환이 있는 사람에게서 두통이 한 달 15일 이상 나타나고, 급성기 약을 3개월 넘게 규칙적으로 과용한 결과로 생긴 경우로 정의합니다. 과용으로 보는 복용 일수는 약에 따라 달라서, 트립탄과 서로 다른 계열 성분이나 카페인 같은 보조 성분이 섞인 복합 진통제는 한 달 10일 이상, 아세트아미노펜이나 소염진통제 같은 비오피오이드 진통제는 한 달 15일 이상입니다. 같은 분류는 이 일수가 정식 근거보다 전문가 의견에 기초한 값이라고도 밝힙니다.
+
+그래서 한 달에 15일을 채우지 않았어도 트립탄이나 복합 진통제를 자주 쓰고 있다면 점검이 필요합니다. 두통이 올 때마다 약을 먹는데 두통 횟수가 오히려 늘고 있다면, 약을 더 먹기 전에 진료에서 먹는 약의 종류와 복용한 날수부터 점검받으세요. 처방받아 먹는 약은 임의로 끊지 말고 처방한 의사와 상의해야 합니다.
 
 발작이 잦으면 예방 치료를 따로 고려합니다
 
@@ -149,3 +151,15 @@ https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=3187
 
 편두통 - 두통 - MSD 매뉴얼 일반인용
 https://www.msdmanuals.com/ko/home/%EB%87%8C-%EC%B2%99%EC%88%98-%EC%8B%A0%EA%B2%BD-%EC%9E%A5%EC%95%A0/%EB%91%90%ED%86%B5/%ED%8E%B8%EB%91%90%ED%86%B5
+
+8.2 Medication-overuse headache (MOH) - ICHD-3 국제두통질환분류 3판
+https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/
+
+8.2.2 Triptan-overuse headache - ICHD-3 국제두통질환분류 3판
+https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-2-triptan-overuse-headache/
+
+8.2.3 Non-opioid analgesic-overuse headache - ICHD-3 국제두통질환분류 3판
+https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-3-simple-analgesic-overuse-headache/
+
+8.2.5 Combination-analgesic-overuse headache - ICHD-3 국제두통질환분류 3판
+https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-5-combination-analgesic-overuse-headache/

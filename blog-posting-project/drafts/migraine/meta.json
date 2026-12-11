@@ -100,7 +100,7 @@
   },
   {
    "level": 3,
-   "text": "진통제를 월 15일 이상 석 달 넘게 먹으면 약물과용두통이 될 수 있습니다",
+   "text": "급성기 약을 자주 오래 먹으면 약물과용두통이 될 수 있고, 기준 일수는 약에 따라 다릅니다",
    "kind": "content"
   },
   {
@@ -150,7 +150,23 @@
   {
    "title": "편두통 - 두통 - MSD 매뉴얼 일반인용",
    "url": "https://www.msdmanuals.com/ko/home/%EB%87%8C-%EC%B2%99%EC%88%98-%EC%8B%A0%EA%B2%BD-%EC%9E%A5%EC%95%A0/%EB%91%90%ED%86%B5/%ED%8E%B8%EB%91%90%ED%86%B5"
+  },
+  {
+   "title": "8.2 Medication-overuse headache (MOH) - ICHD-3 국제두통질환분류 3판",
+   "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/"
+  },
+  {
+   "title": "8.2.2 Triptan-overuse headache - ICHD-3 국제두통질환분류 3판",
+   "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-2-triptan-overuse-headache/"
+  },
+  {
+   "title": "8.2.3 Non-opioid analgesic-overuse headache - ICHD-3 국제두통질환분류 3판",
+   "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-3-simple-analgesic-overuse-headache/"
+  },
+  {
+   "title": "8.2.5 Combination-analgesic-overuse headache - ICHD-3 국제두통질환분류 3판",
+   "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-5-combination-analgesic-overuse-headache/"
   }
  ],
- "generated": "2026-12-07 17:40"
+ "generated": "2026-12-11 22:38"
 }
