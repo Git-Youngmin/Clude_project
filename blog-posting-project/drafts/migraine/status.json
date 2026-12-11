@@ -1,6 +1,6 @@
 {
  "slug": "migraine",
- "state": "ready_for_codex",
+ "state": "blocked",
  "history": [
   {
    "state": "ready_for_codex",
@@ -18,12 +18,18 @@
    "at": "2026-12-11 13:38",
    "by": "claude",
    "note": "약물과용두통 기준 수정: MSD의 월 15일 이상 설명에 국제두통질환분류 3판(ICHD-3)의 약물별 기준(트립탄·복합 진통제 월 10일 이상, 비오피오이드 진통제 월 15일 이상, 3개월 초과, 두통 월 15일 이상)을 구분해 넣고 ICHD-3 참고 자료 4개를 추가함"
+  },
+  {
+   "state": "blocked",
+   "at": "2026-12-11T23:00:34+09:00",
+   "by": "codex",
+   "note": "body.txt의 “두통 없이 시야나 균형만 이상한 경우도 따로 확인해야 합니다” 구간은 일과성 허혈 발작 감별을 언급하면서 처음 생긴 시야·감각·균형 이상을 “진료에서 확인하세요”로 안내합니다. 두통 없이도 뇌졸중이 의심되는 신경 증상이 갑자기 발생하면, 사라졌더라도 즉시 119에 연락해 응급 평가를 받아야 한다는 안내가 필요합니다. 원고 작성자가 이 구간을 수정하고 ready_for_codex로 전환해 주세요. 근거: 질병관리청 국가건강정보포털 https://health.kdca.go.kr/healthinfo/biz/health/ccvdInfo/ccvcdInfo/cbvcacdInfoMain.do 및 NICE NG128 https://www.nice.org.uk/guidance/NG128/chapter/recommendations"
   }
  ],
  "codex": {
   "images_done": false,
   "draft_saved": false,
   "tags_entered": null,
-  "notes": ""
+  "notes": "body.txt의 “두통 없이 시야나 균형만 이상한 경우도 따로 확인해야 합니다” 구간은 일과성 허혈 발작 감별을 언급하면서 처음 생긴 시야·감각·균형 이상을 “진료에서 확인하세요”로 안내합니다. 두통 없이도 뇌졸중이 의심되는 신경 증상이 갑자기 발생하면, 사라졌더라도 즉시 119에 연락해 응급 평가를 받아야 한다는 안내가 필요합니다. 원고 작성자가 이 구간을 수정하고 ready_for_codex로 전환해 주세요. 근거: 질병관리청 국가건강정보포털 https://health.kdca.go.kr/healthinfo/biz/health/ccvdInfo/ccvcdInfo/cbvcacdInfoMain.do 및 NICE NG128 https://www.nice.org.uk/guidance/NG128/chapter/recommendations"
  }
 }
