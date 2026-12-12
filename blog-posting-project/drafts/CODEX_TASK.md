@@ -17,7 +17,7 @@
 - 처리할 폴더: `drafts/<slug>/` (title.txt, body.txt, tags.txt, meta.json, image_brief.md, status.json, images/)
 
 [1단계: 사진]
-- `image_brief.md`를 읽고 세로형 인포그래픽 5장(img1.png~img5.png)을 만든다. 각 구간의 내용을 3~4개 설명 상자에 충분히 요약한다.
+- `image_brief.md`를 읽고 정사각형 인포그래픽 5장(img1.png~img5.png)을 만든다. 각 구간을 설명하는 큰 삽화나 도식과, 3~4개 설명 상자에 각각 대응하는 작은 그림을 넣는다. 증상 위치, 발생 과정, 검사나 치료 장면에 맞춰 이미지마다 그림을 달리하고 글은 짧게 쓴다(§4).
 - 기존 발행 글의 하늘색·남색 의료 인포그래픽 스타일을 따른다. 한글 설명과 수치는 본문 및 출처와 대조하고 오탈자를 확인한다. 실제 사람 얼굴·실제 병원·브랜드·제품 로고, 확인되지 않은 주장·수치·가짜 차트·전후 비교, 자극적인 부위 묘사는 금지한다.
 - 사진을 직접 만들 수 없으면 `images/PROMPTS.md`에 사진별 프롬프트만 적고 state를 `blocked`로 두고 멈춘다.
 - 다 만들면 status.json의 `codex.images_done`을 true, state를 `images_done`으로 바꾸고 history에 시각을 추가한다(KST). 만든 사진의 파일 이름과 sha256은 status.json의 `codex.images`에 목록으로 적는다(사진 파일은 git에 올리지 않는다).
