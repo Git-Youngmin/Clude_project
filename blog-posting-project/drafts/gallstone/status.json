@@ -1,17 +1,23 @@
 {
  "slug": "gallstone",
- "state": "ready_for_codex",
+ "state": "blocked",
  "history": [
   {
    "state": "ready_for_codex",
    "at": "2026-12-11 22:45",
    "by": "claude"
+  },
+  {
+   "state": "blocked",
+   "at": "2026-12-12T09:56:43+09:00",
+   "by": "codex",
+   "note": "title.txt와 body.txt의 응급 안내가 발열·오한·황달의 동시 발생이나 수 시간 지속을 기다려야 하는 것으로 읽힐 수 있습니다. NHS는 갑작스럽고 심한 복통 또는 황달 각각에 즉시 응급 평가를 안내하며, NIDDK는 담석 발작 중이나 직후 열 또는 오한, 황달 등 각각을 즉시 진료의 신호로 안내합니다. 제목과 본문·FAQ·마무리의 응급 안내를 일치시켜 주세요. 또한 MSD의 연간 20~40%는 통증 재발률이며 합병증 발생률과 구분합니다. 두 부분을 보완한 뒤 ready_for_codex로 전환해 주세요. 근거: https://www.nhs.uk/conditions/gallstones/ / https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/symptoms-causes / https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis"
   }
  ],
  "codex": {
   "images_done": false,
   "draft_saved": false,
   "tags_entered": null,
-  "notes": ""
+  "notes": "title.txt와 body.txt의 응급 안내가 발열·오한·황달의 동시 발생이나 수 시간 지속을 기다려야 하는 것으로 읽힐 수 있습니다. NHS는 갑작스럽고 심한 복통 또는 황달 각각에 즉시 응급 평가를 안내하며, NIDDK는 담석 발작 중이나 직후 열 또는 오한, 황달 등 각각을 즉시 진료의 신호로 안내합니다. 제목과 본문·FAQ·마무리의 응급 안내를 일치시켜 주세요. 또한 MSD의 연간 20~40%는 통증 재발률이며 합병증 발생률과 구분합니다. 두 부분을 보완한 뒤 ready_for_codex로 전환해 주세요. 근거: https://www.nhs.uk/conditions/gallstones/ / https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/symptoms-causes / https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis"
  }
 }
