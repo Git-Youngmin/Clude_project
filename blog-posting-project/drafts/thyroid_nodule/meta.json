@@ -1,0 +1,146 @@
+{
+ "slug": "thyroid_nodule",
+ "source_post": "posts/thyroid_nodule_naver.txt",
+ "title": "갑상선결절, 대부분 암이 아니지만 초음파 소견에 따라 세침검사를 하고 삼킴곤란·호흡곤란이나 급하게 커지면 바로 진료받으세요",
+ "title_candidates": [
+  "갑상선결절, 대부분 암이 아니지만 초음파 소견에 따라 세침검사를 하고 삼킴곤란·호흡곤란이나 급하게 커지면 바로 진료받으세요",
+  "갑상선결절 증상, 대부분 없고 검진 초음파에서 우연히 발견되며 목이 갑자기 붓고 아프면 따로 확인하세요",
+  "갑상선결절 세침검사, 어떤 경우에 하고 결과가 부족하게 나오면 어떻게 되는지 병원 자료로 정리했습니다",
+  "갑상선결절 암 확률, 자료마다 4~25%와 5%로 다른 이유와 초음파에서 악성을 의심하는 소견",
+  "갑상선결절 수술, 암이 의심되거나 압박 증상이 있을 때 고려하고 양성이면 초음파로 추적하는 이유"
+ ],
+ "tags": [
+  "#갑상선결절",
+  "#갑상선혹",
+  "#갑상선초음파",
+  "#갑상선세침검사",
+  "#갑상선결절증상"
+ ],
+ "category_hint": "건강 정보(발행 때 사용자가 에디터에서 최종 선택)",
+ "headings": [
+  {
+   "level": 2,
+   "text": "갑상선결절은 흔하고 대부분 증상이 없어 검진에서 우연히 발견됩니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "얼마나 흔한지는 자료마다 설명이 다릅니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "대부분 증상이 없고 원인은 분명하지 않습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "결절이라고 불러도 안에 든 조직은 여러 가지입니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "이런 증상이 있으면 정기 추적을 기다리지 말고 바로 진료받으세요",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "삼키기 힘들거나 숨이 차면 결절이 식도나 기도를 누르는 중일 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "목이 갑자기 커지면서 아프면 결절 안에 출혈이 생겼을 수 있습니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "몇 달 사이 빠르게 커지거나 목소리가 쉬면 암 가능성을 확인해야 합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "갑상선결절은 어떻게 검사하고 암은 어떻게 가려내나요?",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "혈액검사와 스캔은 갑상선 기능을 보는 검사입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "초음파는 크기와 모양을 보지만 이것만으로 암을 진단하지는 못합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "세침검사는 초음파 소견과 크기를 보고 결정합니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "결절은 어떻게 치료하고 언제 수술하나요?",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "양성이면 정기 초음파로 추적하는 것이 일반적입니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "암이 의심되거나 증상이 있거나 미용상 문제가 크면 수술을 고려합니다",
+   "kind": "content"
+  },
+  {
+   "level": 3,
+   "text": "암으로 확인되면 대부분 유두암이고 치료 성적이 좋은 편입니다",
+   "kind": "content"
+  },
+  {
+   "level": 2,
+   "text": "자주 묻는 질문",
+   "kind": "faq"
+  },
+  {
+   "level": 2,
+   "text": "함께 읽어보면 좋은 글",
+   "kind": "related"
+  },
+  {
+   "level": 2,
+   "text": "참고 자료",
+   "kind": "refs"
+  }
+ ],
+ "internal_links": [
+  {
+   "title": "목디스크 증상, 뒷목 통증에 팔과 손가락 저림이 이어지면 목 신경 문제부터 의심하세요",
+   "url": "https://blog.naver.com/hym980610/224478378606"
+  },
+  {
+   "title": "2026년 건강검진 대상자, 짝수년생이면 12월 31일 전에 받으세요",
+   "url": "https://blog.naver.com/hym980610/224431375006"
+  }
+ ],
+ "references": [
+  {
+   "title": "갑상선 결절 - 의학정보 - 서울대학교병원",
+   "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AA000539"
+  },
+  {
+   "title": "갑상선/부갑상선 초음파 - 의학정보 - 서울대학교병원",
+   "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=TEST&medid=BA000024"
+  },
+  {
+   "title": "갑상선 결절(Thyroid nodule) - 질환백과 - 서울아산병원",
+   "url": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=31803"
+  },
+  {
+   "title": "갑상샘 암 - 갑상선 장애 - MSD 매뉴얼 일반인용",
+   "url": "https://www.msdmanuals.com/ko/home/%ED%98%B8%EB%A5%B4%EB%AA%AC-%EB%B0%8F-%EB%8C%80%EC%82%AC-%EC%9E%A5%EC%95%A0/%EA%B0%91%EC%83%81%EC%84%A0-%EC%9E%A5%EC%95%A0/%EA%B0%91%EC%83%81%EC%83%98-%EC%95%94"
+  }
+ ],
+ "generated": "2026-12-14 11:05"
+}
