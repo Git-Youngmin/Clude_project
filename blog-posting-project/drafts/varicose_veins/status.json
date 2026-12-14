@@ -1,0 +1,17 @@
+{
+ "slug": "varicose_veins",
+ "state": "ready_for_codex",
+ "history": [
+  {
+   "state": "ready_for_codex",
+   "at": "2026-12-15 08:50",
+   "by": "claude"
+  }
+ ],
+ "codex": {
+  "images_done": false,
+  "draft_saved": false,
+  "tags_entered": null,
+  "notes": ""
+ }
+}
