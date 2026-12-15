@@ -1,17 +1,59 @@
 {
  "slug": "varicose_veins",
- "state": "ready_for_codex",
+ "state": "published",
  "history": [
   {
    "state": "ready_for_codex",
    "at": "2026-12-15 08:50",
    "by": "claude"
+  },
+  {
+   "state": "images_done",
+   "at": "2026-12-15T10:10:05+09:00",
+   "by": "codex"
+  },
+  {
+   "state": "draft_saved",
+   "at": "2026-12-15T10:10+09:00",
+   "by": "codex"
+  },
+  {
+   "state": "published",
+   "at": "2026-12-15T10:11:35+09:00",
+   "by": "codex",
+   "note": "임시저장본 재개봉 후 제목·원고 대조. 본문·FAQ 19, 참고 자료 출처명·URL 13, 네이버 소제목 7개, 3단 소제목·FAQ 질문 굵게 16개, 이미지 5장 AI 표시·첫 이미지 대표·이미지 뒤 빈 본문 문단 5곳, 관련 글 카드 2개를 확인. 원본 태그 본문 입력. 별도 이미지 대체 텍스트 입력란은 확인되지 않아 미입력. 발행본 제목·도입부와 네이버 RSS 발행 시각 확인."
   }
  ],
  "codex": {
-  "images_done": false,
-  "draft_saved": false,
+  "images_done": true,
+  "draft_saved": true,
   "tags_entered": null,
-  "notes": ""
+  "notes": "임시저장본 재개봉 후 제목·원고 대조. 본문·FAQ 19, 참고 자료 출처명·URL 13, 네이버 소제목 7개, 3단 소제목·FAQ 질문 굵게 16개, 이미지 5장 AI 표시·첫 이미지 대표·이미지 뒤 빈 본문 문단 5곳, 관련 글 카드 2개를 확인. 원본 태그 본문 입력. 별도 이미지 대체 텍스트 입력란은 확인되지 않아 미입력. 발행본 제목·도입부와 네이버 RSS 발행 시각 확인.",
+  "draft_saved_at": "2026-12-15T10:10+09:00",
+  "images": [
+   {
+    "file": "img1.png",
+    "sha256": "867aad68ca78a005edf61b4d29949b0656e11d0cc5dde62890e2b206ba109ddd"
+   },
+   {
+    "file": "img2.png",
+    "sha256": "00facd7c191724c466191083220a269c9bd261c7963991585ae139ee4b3a6ab5"
+   },
+   {
+    "file": "img3.png",
+    "sha256": "696b97e44362be557c2a86aeb734d56788cf9d019be1b08a3376864eaf801a49"
+   },
+   {
+    "file": "img4.png",
+    "sha256": "e510247a5172f2d04ef5a16151b7665fa6b5704bc403b059724776eae74c9b50"
+   },
+   {
+    "file": "img5.png",
+    "sha256": "dbfa66cceaab0261c350fb1d514874cbf4e93264def23990cf653cab7b904b62"
+   }
+  ],
+  "published_url": "https://blog.naver.com/hym980610/224516691370",
+  "post_id": "224516691370",
+  "published_at": "2026-12-15T10:11:35+09:00"
  }
 }
