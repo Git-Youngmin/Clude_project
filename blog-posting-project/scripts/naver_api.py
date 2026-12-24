@@ -5,6 +5,10 @@
   (api.ncloud-docs.com/docs/naver-api-hub-overview, 2026-10-04 확인: 주소 naverapihub.apigw.ntruss.com,
    헤더 X-NCP-APIGW-API-KEY-ID / X-NCP-APIGW-API-KEY. 한도: 검색 하루 25,000·월 775,000회, 트렌드 월 50,000회,
    키당 초당 50회, 초과 시 429. 월 한도의 50·80·100%에서 콘솔이 이메일 알림을 보낸다)
+- **검색 API 제한 변경(2027-01-25 16:00 KST 적용, 네이버 클라우드 안내 메일 2026-12-24)**: 애플리케이션당 하루 5,000건·초당 20건,
+  display 최대 20, start 최대 181, sort=date 미제공, total 최대 200(넘어도 200). 지역 검색의 display·start는 그대로(이 저장소는 안 씀).
+  검색어 트렌드는 안내에 언급이 없다. 적용 시각 전에는 이전 값으로 동작한다. 값은 hub_spec(), 여러 쪽 조회는 hub_search()를 쓴다.
+  환경변수 HUB_SPEC=new(또는 old)로 미리 시험할 수 있다
 모든 네이버 API 호출은 이 모듈로만 한다.
 
 사용(상태 확인):
@@ -27,6 +31,11 @@ LOG = ROOT / '.cache' / 'naver_api_log.jsonl'
 # 엔드포인트 묶음별 (최소 간격 초, 60초당 최대 호출 수). 자체 보수 기준
 LIMITS = {'keywordstool': (2.0, 15), 'estimate': (1.0, 30), 'other': (1.0, 30),
           'hub_search': (0.25, 120), 'hub_trend': (0.5, 60)}   # HUB 공식 한도(초당 50회)보다 훨씬 낮게
+KST = datetime.timezone(datetime.timedelta(hours=9))
+HUB_CHANGE_AT = datetime.datetime(2027, 1, 25, 16, 0, tzinfo=KST)
+# display: 한 번에 받는 수 / start_max: 조회 시작 위치 상한 / total_cap: 총 결과 수가 잘리는 값 / date_sort: 최신순 제공
+HUB_OLD = {'display': 100, 'start_max': 1000, 'total_cap': None, 'date_sort': True}
+HUB_NEW = {'display': 20, 'start_max': 181, 'total_cap': 200, 'date_sort': False}
 COOLDOWN = 300      # 마지막 429 이후 모든 호출 중단 시간(초). 공식 가이드 "최소 5분"
 RETRY_WAIT = 60     # 429 직후 한 번만 재시도하기 전 대기(초)
 
@@ -197,6 +206,50 @@ def hub_request(method, uri, query=None, body=None, n=1):
                 sys.exit(f'인증 실패(401): Client ID·Secret 또는 애플리케이션의 API 권한을 확인하세요. 응답: {text}')
             sys.exit(f'API HUB 오류 {e.code} ({uri}): {text}')
     return {}
+
+
+def hub_spec(now=None):
+    """지금 적용되는 검색 API 제한."""
+    forced = os.environ.get('HUB_SPEC', '').strip()
+    if forced in ('old', 'new'):
+        return HUB_NEW if forced == 'new' else HUB_OLD
+    return HUB_NEW if (now or datetime.datetime.now(KST)) >= HUB_CHANGE_AT else HUB_OLD
+
+
+def hub_window():
+    """검색 API로 볼 수 있는 결과의 끝 위치(이전 1,000개, 새 기준 200개)."""
+    spec = hub_spec()
+    return spec['total_cap'] or spec['start_max']
+
+
+def hub_truncated(total):
+    """볼 수 있는 범위 밖에 결과가 더 있을 수 있는지. 새 기준은 total이 200에서 잘리므로 200이면 더 있다고 본다."""
+    cap = hub_spec()['total_cap']
+    return total >= cap if cap else total > hub_window()
+
+
+def hub_pages(uri, query, sort='sim', want=1000):
+    """제한에 맞춰 나눠 조회하며 (시작 위치, 응답)을 차례로 돌려준다. want개까지만 본다(찾으면 호출한 쪽에서 멈춘다)."""
+    spec, start = hub_spec(), 1
+    last = min(want, hub_window())
+    while True:
+        res = hub_request('GET', uri, query={'query': query, 'display': spec['display'], 'start': start,
+                                             'sort': sort, 'format': 'json'})
+        yield start, res
+        nxt = start + spec['display']
+        if not res.get('items') or nxt > min(res.get('total', 0), last, spec['start_max']):
+            return
+        start = nxt
+
+
+def hub_search(uri, query, sort='sim', want=100):
+    """검색 결과를 want개까지 모아 {'total', 'items'}로 돌려준다."""
+    total, items = 0, []
+    for start, res in hub_pages(uri, query, sort, want):
+        if start == 1:
+            total = res.get('total', 0)
+        items += res.get('items', [])
+    return {'total': total, 'items': items[:want]}
 
 
 def status():

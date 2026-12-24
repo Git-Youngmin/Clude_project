@@ -14,6 +14,9 @@
 지표 (모두 판단 보조용 상대값. 확정 판단은 사람이)
   검색량·입찰가·가치지수 : keyword_volume.py와 같음 (가치지수 = 검색량×모바일 중간 입찰가/100만)
   문서수   : 블로그 검색 결과 총 개수(블로그 검색 API total)
+  ※ 2027-01-25 16:00(KST)부터 검색 API가 총 개수를 200에서 자르고 최신순을 없앤다(naver_api.py 설명).
+    그때부터 문서수는 200 미만일 때만 남고(포화도·등급도 같음), 월발행·황금점수·최근7일·뉴스7일은 빈 칸('-')이 된다.
+    점수(score_v2.py)는 마지막 측정값을 이어 쓴다. 아래 설명의 100개·최신순은 적용 전 기준이다
   포화도   : 문서수 ÷ 월 검색량. 낮을수록 검색량 대비 글이 적다. 문서수에 tistory 등 외부 블로그가 섞여 있다
   등급     : 포화도 기준 S(<0.5) A(0.5~1) B(1~3) C(3 이상). 마피아넷 황금키워드 가이드의 구간을 빌림(2026-10-04 사용자 제공 PDF).
              단일어 키워드끼리 비교할 때만 의미가 있다(여러 단어 키워드는 문서수가 부풀어 C로 쏠림). 참고용
@@ -59,9 +62,8 @@ INTENTS = [('비용', ('비용', '가격', '금액', '수술비', '보험', '실
 AGES = {'30': ['5', '6', '7', '8', '9', '10', '11'], '40': ['7', '8', '9', '10', '11'], '50': ['9', '10', '11']}
 
 
-def blog_search(q, sort, display=100):
-    return naver_api.hub_request('GET', '/search/v1/blog', query={'query': q, 'display': display, 'start': 1,
-                                                                   'sort': sort, 'format': 'json'})
+def blog_search(q, sort, want=100):
+    return naver_api.hub_search('/search/v1/blog', q, sort, want)
 
 
 def mine(item):
@@ -69,16 +71,21 @@ def mine(item):
 
 
 def competition(q):
-    """문서수, 내 순위·주소 (정확도순 1회) + 최근 7일 발행 수 (최신순 1회)."""
+    """(문서수, 최근 7일 발행 수, 내 순위, 주소, 월발행). 잴 수 없는 값은 ''.
+    정확도순 상위 100개(새 기준은 20개씩 5회) + 최신순 100개(새 기준에는 없음)."""
     sim = blog_search(q, 'sim')
     rank, url = '-', ''
     for i, it in enumerate(sim.get('items', []), 1):
         if mine(it):
             rank, url = i, it.get('link', '').split('?')[0]
             break
-    new = blog_search(q, 'date')
-    items = new.get('items', [])
-    return sim.get('total', 0), new_posts(items, 7), rank, url, new_posts(items, 30, naver_only=True)
+    spec = naver_api.hub_spec()
+    total = sim.get('total', 0)
+    docs = '' if spec['total_cap'] and total >= spec['total_cap'] else total   # 잘린 값은 문서수가 아니다
+    if not spec['date_sort']:
+        return docs, '', rank, url, ''
+    items = blog_search(q, 'date').get('items', [])
+    return docs, new_posts(items, 7), rank, url, new_posts(items, 30, naver_only=True)
 
 
 def new_posts(items, days, naver_only=False):
@@ -97,7 +104,9 @@ def new_posts(items, days, naver_only=False):
 
 
 def news7(q):
-    """최근 7일 뉴스 기사 수(최신순 100개 기준). 100개가 7일 안에 다 차면 일수로 환산."""
+    """최근 7일 뉴스 기사 수(최신순 100개 기준). 100개가 7일 안에 다 차면 일수로 환산. 최신순이 없으면 ''."""
+    if not naver_api.hub_spec()['date_sort']:
+        return ''
     res = naver_api.hub_request('GET', '/search/v1/news', query={'query': q, 'display': 100, 'start': 1, 'sort': 'date'})
     today = datetime.datetime.now(datetime.timezone.utc).date()
     dates = []
@@ -182,9 +191,10 @@ def load_today():
     if not OUT.exists():
         return {}
     today = datetime.date.today().isoformat()
+    need_news = naver_api.hub_spec()['date_sort']   # 최신순이 없으면 뉴스7일은 늘 빈 칸
     with OUT.open(encoding='utf-8-sig') as f:
         # 새 지표(grade 등)가 없는 예전 행은 다시 분석한다
-        return {(r['keyword'], r['ages']): r for r in csv.DictReader(f) if r['date'] == today and r.get('band') and r.get('news7') not in (None, '') and r.get('peak_vol') is not None}
+        return {(r['keyword'], r['ages']): r for r in csv.DictReader(f) if r['date'] == today and r.get('band') and (not need_news or r.get('news7') not in (None, '')) and r.get('peak_vol') is not None}
 
 
 def migrate():
@@ -245,12 +255,12 @@ def main():
             continue
         r = rows[k]
         docs, recent, rank, url, month = comp[k]
-        sat = round(docs / r['total'], 2) if r['total'] else ''
+        sat = round(docs / r['total'], 2) if r['total'] and docs != '' else ''
         pct, peak, season, ratio = tr.get(k, ('', '', '', ''))
         out.append({'date': c['today'], 'keyword': k, 'total': r['total'], 'bid': r['bid'], 'value': r['value'],
                     'docs': docs, 'saturation': sat, 'recent7': recent, 'my_rank': rank, 'my_url': url,
                     'trend_pct': pct, 'peak_month': peak, 'ages': ages,
-                    'grade': grade(sat), 'naver_month': month, 'golden': round(r['total'] / (month + 1), 1),
+                    'grade': grade(sat), 'naver_month': month, 'golden': round(r['total'] / (month + 1), 1) if month != '' else '',
                     'band': band(r['total'], sat), 'intent': intent(k), 'season': season,
                     'news7': news[k], 'peak_vol': round(r['total'] * ratio) if ratio else '',
                     'clicks': r.get('clicks', '')})
@@ -270,14 +280,15 @@ def main():
     print(f"내 수준: {a.level} (✕ = 이 수준으로는 어려움, 추정 기준)")
     print(f"{'':2}{'키워드':<14}{'검색량':>8}{'입찰가':>8}{'가치':>7}{'포화도':>7}{'등급':>3}{'월발행':>7}{'황금':>7}"
           f"{'공략':>4}{'의도':>4}{'추세':>6}{'성수기':>5}{'시즌':>5}{'성수기량':>7}{'광고클릭':>6}{'뉴스7일':>6}")
+    shown = lambda v: '-' if v in (None, '') else str(v)   # 잴 수 없었던 값은 0이 아니라 '-'
     for r in out:
         pct = f"{int(r['trend_pct']):+d}%" if str(r['trend_pct']).lstrip('-').isdigit() else '-'
         bid = int(r['bid']) if str(r['bid']).isdigit() else 0
         print(f"{'' if ok(r) else '✕':2}{r['keyword']:<14}{int(r['total']):>8,}{bid:>8,}{float(r['value'] or 0):>7}"
-              f"{str(r['saturation']):>7}{r['grade']:>3}{str(r['naver_month']):>7}{str(r['golden']):>7}"
+              f"{shown(r['saturation']):>7}{shown(r['grade']):>3}{shown(r['naver_month']):>7}{shown(r['golden']):>7}"
               f"{r['band']:>4}{r['intent']:>4}{pct:>6}{r['peak_month'] or '-':>5}{str(r['season'] or '-'):>5}"
               f"{str(r.get('peak_vol') or '-'):>8}{str(r.get('clicks') if r.get('clicks') not in (None, '') else '-'):>7}"
-              f"{str(r.get('news7') or 0):>6}")
+              f"{shown(r.get('news7')):>6}")
     print('\n해석: 등급 S·A와 황금점수↑ = 수요 대비 글이 적음 · 공략 = 필요한 블로그 수준 · 시즌 2 이상 = 시기 집중'
           ' · 성수기량 = 성수기 예상 월 검색량 · 광고클릭↑ = 상업성 · 뉴스7일↑ = 지금 이슈'
           '\n저장: index/keyword_research.csv, 검색량은 index/keyword_volume.csv. 호출 현황: python scripts/naver_api.py --status')

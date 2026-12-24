@@ -130,11 +130,46 @@ def components(r, P, ov, kw, now_month):
     return dict(D=D, P=Pr, V=V, T=T, Se=Se, Tr=tr, S=S, E=E, O=O, K=K, C=C, Q=Q, score=score, old=old)
 
 
-def latest_rows():
-    out = {}
-    for r in read('index/keyword_research.csv'):
-        out[r['keyword'].replace(' ', '')] = r      # 날짜순 파일이라 마지막 행이 최신
+MEASURED = ('naver_month', 'saturation')   # 검색 API 새 제한(2027-01-25) 뒤에는 빈 칸으로 쌓이는 지표
+
+
+def median(values):
+    s = sorted(values)
+    n = len(s)
+    return (s[(n - 1) // 2] + s[n // 2]) / 2 if n else 0.0
+
+
+def fill_missing(history):
+    """키워드별 최신 행. 월발행·포화도가 비었으면 같은 키워드의 마지막 측정값('*'), 그것도 없으면
+    전체 측정값의 중앙값('~')을 넣는다. 빈 값을 0으로 두면 수요 항이 0이 되어 점수가 사라진다."""
+    out, seen = {}, {}
+    medians = {f: median([num(r[f]) for r in history if r.get(f)]) for f in MEASURED}
+    for r in history:                               # 날짜순 파일이라 뒤 행이 최신
+        k = r['keyword'].replace(' ', '')
+        out[k] = dict(r)
+        seen.setdefault(k, {}).update({f: r[f] for f in MEASURED if r.get(f)})
+    for k, r in out.items():
+        r['_mark'] = ''
+        for f in MEASURED:
+            if not r.get(f):
+                r[f] = seen[k].get(f) or str(medians[f])
+                r['_mark'] = '*' if seen[k].get(f) and r['_mark'] != '~' else '~'
     return out
+
+
+def latest_rows():
+    return fill_missing(read('index/keyword_research.csv'))
+
+
+def monthly_or_median(c, cal):
+    """발행 글의 월발행. 비어 있으면(새 제한 뒤 기록) 다른 글의 중앙값으로 점수를 계산한다."""
+    return c['monthly_posts'] or str(median([num(x['monthly_posts']) for x in cal if x['monthly_posts']]))
+
+
+def spearman_known(xs, ys):
+    """값이 빈 글은 빼고 순위상관."""
+    pairs = [(float(x), y) for x, y in zip(xs, ys) if x not in ('', None)]
+    return spearman([x for x, _ in pairs], [y for _, y in pairs]) if len(pairs) >= 2 else 0.0
 
 
 def rank(v):
@@ -200,7 +235,9 @@ def main():
         ms = ' / '.join(f"{g} {CLICK['m'][g]:.2f}배" for g in sorted(CLICK['m'], key=lambda x: -CLICK['m'][x]) if CLICK['clicks'].get(g))
         print(f"  클릭 항 K: 반영 비중 w={CLICK['w']:.3f} (클릭 {CLICK['n']}건 관측, {CLICK['start']}~{CLICK['end']}). 분류별 클릭률 배수(수축 후): {ms}. 그 외 분류 1.00배")
     for k, r, c in sorted(res, key=lambda x: -x[2]['score']):
-        print(f"{k:<14}{100*c['score']/top:>5.0f} {c['D']:>5.2f}{c['P']:>5.2f}{c['V']:>5.2f}{c['T']:>5.1f}{c['Se']:>5.2f}{c['Tr']:>5.2f}{c['S']:>6.2f}{c['E']:>6.2f}{c['O']:>5.2f}{c['K']:>6.3f}{c['C']:>6.2f}{c['Q']:>6.2f}{100*c['old']/top_old:>6.0f}  {num(r.get('saturation')):.1f}/{num(r['bid']):,.0f}/{num(r['total']):,.0f}/{num(r.get('naver_month')):,.0f}")
+        print(f"{k:<14}{100*c['score']/top:>5.0f} {c['D']:>5.2f}{c['P']:>5.2f}{c['V']:>5.2f}{c['T']:>5.1f}{c['Se']:>5.2f}{c['Tr']:>5.2f}{c['S']:>6.2f}{c['E']:>6.2f}{c['O']:>5.2f}{c['K']:>6.3f}{c['C']:>6.2f}{c['Q']:>6.2f}{100*c['old']/top_old:>6.0f}  {num(r.get('saturation')):.1f}/{num(r['bid']):,.0f}/{num(r['total']):,.0f}/{num(r.get('naver_month')):,.0f}{r['_mark']}")
+    if any(r['_mark'] for _, r, _ in res):
+        print("  * 월발행·포화도는 마지막으로 잰 값  ~ 잰 적이 없어 전체 중앙값(검색 API 제한 때문에 새로 잴 수 없음)")
 
 
 def fit(P, ov, a, now_month):
@@ -209,14 +246,15 @@ def fit(P, ov, a, now_month):
     tm = a.time or [s['time'] for s in snaps if s['date'] == date][-1]
     cur = [s for s in snaps if s['date'] == date and s['time'] == tm]
     rows = []
-    for c in read('index/calibration.csv'):
+    cal = read('index/calibration.csv')
+    for c in cal:
         hit = [s for s in cur if s['title_head'].startswith(c['views_key'])]
         if not hit or not c['published']:
             continue
         days = (datetime.date.fromisoformat(date) - datetime.date.fromisoformat(c['published'])).days
         if days < 0:
             continue
-        r = dict(bid=c['bid'], total=c['total'], monthly_posts=c['monthly_posts'], intent=c['intent'])
+        r = dict(bid=c['bid'], total=c['total'], monthly_posts=monthly_or_median(c, cal), intent=c['intent'])
         sc = components(r, P, ov, c['keyword'], now_month)['score']
         rows.append((c, int(hit[0]['views']), days, sc))
     print(f'스냅샷 {date} {tm} · 매칭 {len(rows)}편')
@@ -226,7 +264,7 @@ def fit(P, ov, a, now_month):
     print('순위상관(조회수와): v0 %s · 입찰가 %s · 월발행 %s' % (
         spearman([s for *_, s in rows], views),
         spearman([float(c['bid']) for c, *_ in rows], views),
-        spearman([float(c['monthly_posts']) for c, *_ in rows], views)))
+        spearman_known([c['monthly_posts'] for c, *_ in rows], views)))
     print('주의: v0는 사전지식 가중치이고 이 표본은 20편 미만이라 방향만 본다. 경과일이 다른 글이 섞여 있다.')
 
 
@@ -246,7 +284,7 @@ def log_all(P, ov, now_month):
             days = (datetime.date.fromisoformat(date) - datetime.date.fromisoformat(c['published'])).days
             if days < 0:
                 continue
-            r = dict(bid=c['bid'], total=c['total'], monthly_posts=c['monthly_posts'], intent=c['intent'])
+            r = dict(bid=c['bid'], total=c['total'], monthly_posts=monthly_or_median(c, cal), intent=c['intent'])
             rows.append((c, int(hit[0]['views']), days, components(r, P, ov, c['keyword'], now_month)['score']))
         if len(rows) < 5:
             continue
@@ -256,8 +294,10 @@ def log_all(P, ov, now_month):
             return spearman([f(x) for x in rows], y)
         out.append(dict(date=date, time=tm, n=len(rows),
                         v0=sp(lambda x: x[3], v), v0_perday=sp(lambda x: x[3], vd),
-                        bid=sp(lambda x: float(x[0]['bid']), v), monthly=sp(lambda x: float(x[0]['monthly_posts']), v),
-                        total=sp(lambda x: float(x[0]['total']), v), golden=sp(lambda x: float(x[0]['golden']), v)))
+                        bid=sp(lambda x: float(x[0]['bid']), v),
+                        monthly=spearman_known([x[0]['monthly_posts'] for x in rows], v),
+                        total=sp(lambda x: float(x[0]['total']), v),
+                        golden=spearman_known([x[0]['golden'] for x in rows], v)))
     import csv as _csv
     path = ROOT / 'index/calibration_log.csv'
     with open(path, 'w', encoding='utf-8-sig', newline='') as f:

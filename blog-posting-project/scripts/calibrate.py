@@ -69,7 +69,10 @@ def main():
         print(f"{c['views_key'][:11]:<12}{v:>6}{d:>6}{c['total']:>8}{c['bid']:>8}{c['monthly_posts']:>7}{c['golden']:>6}  {c['intent']}")
     if len(rows) >= 5:
         views = [v for _, v, _ in rows]
-        print('\n순위상관(조회수와): ' + ' · '.join(f"{m} {spearman([float(c[m]) for c, _, _ in rows], views)}" for m in METRICS))
+        def corr(m):                          # 값이 빈 글(검색 API 제한 뒤 기록)은 그 지표에서만 뺀다
+            pairs = [(float(c[m]), v) for (c, _, _), v in zip(rows, views) if c[m]]
+            return spearman([x for x, _ in pairs], [y for _, y in pairs]) if len(pairs) >= 2 else '-'
+        print('\n순위상관(조회수와): ' + ' · '.join(f"{m} {corr(m)}" for m in METRICS))
         print(f'표본 {len(rows)}편' + (' (20편 미만이라 방향만 참고)' if len(rows) < 20 else ''))
 
 

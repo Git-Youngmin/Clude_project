@@ -7,13 +7,13 @@
   python scripts/find_published.py --days 30       범위를 넓힘
   python scripts/find_published.py --file posts/x_naver.txt [--dry-run]   특정 글만(이미 등록된 글이면 확인용)
 
-방법: 글 파일의 [제목]을 블로그 검색 API(sort=sim)에 넣고, 결과 최대 1,000개 안에서 내 블로그 글을 찾는다.
+방법: 글 파일의 [제목]을 블로그 검색 API(sort=sim)에 넣고, 결과 최대 1,000개(2027-01-25 16:00부터 200개) 안에서 내 블로그 글을 찾는다.
 - 제목이 같으면(API가 50자 안팎에서 자르므로 앞부분이 같으면) 등록한다(match 열 'api'). 제목이 달라진 글은 유사 후보로만 알리고 등록하지 않는다
   (발행 때 제목을 바꾼 글이 있어서 사용자가 확인한 뒤 sync_published.py --add로 등록한다)
 - 날짜는 API가 일 단위로만 준다(time 열은 비움). 정확한 발행 시각은 RSS 붙여넣기(ROUTINES.md R5)로 보정한다
 - 못 찾으면 '색인 대기'다. 누락이라고 단정하지 않는다(index_check.py 설명과 같다). 보통 발행 하루 안에 잡힌다
-- 제목이 흔해 결과가 1,000개를 넘고 못 찾으면 '판단 불가'다
-- 네이버 블로그·RSS 페이지에는 접속하지 않는다(robots.txt). 공식 검색 API만 쓴다. 호출: 글 1편에 최대 10회
+- 제목이 흔해 결과가 볼 수 있는 범위(1,000개, 새 기준 200개)를 넘고 못 찾으면 '판단 불가'다
+- 네이버 블로그·RSS 페이지에는 접속하지 않는다(robots.txt). 공식 검색 API만 쓴다. 호출: 글 1편에 최대 10회(새 기준은 20개씩 10회)
 등록 뒤에는 python scripts/build_index.py 를 실행한다.
 """
 import argparse, csv, datetime, difflib, html, io, pathlib, re, subprocess, sys
@@ -55,18 +55,12 @@ def added_days_ago(path):
 
 def search_blog(title):
     """제목으로 블로그 검색 API를 훑어 내 블로그 글 목록과 전체 결과 수를 돌려준다."""
-    mine, total, start = [], 0, 1
-    while start <= 1000:
-        res = naver_api.hub_request('GET', '/search/v1/blog', query={'query': title, 'display': 100,
-                                                                      'start': start, 'sort': 'sim'})
+    mine, total = [], 0
+    for start, res in naver_api.hub_pages('/search/v1/blog', title):
         total = res.get('total', 0)
-        items = res.get('items', [])
-        for i, it in enumerate(items, start):
+        for i, it in enumerate(res.get('items', []), start):
             if BLOG in it.get('link', ''):
                 mine.append((i, it))
-        if not items or start + 100 > min(total, 1000):
-            break
-        start += 100
     return mine, total
 
 
@@ -129,8 +123,8 @@ def main():
         if near and near[0][0] >= 0.6:
             r, it = near[0]
             print(f'- {p.name}: 제목이 바뀐 것으로 보이는 후보(유사도 {r:.2f}) {it["link"]} "{html.unescape(re.sub(chr(60)+"[^>]+>", "", it["title"]))[:50]}" → 확인 뒤 sync_published.py --add')
-        elif total > 1000:
-            print(f'- {p.name}: 판단 불가(결과 {total}개로 1,000개 초과)')
+        elif naver_api.hub_truncated(total):
+            print(f'- {p.name}: 판단 불가(결과가 API로 볼 수 있는 {naver_api.hub_window():,}개를 넘음)')
         else:
             print(f'- {p.name}: 색인 대기(결과 {total}개에 내 글 없음). 발행 하루 안에는 흔하다. 내일 다시 실행')
     if found and not a.dry_run:

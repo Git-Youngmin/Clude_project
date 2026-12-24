@@ -9,6 +9,7 @@
   python scripts/topic_scan.py "시드1" "시드2" 지정한 시드만
   python scripts/topic_scan.py --days 3 --n 8  최근 3일, 시드당 8개
 출력: 시드별 최근 기사 제목(중복 제거). 기사 본문·링크는 쓰지 않는다(근거는 쓰기 전에 공식 자료로 따로 확인).
+2027-01-25 16:00(KST)부터 최신순이 없어 정확도순 상위 200개 중 최근 기사만 고른다(시드당 최대 10회 호출). 새 소식이 빠질 수 있다.
 """
 import argparse, datetime, html, re, sys, pathlib
 
@@ -25,7 +26,8 @@ def clean(t):
 
 
 def scan(seed, days, n, seen):
-    res = naver_api.hub_request('GET', '/search/v1/news', query={'query': seed, 'display': 100, 'start': 1, 'sort': 'date'})
+    latest = naver_api.hub_spec()['date_sort']
+    res = naver_api.hub_search('/search/v1/news', seed, 'date' if latest else 'sim', 100 if latest else 200)
     today = datetime.datetime.now(datetime.timezone.utc).date()
     out = []
     for it in res.get('items', []):
