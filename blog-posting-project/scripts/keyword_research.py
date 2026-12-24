@@ -40,7 +40,7 @@
   성수기   : 최근 13개월 중 검색 비율이 가장 높았던 달
   정렬     : 내 수준으로 공략 가능한 것 먼저, 그 안에서 가치지수 순
 """
-import argparse, csv, datetime, pathlib, re, sys
+import argparse, csv, datetime, pathlib, re, sys, time
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import naver_api
 import keyword_volume as kv
@@ -142,6 +142,25 @@ def intent(k):
     return '정보'
 
 
+TREND_ERROR = '검색 트렌드 API 호출 오류'   # 가끔 400으로 오는 일시 오류(2026-12-24, 같은 요청이 다시 하면 성공)
+TREND_WAITS = (3, 10)
+
+
+def trend_request(body, n):
+    """일시 오류는 다시 시도하고, 계속 실패하면 None(그 묶음의 추세는 빈 칸). 다른 오류(인증·429)는 그대로 멈춘다."""
+    for wait in (0,) + TREND_WAITS:
+        if wait:
+            time.sleep(wait)
+        try:
+            return naver_api.hub_request('POST', '/search-trend/v1/search', body=body, n=n)
+        except SystemExit as e:
+            if TREND_ERROR not in str(e):
+                raise
+    names = ', '.join(g['groupName'] for g in body['keywordGroups'])
+    print(f'  추세 조회 실패(빈 칸으로 저장, --refresh로 다시): {names}')
+    return None
+
+
 def trends(kws, ages=None):
     """키워드별 (추세 %, 성수기 월). 5개씩 묶어 월 단위 13개월."""
     end = datetime.date.today().replace(day=1) - datetime.timedelta(days=1)          # 지난달 말
@@ -153,8 +172,8 @@ def trends(kws, ages=None):
                 'keywordGroups': [{'groupName': k, 'keywords': [k]} for k in batch]}
         if ages:
             body['ages'] = AGES[ages]
-        res = naver_api.hub_request('POST', '/search-trend/v1/search', body=body, n=len(batch))
-        for r in res.get('results', []):
+        res = trend_request(body, len(batch))
+        for r in (res or {}).get('results', []):
             data = [d['ratio'] for d in r.get('data', [])]
             if len(data) < 6:
                 out[r['title']] = ('', '', '', '')

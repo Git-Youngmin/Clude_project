@@ -103,6 +103,29 @@ class Research(unittest.TestCase):
         self.assertEqual(line.split()[-1], '-')   # 뉴스7일: 모르는 값을 0으로 보이지 않는다
 
 
+class Trends(unittest.TestCase):
+    ERROR = 'API HUB 오류 400 (/search-trend/v1/search): {"error":{"errorCode":500,"message":"검색 트렌드 API 호출 오류"}}'
+
+    def server(self, failures):
+        data = [{'period': f'2026-{m:02d}-01', 'ratio': m} for m in range(1, 13)]
+        left = [failures]
+
+        def call(method, uri, query=None, body=None, n=1):
+            if left[0]:
+                left[0] -= 1
+                sys.exit(self.ERROR)
+            return {'results': [{'title': g['groupName'], 'data': data} for g in body['keywordGroups']]}
+        return call
+
+    def test_temporary_trend_error_is_retried(self):
+        with api(self.server(1)), mock.patch.object(kr.time, 'sleep'), contextlib.redirect_stdout(io.StringIO()):
+            self.assertNotEqual(kr.trends(['당뇨'])['당뇨'][0], '')
+
+    def test_lasting_trend_error_leaves_blanks_and_keeps_the_run(self):
+        with api(self.server(99)), mock.patch.object(kr.time, 'sleep'), contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(kr.trends(['당뇨']), {})
+
+
 class Others(unittest.TestCase):
     def test_find_published_stays_inside_new_limits(self):
         with api(Server()) as s:
